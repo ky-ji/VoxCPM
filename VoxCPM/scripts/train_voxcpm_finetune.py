@@ -128,9 +128,6 @@ def train(
         device=accelerator.device,
     )
 
-    for name, param in model.named_parameters():
-        print(name, param.requires_grad)
-
     optimizer = AdamW(
         (p for p in model.parameters() if p.requires_grad),
         lr=learning_rate,

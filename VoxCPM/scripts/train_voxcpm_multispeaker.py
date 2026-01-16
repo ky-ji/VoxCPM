@@ -1,16 +1,8 @@
 #!/usr/bin/env python3
-"""
-多说话人 VoxCPM 训练脚本
-
-基于原神角色数据训练多说话人语音合成模型。
-使用 Speaker Embedding Table 方案注入说话人信息。
-"""
-
 
 import sys
 from pathlib import Path
 
-# 添加 src 目录到 Python 路径
 script_dir = Path(__file__).parent
 src_dir = script_dir.parent / "src"
 if str(src_dir) not in sys.path:
@@ -35,7 +27,6 @@ from voxcpm.training import (
 
 
 def load_speaker_mapping(manifest_path: str) -> Dict[str, int]:
-    """从数据清单中提取说话人映射"""
     speakers = set()
     with open(manifest_path, "r", encoding="utf-8") as f:
         for line in f:
@@ -43,7 +34,6 @@ def load_speaker_mapping(manifest_path: str) -> Dict[str, int]:
             if "speaker" in item:
                 speakers.add(item["speaker"])
     
-    # 按字母顺序排序以保证一致性
     speaker_list = sorted(list(speakers))
     speaker_to_id = {spk: idx for idx, spk in enumerate(speaker_list)}
     
@@ -55,40 +45,29 @@ def load_multispeaker_dataset(
     speaker_to_id: Dict[str, int],
     sample_rate: int = 16000,
 ):
-    """加载多说话人数据集"""
     from datasets import Dataset, Audio
     
-    # 获取 JSONL 文件所在目录，然后向上两级到 VoxCPM 目录
     manifest_dir = Path(manifest_path).parent
-    # 假设 JSONL 文件在 datasets/metadatas/ 目录下，向上两级到 VoxCPM 目录
     base_dir = manifest_dir.parent.parent
     
     def resolve_audio_path(audio_path: str) -> str:
-        """解析音频文件路径"""
-        # 如果是绝对路径，直接返回
         if os.path.isabs(audio_path):
             return audio_path
         
-        # 构建相对于 base_dir 的路径
         full_path = base_dir / audio_path
         
-        # 如果文件存在，直接返回
         if full_path.exists():
             return str(full_path)
         
-        # 尝试处理大小写问题：将 vo_ 转换为 VO_
-        # 例如：datasets/VO_LQ/vo_paimon/ -> datasets/VO_LQ/VO_paimon/
         path_parts = audio_path.split('/')
         for i, part in enumerate(path_parts):
             if part.startswith('vo_') and not part.startswith('VO_'):
-                # 尝试将 vo_ 转换为 VO_
                 corrected_part = 'VO_' + part[3:]
                 corrected_path = '/'.join(path_parts[:i] + [corrected_part] + path_parts[i+1:])
                 corrected_full_path = base_dir / corrected_path
                 if corrected_full_path.exists():
                     return str(corrected_full_path)
         
-        # 如果还是找不到，返回原始路径（让 datasets 库处理错误）
         return str(full_path)
     
     data_list = []
@@ -99,13 +78,11 @@ def load_multispeaker_dataset(
                 item = json.loads(line.strip())
                 speaker = item.get("speaker", "unknown")
                 speaker_id = speaker_to_id.get(speaker, 0)
-                # 解析音频路径
                 audio_path = resolve_audio_path(item["audio"])
                 
-                # 检查文件是否存在
                 if not os.path.exists(audio_path):
                     skipped_count += 1
-                    if skipped_count <= 10:  # 只打印前10个缺失文件
+                    if skipped_count <= 10:
                         print(f"Warning: Skipping missing file: {audio_path} (original: {item['audio']})")
                     continue
                 
@@ -134,7 +111,6 @@ def load_multispeaker_dataset(
 
 
 class MultiSpeakerBatchProcessor:
-    """多说话人批处理器"""
     
     def __init__(
         self,
@@ -168,14 +144,12 @@ class MultiSpeakerBatchProcessor:
             is_prompts=batch["is_prompts"],
         )
         
-        # 添加 speaker_ids 到返回结果
         packed["speaker_ids"] = speaker_ids
         
         return packed
 
 
 class MultiSpeakerDataset(torch.utils.data.Dataset):
-    """多说话人 PyTorch 数据集"""
     
     def __init__(self, dataset):
         self.dataset = dataset
@@ -184,16 +158,13 @@ class MultiSpeakerDataset(torch.utils.data.Dataset):
         return len(self.dataset)
     
     def __getitem__(self, idx: int):
-        # 添加错误处理，跳过缺失的音频文件
         max_retries = 10
         for retry in range(max_retries):
             try:
                 item = self.dataset[idx]
                 audio = item["audio"]
                 
-                # 检查音频数据是否有效
                 if audio is None or "array" not in audio:
-                    # 尝试下一个索引
                     idx = (idx + 1) % len(self.dataset)
                     continue
                 
@@ -207,11 +178,9 @@ class MultiSpeakerDataset(torch.utils.data.Dataset):
                 }
             except Exception as e:
                 if retry < max_retries - 1:
-                    # 尝试下一个索引
                     idx = (idx + 1) % len(self.dataset)
                     continue
                 else:
-                    # 如果所有重试都失败，返回一个空样本
                     print(f"Warning: Failed to load sample at index {idx} after {max_retries} retries: {e}")
                     return {
                         "text_ids": [],
@@ -295,10 +264,9 @@ def train(
     save_path: str = "checkpoints/multispeaker",
     tensorboard: str = "",
     lambdas: Dict[str, float] = {"loss/diff": 1.0, "loss/stop": 1.0},
-    # 多说话人配置
     num_speakers: int = 100,
     speaker_embed_dim: int = 256,
-    injection_mode: str = "add",  # "add" 或 "concat"
+    injection_mode: str = "add",
     config_path: str = "",
 ):
     _ = config_path
@@ -312,25 +280,21 @@ def train(
     writer = SummaryWriter(log_dir=str(tb_dir)) if accelerator.rank == 0 else None
     tracker = TrainingTracker(writer=writer, log_file=str(save_dir / "train.log"), rank=accelerator.rank)
     
-    # 构建说话人映射
     tracker.print("Building speaker mapping...")
     speaker_to_id = load_speaker_mapping(train_manifest)
     actual_num_speakers = len(speaker_to_id)
     tracker.print(f"Found {actual_num_speakers} speakers")
     
-    # 保存说话人映射
     if accelerator.rank == 0:
         with open(save_dir / "speaker_mapping.json", "w", encoding="utf-8") as f:
             json.dump(speaker_to_id, f, ensure_ascii=False, indent=2)
     
-    # 创建多说话人配置
     multispeaker_config = MultiSpeakerConfig(
         num_speakers=max(num_speakers, actual_num_speakers),
         speaker_embed_dim=speaker_embed_dim,
         injection_mode=injection_mode,
     )
     
-    # 加载模型
     tracker.print("Loading model...")
     base_model = VoxCPMMultiSpeakerModel.from_local(
         pretrained_path,
@@ -340,12 +304,10 @@ def train(
     )
     tokenizer = base_model.text_tokenizer
     
-    # 加载数据集
     tracker.print("Loading datasets...")
     train_ds = load_multispeaker_dataset(train_manifest, speaker_to_id, sample_rate)
     val_ds = load_multispeaker_dataset(val_manifest, speaker_to_id, sample_rate) if val_manifest else None
     
-    # Tokenize 文本
     def tokenize(batch):
         text_list = batch["text"]
         text_ids = [tokenizer(text) for text in text_list]
@@ -358,7 +320,6 @@ def train(
     num_train_samples = len(train_ds)
     tracker.print(f"Training samples: {num_train_samples}")
     
-    # 创建数据加载器
     train_loader = build_multispeaker_dataloader(
         train_ds,
         accelerator=accelerator,
@@ -389,7 +350,6 @@ def train(
         device=accelerator.device,
     )
     
-    # 打印可训练参数
     trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total_params = sum(p.numel() for p in model.parameters())
     tracker.print(f"Trainable parameters: {trainable_params:,} / {total_params:,}")
@@ -511,14 +471,12 @@ def save_checkpoint(model, optimizer, scheduler, save_dir: Path, step: int, mult
     unwrapped = model.module if hasattr(model, "module") else model
     full_state = unwrapped.state_dict()
     
-    # 保存所有可训练的权重（包括说话人模块）
     state_dict = {k: v for k, v in full_state.items() if "audio_vae" not in k}
     
     torch.save({"state_dict": state_dict}, folder / "generator.pth")
     torch.save(optimizer.state_dict(), folder / "optimizer.pth")
     torch.save(scheduler.state_dict(), folder / "scheduler.pth")
     
-    # 保存多说话人配置
     with open(folder / "multispeaker_config.json", "w") as f:
         json.dump(multispeaker_config.model_dump(), f, indent=2)
 
@@ -528,12 +486,9 @@ if __name__ == "__main__":
     
     args = argbind.parse_args()
     config_file = args.get("config_path")
-    # 如果提供了 YAML 配置文件，则直接用 YAML 的参数调用 train
     if config_file:
         yaml_args = load_yaml_config(config_file)
         train(**yaml_args)
     else:
-        # 否则使用命令行参数（argbind 解析）调用 train
         with argbind.scope(args):
             train()
-

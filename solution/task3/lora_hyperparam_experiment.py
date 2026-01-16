@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""
-LoRA 训练设置探究自动化实验脚本
-测试：
-1. 模块影响：不同的模块进行 LoRA 微调（LM, DiT）
-2. 参数调节：调整 LoRA 的 Rank 大小和 Alpha 值
-3. 学习率调节：调整学习率对微调效果的影响
-"""
 
 import os
 import sys
@@ -16,7 +9,6 @@ from pathlib import Path
 from typing import Dict, List, Tuple, Optional
 import yaml
 
-# 添加项目路径
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 VOXCPM_DIR = PROJECT_ROOT / "VoxCPM"
 EVAL_DIR = PROJECT_ROOT / "eval"
@@ -24,10 +16,8 @@ SOLUTION_DIR = PROJECT_ROOT / "solution" / "task3"
 
 sys.path.insert(0, str(VOXCPM_DIR))
 
-# 始终使用当前 Python 解释器
 PYTHON = sys.executable
 
-# 实验配置
 EXPERIMENT_CONFIG = {
     "module_impact": {
         "name": "模块影响",
@@ -60,7 +50,6 @@ EXPERIMENT_CONFIG = {
     }
 }
 
-# 基础配置
 BASE_CONFIG = {
     "pretrained_path": "ckpts",
     "train_manifest": "datasets/metadatas/single_speaker_train_datas.jsonl",
@@ -69,16 +58,16 @@ BASE_CONFIG = {
     "batch_size": 8,
     "grad_accum_steps": 1,
     "num_workers": 2,
-    "num_iters": 1600,  # 统一训练步数，便于对比
+    "num_iters": 1600,
     "log_interval": 50,
     "valid_interval": 200,
     "save_interval": 200,
-    "learning_rate": 1e-4,  # 默认学习率（仅在学习率实验中会被覆盖）
+    "learning_rate": 1e-4,
     "weight_decay": 0.01,
     "warmup_steps": 10,
     "max_steps": 1600,
     "max_batch_tokens": 8192,
-    "save_path": "checkpoints/voxcpm_finetune",  # 会被覆盖
+    "save_path": "checkpoints/voxcpm_finetune",
     "tensorboard": "logs/voxcpm_finetune",
     "lambdas": {"loss/diff": 1.0, "loss/stop": 1.0},
     "lora": {
@@ -94,7 +83,6 @@ BASE_CONFIG = {
     }
 }
 
-# 测试集配置
 TEST_CONFIG = {
     "test_txt": "datasets/metadatas/single_speaker_test_datas.txt",
     "test_jsonl": "datasets/metadatas/single_speaker_test_datas.jsonl",
@@ -102,24 +90,20 @@ TEST_CONFIG = {
 
 
 def create_config_file(config_dict: Dict, output_path: Path):
-    """创建YAML配置文件"""
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, 'w', encoding='utf-8') as f:
         yaml.dump(config_dict, f, default_flow_style=False, allow_unicode=True)
 
 
 def train_model(config_path: Path, save_path: Path, num_gpus: int = 4):
-    """训练模型"""
     print(f"\n[训练] 开始训练，配置文件: {config_path}")
     print(f"[训练] 保存路径: {save_path}")
     
-    # 设置环境变量
     env = os.environ.copy()
     env["CUDA_VISIBLE_DEVICES"] = ",".join([str(i) for i in range(num_gpus)])
     env["TOKENIZERS_PARALLELISM"] = "false"
     
     if num_gpus > 1:
-        # 使用包装脚本调用torchrun
         wrapper_script = SOLUTION_DIR / "train_lora_wrapper.sh"
         cmd = [
             "bash",
@@ -148,13 +132,12 @@ def train_model(config_path: Path, save_path: Path, num_gpus: int = 4):
         )
     
     if result.returncode != 0:
-        print(f"[错误] 训练失败，详见日志: {log_path}")
-        # 打印最后几行日志以便调试
+        print(f"训练失败，日志: {log_path}")
         try:
             with open(log_path, 'r', encoding='utf-8') as log_f:
                 log_lines = log_f.readlines()
                 if log_lines:
-                    print("[错误] 最后10行日志:")
+                    print("最后10行日志:")
                     for line in log_lines[-10:]:
                         print(f"  {line.rstrip()}")
         except:
@@ -171,7 +154,6 @@ def run_inference_lora(
     output_dir: Path,
     test_txt: Path
 ):
-    """运行LoRA推理"""
     print(f"\n[推理] LoRA checkpoint: {lora_ckpt_dir}")
     print(f"[推理] 配置: {config_path}")
     print(f"[推理] 输出目录: {output_dir}")
@@ -200,7 +182,7 @@ def run_inference_lora(
         )
     
     if result.returncode != 0:
-        print(f"[错误] 推理失败，详见日志: {log_path}")
+        print(f"推理失败，日志: {log_path}")
         return False
     
     print(f"[推理] 完成！")
@@ -208,13 +190,11 @@ def run_inference_lora(
 
 
 def evaluate_wer_sim(output_dir: Path, test_txt: Path, test_jsonl: Path):
-    """评估WER和SIM指标"""
     print(f"\n[评估] 输出目录: {output_dir}")
     
     env = os.environ.copy()
     env["PYTHON"] = PYTHON
     
-    # 计算WER
     wer_script = EVAL_DIR / "cal_wer.sh"
     cmd_wer = [
         "bash", str(wer_script),
@@ -231,7 +211,6 @@ def evaluate_wer_sim(output_dir: Path, test_txt: Path, test_jsonl: Path):
         env=env,
     )
     
-    # 从输出文件和结果文件中提取WER
     wer_value = None
     wer_score_file = output_dir / "wav_res_ref_text.wer"
     if wer_score_file.exists():
@@ -247,7 +226,6 @@ def evaluate_wer_sim(output_dir: Path, test_txt: Path, test_jsonl: Path):
                         pass
     
     if wer_value is None:
-        # 尝试从stdout解析
         for line in wer_result.stdout.split('\n'):
             if 'WER:' in line:
                 try:
@@ -257,7 +235,6 @@ def evaluate_wer_sim(output_dir: Path, test_txt: Path, test_jsonl: Path):
                 except:
                     pass
     
-    # 计算SIM
     sim_script = EVAL_DIR / "cal_sim.sh"
     cmd_sim = [
         "bash", str(sim_script),
@@ -274,10 +251,9 @@ def evaluate_wer_sim(output_dir: Path, test_txt: Path, test_jsonl: Path):
         env=env,
     )
     
-    # 从结果文件中提取SIM
     sim_value = None
     sim_var = None
-    sim_score_file = output_dir / "wav_res_ref_text.wer"  # SIM脚本也写入这个文件
+    sim_score_file = output_dir / "wav_res_ref_text.wer"
     if sim_score_file.exists():
         with open(sim_score_file, 'r', encoding='utf-8') as f:
             content = f.read()
@@ -312,22 +288,17 @@ def run_single_experiment(
     num_gpus: int = 4,
     skip_training: bool = False
 ) -> Dict:
-    """运行单个实验"""
-    print(f"\n{'='*60}")
-    print(f"[实验] {exp_type}: {exp_name}")
-    print(f"{'='*60}")
+    print(f"\n实验: {exp_type}/{exp_name}")
     
     exp_output_dir = base_output_dir / exp_type / exp_name
     config_dir = exp_output_dir / "configs"
     checkpoint_dir = VOXCPM_DIR / f"checkpoints/lora_exp_{exp_type}_{exp_name}"
     config_path = config_dir / "config.yaml"
     
-    # 构建配置
     config = BASE_CONFIG.copy()
     config["save_path"] = str(checkpoint_dir)
     config["tensorboard"] = str(checkpoint_dir / "logs")
     
-    # 根据实验类型更新配置
     if exp_type == "module_impact":
         config["lora"]["enable_lm"] = exp_config["enable_lm"]
         config["lora"]["enable_dit"] = exp_config["enable_dit"]
@@ -337,15 +308,12 @@ def run_single_experiment(
     elif exp_type == "learning_rate":
         config["learning_rate"] = exp_config["learning_rate"]
     
-    # 创建配置文件
     create_config_file(config, config_path)
     
-    # 训练模型
     if not skip_training:
         if not train_model(config_path, checkpoint_dir, num_gpus):
             return {"error": "训练失败"}
     
-    # 找到最新的checkpoint
     checkpoint_steps = sorted([
         int(d.name.replace("step_", ""))
         for d in checkpoint_dir.iterdir()
@@ -358,14 +326,12 @@ def run_single_experiment(
     latest_step = checkpoint_steps[0]
     latest_ckpt = checkpoint_dir / f"step_{latest_step:08d}"
     
-    # 推理
     output_dir = exp_output_dir / "outputs"
     test_txt = VOXCPM_DIR / TEST_CONFIG["test_txt"]
     
     if not run_inference_lora(latest_ckpt, config_path, output_dir, test_txt):
         return {"error": "推理失败"}
     
-    # 评估
     test_jsonl = VOXCPM_DIR / TEST_CONFIG["test_jsonl"]
     eval_results = evaluate_wer_sim(output_dir, test_txt, test_jsonl)
     
@@ -384,7 +350,6 @@ def run_single_experiment(
         "output_dir": str(output_dir),
     }
     
-    # 保存结果
     result_path = exp_output_dir / "result.json"
     with open(result_path, 'w', encoding='utf-8') as f:
         json.dump(result, f, indent=2, ensure_ascii=False)
@@ -414,7 +379,6 @@ def main():
     
     all_results = []
     
-    # 确定要运行的实验
     exp_types = [args.exp_type] if args.exp_type != "all" else list(EXPERIMENT_CONFIG.keys())
     
     for exp_type in exp_types:
@@ -422,10 +386,9 @@ def main():
         experiments = exp_configs["experiments"]
         
         if args.exp_name:
-            # 只运行指定的实验
             experiments = [e for e in experiments if e["name"] == args.exp_name]
             if not experiments:
-                print(f"[警告] 未找到实验: {args.exp_name}")
+                print(f"未找到实验: {args.exp_name}")
                 continue
         
         for exp_config in experiments:
@@ -441,18 +404,15 @@ def main():
                 if "error" not in result:
                     all_results.append(result)
             except Exception as e:
-                print(f"[错误] 实验 {exp_config['name']} 失败: {e}")
+                print(f"实验失败: {exp_config['name']} err={e}")
                 import traceback
                 traceback.print_exc()
     
-    # 保存汇总结果
     summary_path = output_dir / "summary.json"
     with open(summary_path, 'w', encoding='utf-8') as f:
         json.dump(all_results, f, indent=2, ensure_ascii=False)
     
-    print(f"\n{'='*60}")
-    print(f"[完成] 所有实验完成！结果保存在: {summary_path}")
-    print(f"{'='*60}")
+    print(f"输出: {summary_path}")
 
 
 if __name__ == "__main__":

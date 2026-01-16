@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""
-超参数影响分析自动化实验脚本
-测试 Learning Rate, Batch Size, 训练数据量, 训练步数 对模型效果的影响
-"""
 
 import os
 import sys
@@ -14,7 +10,6 @@ from typing import Dict, List, Tuple, Optional
 import yaml
 import random
 
-# 添加项目路径
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 VOXCPM_DIR = PROJECT_ROOT / "VoxCPM"
 EVAL_DIR = PROJECT_ROOT / "eval"
@@ -22,7 +17,6 @@ SOLUTION_DIR = PROJECT_ROOT / "solution" / "task2"
 
 sys.path.insert(0, str(VOXCPM_DIR))
 
-# 实验配置
 EXPERIMENT_CONFIG = {
     "learning_rate": {
         "values": [1e-5, 5e-5, 1e-4, 5e-4],
@@ -46,13 +40,11 @@ EXPERIMENT_CONFIG = {
     }
 }
 
-# 基础配置
 BASE_CONFIG = {
     "pretrained_path": "ckpts",
     "train_manifest": "datasets/metadatas/single_speaker_train_datas.jsonl",
     "val_manifest": None,
     "sample_rate": 16000,
-    # 关键超参数默认值（保证在只扫描单个超参数时，其它项也有值）
     "batch_size": 8,
     "num_iters": 1000,
     "learning_rate": 1e-4,
@@ -67,7 +59,6 @@ BASE_CONFIG = {
     "lambdas": {"loss/diff": 1.0, "loss/stop": 1.0}
 }
 
-# 测试集配置
 TEST_CONFIG = {
     "test_txt": "datasets/metadatas/single_speaker_test_datas.txt",
     "test_jsonl": "datasets/metadatas/single_speaker_test_datas.jsonl",
@@ -77,7 +68,6 @@ TEST_CONFIG = {
 
 
 def create_subset_manifest(original_manifest: Path, output_manifest: Path, ratio: float, seed: int = 42):
-    """创建训练数据的子集（按比例采样）"""
     if ratio >= 1.0:
         shutil.copy(original_manifest, output_manifest)
         return
@@ -98,14 +88,12 @@ def create_subset_manifest(original_manifest: Path, output_manifest: Path, ratio
 
 
 def create_config_file(config_dict: Dict, output_path: Path):
-    """创建YAML配置文件"""
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, 'w', encoding='utf-8') as f:
         yaml.dump(config_dict, f, default_flow_style=False, allow_unicode=True)
 
 
 def train_model(config_path: Path, save_path: Path, num_gpus: int = 1):
-    """训练模型"""
     print(f"\n[训练] 开始训练，配置文件: {config_path}")
     print(f"[训练] 保存路径: {save_path}")
     
@@ -123,7 +111,6 @@ def train_model(config_path: Path, save_path: Path, num_gpus: int = 1):
             "--config_path", str(config_path)
         ]
     
-    # 避免 capture_output 将大量 stdout/stderr 累积到内存（训练脚本会打印大量参数名）
     log_dir = VOXCPM_DIR / str(save_path)
     log_dir.mkdir(parents=True, exist_ok=True)
     log_path = log_dir / "subprocess.log"
@@ -137,7 +124,7 @@ def train_model(config_path: Path, save_path: Path, num_gpus: int = 1):
         )
     
     if result.returncode != 0:
-        print(f"[错误] 训练失败，详见日志: {log_path}")
+        print(f"训练失败，日志: {log_path}")
         return False
     
     print(f"[训练] 完成！")
@@ -145,22 +132,18 @@ def train_model(config_path: Path, save_path: Path, num_gpus: int = 1):
 
 
 def prepare_checkpoint_for_inference(checkpoint_dir: Path, output_ckpt_dir: Path):
-    """准备用于推理的checkpoint"""
     generator_path = checkpoint_dir / "generator.pth"
     if not generator_path.exists():
-        print(f"[警告] Checkpoint不存在: {generator_path}")
+        print(f"缺少 checkpoint: {generator_path}")
         return False
 
-    # VoxCPM.from_pretrained 需要完整的推理目录（包含 audiovae.pth / assets / tokenizer 等）。
-    # 这里以 VoxCPM/new_ckpts 作为模板，*只补齐必要文件*（避免重复拷贝 3GB 的基座权重）。
     template_dir = VOXCPM_DIR / "new_ckpts"
     if not template_dir.exists():
-        print(f"[错误] 推理模板目录不存在: {template_dir}")
+        print(f"缺少推理模板目录: {template_dir}")
         return False
 
     output_ckpt_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1) 补齐必需文件（缺啥补啥，不覆盖已有文件）
     required_files = [
         "audiovae.pth",
         "config.json",
@@ -174,13 +157,11 @@ def prepare_checkpoint_for_inference(checkpoint_dir: Path, output_ckpt_dir: Path
         if src.exists() and not dst.exists():
             shutil.copy(src, dst)
 
-    # 2) 补齐 assets/（如果不存在）
     assets_src = template_dir / "assets"
     assets_dst = output_ckpt_dir / "assets"
     if assets_src.is_dir() and not assets_dst.exists():
         shutil.copytree(assets_src, assets_dst)
 
-    # 覆盖权重：generator.pth -> pytorch_model.bin
     shutil.copy(generator_path, output_ckpt_dir / "pytorch_model.bin")
 
     print(f"[Checkpoint] 已准备: {output_ckpt_dir}")
@@ -188,21 +169,11 @@ def prepare_checkpoint_for_inference(checkpoint_dir: Path, output_ckpt_dir: Path
 
 
 def run_inference(model_path: Path, output_dir: Path, test_txt: Path, prompt_wav: Optional[Path] = None, prompt_text: Optional[str] = None):
-    """运行推理
-    
-    Args:
-        model_path: 模型路径
-        output_dir: 输出目录
-        test_txt: 测试文本文件
-        prompt_wav: 参考音频路径（可选，微调模型不需要）
-        prompt_text: 参考文本（可选，微调模型不需要）
-    """
     print(f"\n[推理] 开始推理，模型: {model_path}")
     print(f"[推理] 输出目录: {output_dir}")
     
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # 如果输出已齐全（避免重复推理卡住）
     try:
         expected_ids = []
         with open(test_txt, "r", encoding="utf-8") as f:
@@ -219,7 +190,6 @@ def run_inference(model_path: Path, output_dir: Path, test_txt: Path, prompt_wav
                 print(f"[推理] 检测到 outputs 已包含全部 {len(expected_ids)} 条 wav，跳过推理。")
                 return True
     except Exception:
-        # 任何异常都不影响正常推理
         pass
     
     cmd = [
@@ -232,8 +202,6 @@ def run_inference(model_path: Path, output_dir: Path, test_txt: Path, prompt_wav
         "--inference_timesteps", "10"
     ]
     
-    # 微调后的模型不需要prompt（直接TTS模式）
-    # 如果提供了prompt参数，则添加（用于zero-shot模式）
     if prompt_wav is not None and prompt_text is not None:
         cmd.extend(["--prompt_wav_path", str(prompt_wav)])
         cmd.extend(["--prompt_text", prompt_text])
@@ -246,7 +214,7 @@ def run_inference(model_path: Path, output_dir: Path, test_txt: Path, prompt_wav
     )
     
     if result.returncode != 0:
-        print(f"[错误] 推理失败: {result.stderr}")
+        print(f"推理失败: {result.stderr}")
         print(f"[调试] 命令: {' '.join(cmd)}")
         return False
     
@@ -255,7 +223,6 @@ def run_inference(model_path: Path, output_dir: Path, test_txt: Path, prompt_wav
 
 
 def calculate_wer(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optional[float]:
-    """计算WER"""
     print(f"\n[评估] 计算WER...")
     
     cal_wer_script = EVAL_DIR / "cal_wer.sh"
@@ -275,16 +242,14 @@ def calculate_wer(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optiona
     )
     
     if result.returncode != 0:
-        print(f"[错误] WER计算失败: {result.stderr}")
+        print(f"WER 计算失败: {result.stderr}")
         return None
     
-    # 读取WER结果
     score_file = output_dir / "wav_res_ref_text.wer"
     if score_file.exists():
         with open(score_file, 'r') as f:
             lines = f.readlines()
         
-        # 解析最后一行 "WER: X.XXX%"
         for line in reversed(lines):
             line = line.strip()
             if line.startswith("WER:"):
@@ -296,12 +261,11 @@ def calculate_wer(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optiona
                 except ValueError:
                     continue
     
-    print("[警告] 无法解析WER结果")
+    print("无法解析 WER 结果")
     return None
 
 
 def calculate_sim(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optional[Tuple[float, float]]:
-    """计算SIM（返回ASV和方差）"""
     print(f"\n[评估] 计算SIM...")
     
     cal_sim_script = EVAL_DIR / "cal_sim.sh"
@@ -321,16 +285,14 @@ def calculate_sim(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optiona
     )
     
     if result.returncode != 0:
-        print(f"[错误] SIM计算失败: {result.stderr}")
+        print(f"SIM 计算失败: {result.stderr}")
         return None
     
-    # 读取SIM结果
-    score_file = output_dir / "wav_res_ref_text.wer"  # SIM脚本也写入这个文件
+    score_file = output_dir / "wav_res_ref_text.wer"
     if score_file.exists():
         with open(score_file, 'r') as f:
             content = f.read()
         
-        # 解析 "ASV: X.XXX" 和 "ASV-var: X.XXX"
         asv_score = None
         asv_var = None
         
@@ -353,65 +315,47 @@ def calculate_sim(test_txt: Path, output_dir: Path, test_jsonl: Path) -> Optiona
             print(f"[SIM] ASV: {asv_score:.4f}, ASV-var: {asv_var_str}")
             return (asv_score, asv_var)
     
-    print("[警告] 无法解析SIM结果")
+    print("无法解析 SIM 结果")
     return None
 
 
 def run_single_experiment(
     param_name: str,
-    param_value: any,
+    param_value,
     experiment_id: str,
     base_output_dir: Path,
     num_gpus: int = 1,
     skip_training: bool = False
 ) -> Dict:
-    """运行单个超参数实验"""
-    print(f"\n{'='*60}")
-    print(f"实验: {param_name} = {param_value}")
-    print(f"实验ID: {experiment_id}")
-    print(f"{'='*60}")
+    print(f"\n实验: {param_name}={param_value} ({experiment_id})")
     
-    # 创建实验目录
     exp_dir = base_output_dir / experiment_id
     exp_dir.mkdir(parents=True, exist_ok=True)
     
-    # 准备配置
     config = BASE_CONFIG.copy()
     
-    # 设置超参数（data_ratio通过创建子集manifest处理，不直接设置）
     if param_name != "data_ratio":
         config[param_name] = param_value
     
-    # 处理训练数据量
     train_manifest = VOXCPM_DIR / BASE_CONFIG["train_manifest"]
     if param_name == "data_ratio" and param_value < 1.0:
         subset_manifest = exp_dir / "train_subset.jsonl"
         create_subset_manifest(train_manifest, subset_manifest, param_value)
-        # 这里用绝对路径（subset_manifest 不在 VoxCPM/ 目录下，relative_to 会失败）
         config["train_manifest"] = str(subset_manifest)
     else:
         config["train_manifest"] = BASE_CONFIG["train_manifest"]
     
-    # 对于data_ratio参数，需要从config中移除，因为训练脚本不接受这个参数
-    if param_name == "data_ratio":
-        # data_ratio已经通过创建子集manifest处理了，不需要在config中
-        pass
-    
-    # 设置保存路径
     config["save_path"] = f"checkpoints/hyperparam_exp/{experiment_id}"
     config["tensorboard"] = f"logs/hyperparam_exp/{experiment_id}"
 
-    # 为了在合理时间内完成“训练数据量”对比：固定更短训练步数（各比例保持一致）
     if param_name == "data_ratio":
         config["num_iters"] = 200
 
     config["max_steps"] = config["num_iters"]
     
-    # 创建配置文件
     config_path = exp_dir / "config.yaml"
     create_config_file(config, config_path)
     
-    # 训练模型
     checkpoint_dir = None
     if not skip_training:
         success = train_model(config_path, Path(config["save_path"]), num_gpus)
@@ -426,7 +370,6 @@ def run_single_experiment(
                 "sim_var": None
             }
         
-        # 找到最新的checkpoint（优先 step_xxxxxxx，其次 latest）
         save_path = VOXCPM_DIR / config["save_path"]
         checkpoint_steps = [d for d in save_path.iterdir() if d.is_dir() and d.name.startswith("step_")]
         checkpoint_steps = sorted(
@@ -438,7 +381,7 @@ def run_single_experiment(
         elif (save_path / "latest").is_dir():
             checkpoint_dir = save_path / "latest"
         else:
-            print("[错误] 未找到checkpoint目录（step_* 或 latest）")
+            print("未找到 checkpoint 目录（step_* 或 latest）")
             return {
                 "experiment_id": experiment_id,
                 "param_name": param_name,
@@ -449,9 +392,7 @@ def run_single_experiment(
                 "sim_var": None
             }
     else:
-        # 如果跳过训练，尝试使用已有的checkpoint
         save_path = VOXCPM_DIR / config["save_path"]
-        # 目录不存在时，直接走补训逻辑
         if not save_path.exists():
             checkpoint_steps = []
         else:
@@ -465,8 +406,7 @@ def run_single_experiment(
         elif (save_path / "latest").is_dir():
             checkpoint_dir = save_path / "latest"
         else:
-            # 为了让批量评测不中断：若缺 checkpoint，则自动补训该配置
-            print("[WARN] skip_training=True 但未找到 checkpoint，开始补训该配置...")
+            print("skip_training=True 但未找到 checkpoint，开始补训该配置...")
             success = train_model(config_path, Path(config["save_path"]), num_gpus)
             if not success:
                 return {
@@ -498,7 +438,6 @@ def run_single_experiment(
                     "sim_var": None
                 }
     
-    # 准备推理checkpoint
     inference_ckpt_dir = exp_dir / "inference_ckpt"
     if not prepare_checkpoint_for_inference(checkpoint_dir, inference_ckpt_dir):
         return {
@@ -511,11 +450,9 @@ def run_single_experiment(
             "sim_var": None
         }
     
-    # 运行推理（微调模型不需要prompt，直接TTS模式）
     output_dir = exp_dir / "outputs"
     test_txt = VOXCPM_DIR / TEST_CONFIG["test_txt"]
     
-    # 微调后的模型不需要prompt参数（直接TTS）
     if not run_inference(inference_ckpt_dir, output_dir, test_txt, prompt_wav=None, prompt_text=None):
         return {
             "experiment_id": experiment_id,
@@ -527,7 +464,6 @@ def run_single_experiment(
             "sim_var": None
         }
     
-    # 评估
     test_jsonl = VOXCPM_DIR / TEST_CONFIG["test_jsonl"]
     wer = calculate_wer(test_txt, output_dir, test_jsonl)
     sim_result = calculate_sim(test_txt, output_dir, test_jsonl)
@@ -554,9 +490,8 @@ def run_hyperparameter_experiments(
     num_gpus: int = 1,
     skip_training: bool = False
 ):
-    """运行超参数实验"""
     if param_to_test not in EXPERIMENT_CONFIG:
-        print(f"[错误] 未知的超参数: {param_to_test}")
+        print(f"未知超参数: {param_to_test}")
         print(f"可用参数: {list(EXPERIMENT_CONFIG.keys())}")
         return
     
@@ -566,7 +501,6 @@ def run_hyperparameter_experiments(
     results = []
     
     for value in config["values"]:
-        # 生成实验ID
         if param_to_test == "learning_rate":
             exp_id = f"lr_{value:.0e}".replace("e-0", "e-").replace("e+0", "e+")
         elif param_to_test == "batch_size":
@@ -588,14 +522,11 @@ def run_hyperparameter_experiments(
         )
         results.append(result)
     
-    # 保存结果
     results_file = base_output_dir / f"{param_to_test}_results.json"
     with open(results_file, 'w', encoding='utf-8') as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
     
-    print(f"\n{'='*60}")
-    print(f"实验结果汇总: {param_name}")
-    print(f"{'='*60}")
+    print(f"\n实验结果汇总: {param_name}")
     print(f"{'参数值':<20} {'WER (%)':<15} {'SIM (ASV)':<15} {'状态':<15}")
     print("-" * 65)
     
