@@ -1,0 +1,29 @@
+[
+  {
+    "experiment_id": "steps_500",
+    "param_name": "num_iters",
+    "param_value": 500,
+    "status": "inference_failed",
+    "wer": null,
+    "sim": null,
+    "sim_var": null
+  },
+  {
+    "experiment_id": "steps_1000",
+    "param_name": "num_iters",
+    "param_value": 1000,
+    "status": "success",
+    "wer": 6.215,
+    "sim": 0.399,
+    "sim_var": 0.027
+  },
+  {
+    "experiment_id": "steps_2000",
+    "param_name": "num_iters",
+    "param_value": 2000,
+    "status": "success",
+    "wer": 7.686,
+    "sim": 0.843,
+    "sim_var": 0.008
+  }
+]

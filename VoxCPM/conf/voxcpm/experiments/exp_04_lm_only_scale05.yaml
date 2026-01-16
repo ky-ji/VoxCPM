@@ -1,0 +1,33 @@
+# 实验 04: 仅 LM LoRA, scaling=0.5 (r=32, alpha=16)
+# 预期: 可能不 work（LM 改变会影响 stop predictor）
+pretrained_path: /user/zhouyixuan/ckpt/VoxCPM-0.5B-20250912-decay/
+train_manifest: /user/liuxin/workspace/data/mianduan/1104-miantuan-data/metadata.jsonl
+val_manifest: null
+sample_rate: 16000
+batch_size: 16
+grad_accum_steps: 1
+num_workers: 2
+num_iters: 2000
+log_interval: 10
+valid_interval: 500
+save_interval: 500
+learning_rate: 0.0002
+weight_decay: 0.01
+warmup_steps: 200
+max_steps: 2000
+max_batch_tokens: 8192
+save_path: /user/liuxin/checkpoints/voxcpm_exp/exp_04_lm_only_scale05
+tensorboard: /user/liuxin/checkpoints/logs/exp_04
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+lora:
+  enable_lm: true
+  enable_dit: false
+  enable_proj: false
+  r: 32
+  alpha: 16  # scaling = 16/32 = 0.5
+  dropout: 0.0
+  target_modules_lm: ["q_proj", "v_proj", "k_proj", "o_proj"]  # 仅 attention
+  target_modules_dit: []
+

@@ -1,0 +1,100 @@
+{
+  "config": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 10
+  },
+  "results": {
+    "ganyu": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ganyu/vo_dialog_LYAQ206_ganyu_01.wav",
+      "text_tests": {
+        "短文本": {
+          "text": "你好，很高兴认识你。",
+          "text_length": 10,
+          "output_path": "solution/task1/outputs/long_text_test/ganyu/短文本/output.wav",
+          "generation_time": 9.550419092178345,
+          "audio_length": 6.08,
+          "length_ratio": 6.08,
+          "issues": [
+            "可能存在重复或停顿过长"
+          ],
+          "success": true
+        },
+        "中等文本": {
+          "text": "今天天气真不错，我们一起去散步吧。在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+          "text_length": 47,
+          "output_path": "solution/task1/outputs/long_text_test/ganyu/中等文本/output.wav",
+          "generation_time": 3.0457677841186523,
+          "audio_length": 10.56,
+          "length_ratio": 2.246808510638298,
+          "issues": [],
+          "success": true
+        },
+        "长文本": {
+          "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。\n无论遇到什么样的挫折，我们都不应该放弃希望。\n因为只有坚持不懈，才能最终实现我们的梦想。\n让我们携手共进，共同创造一个更加美好的未来。",
+          "text_length": 98,
+          "output_path": "solution/task1/outputs/long_text_test/ganyu/长文本/output.wav",
+          "generation_time": 8.227635622024536,
+          "audio_length": 29.04,
+          "length_ratio": 2.9632653061224485,
+          "issues": [],
+          "success": true
+        },
+        "超长文本": {
+          "text": "在漫长的人生旅途中，我们会遇到各种各样的人和事。\n有些经历让我们成长，有些挫折让我们变得更加坚强。\n无论面对什么样的困难，我们都应该保持积极乐观的心态。\n因为只有这样，我们才能在逆境中找到前进的方向。\n生活就像一本书，每一页都记录着我们的故事。\n有欢笑，有泪水，有成功，也有失败。\n但正是这些经历，塑造了独一无二的我们。\n让我们珍惜每一个当下，用心感受生活的美好。",
+          "text_length": 182,
+          "output_path": "solution/task1/outputs/long_text_test/ganyu/超长文本/output.wav",
+          "generation_time": 38.438129901885986,
+          "audio_length": 50.56,
+          "length_ratio": 2.7780219780219784,
+          "issues": [],
+          "success": true
+        }
+      }
+    },
+    "diluc": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_diluc/vo_dialog_MDAQ068_diluc_02.wav",
+      "text_tests": {
+        "短文本": {
+          "text": "你好，很高兴认识你。",
+          "text_length": 10,
+          "output_path": "solution/task1/outputs/long_text_test/diluc/短文本/output.wav",
+          "generation_time": 0.8268082141876221,
+          "audio_length": 2.56,
+          "length_ratio": 2.56,
+          "issues": [],
+          "success": true
+        },
+        "中等文本": {
+          "text": "今天天气真不错，我们一起去散步吧。在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+          "text_length": 47,
+          "output_path": "solution/task1/outputs/long_text_test/diluc/中等文本/output.wav",
+          "generation_time": 3.687617063522339,
+          "audio_length": 12.96,
+          "length_ratio": 2.7574468085106383,
+          "issues": [],
+          "success": true
+        },
+        "长文本": {
+          "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。\n无论遇到什么样的挫折，我们都不应该放弃希望。\n因为只有坚持不懈，才能最终实现我们的梦想。\n让我们携手共进，共同创造一个更加美好的未来。",
+          "text_length": 98,
+          "output_path": "solution/task1/outputs/long_text_test/diluc/长文本/output.wav",
+          "generation_time": 11.937327861785889,
+          "audio_length": 42.0,
+          "length_ratio": 4.285714285714286,
+          "issues": [],
+          "success": true
+        },
+        "超长文本": {
+          "text": "在漫长的人生旅途中，我们会遇到各种各样的人和事。\n有些经历让我们成长，有些挫折让我们变得更加坚强。\n无论面对什么样的困难，我们都应该保持积极乐观的心态。\n因为只有这样，我们才能在逆境中找到前进的方向。\n生活就像一本书，每一页都记录着我们的故事。\n有欢笑，有泪水，有成功，也有失败。\n但正是这些经历，塑造了独一无二的我们。\n让我们珍惜每一个当下，用心感受生活的美好。",
+          "text_length": 182,
+          "output_path": "solution/task1/outputs/long_text_test/diluc/超长文本/output.wav",
+          "generation_time": 16.58832335472107,
+          "audio_length": 58.56,
+          "length_ratio": 3.2175824175824177,
+          "issues": [],
+          "success": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "experiment_id": "lr_1e-5",
+    "param_name": "learning_rate",
+    "param_value": 1e-05,
+    "status": "success",
+    "wer": 7.123,
+    "sim": 0.826,
+    "sim_var": 0.007
+  },
+  {
+    "experiment_id": "lr_5e-5",
+    "param_name": "learning_rate",
+    "param_value": 5e-05,
+    "status": "success",
+    "wer": 7.775,
+    "sim": 0.839,
+    "sim_var": 0.007
+  },
+  {
+    "experiment_id": "lr_1e-4",
+    "param_name": "learning_rate",
+    "param_value": 0.0001,
+    "status": "success",
+    "wer": 7.365,
+    "sim": 0.844,
+    "sim_var": 0.007
+  },
+  {
+    "experiment_id": "lr_5e-4",
+    "param_name": "learning_rate",
+    "param_value": 0.0005,
+    "status": "success",
+    "wer": 11.625,
+    "sim": 0.828,
+    "sim_var": 0.008
+  }
+]

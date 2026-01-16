@@ -1,0 +1,396 @@
+{
+  "config": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 10
+  },
+  "results": {
+    "hutao": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_hutao/vo_dialog_talk_EQHDJ201_hutao_04.wav",
+      "emotions": {
+        "悲伤": [
+          {
+            "text": "我真的很难过，失去了最重要的东西。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/悲伤/text_1.wav",
+            "generation_time": 5.474783897399902,
+            "audio_length": 5.28,
+            "success": true
+          },
+          {
+            "text": "为什么会这样，我的心好痛。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/悲伤/text_2.wav",
+            "generation_time": 3.208285093307495,
+            "audio_length": 3.68,
+            "success": true
+          },
+          {
+            "text": "眼泪止不住地流下来，我感到无比悲伤。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/悲伤/text_3.wav",
+            "generation_time": 5.333812236785889,
+            "audio_length": 8.8,
+            "success": true
+          }
+        ],
+        "愤怒": [
+          {
+            "text": "这太过分了！我绝对不能容忍！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/愤怒/text_1.wav",
+            "generation_time": 5.980381727218628,
+            "audio_length": 5.68,
+            "success": true
+          },
+          {
+            "text": "你怎么能这样做！我非常生气！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/愤怒/text_2.wav",
+            "generation_time": 3.268623113632202,
+            "audio_length": 2.96,
+            "success": true
+          },
+          {
+            "text": "够了！我受够了这一切！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/愤怒/text_3.wav",
+            "generation_time": 5.636170148849487,
+            "audio_length": 6.56,
+            "success": true
+          }
+        ],
+        "喜悦": [
+          {
+            "text": "太好了！我终于成功了！真是太开心了！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/喜悦/text_1.wav",
+            "generation_time": 7.5972840785980225,
+            "audio_length": 7.2,
+            "success": true
+          },
+          {
+            "text": "哈哈，这真是个好消息！我高兴极了！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/喜悦/text_2.wav",
+            "generation_time": 4.9429099559783936,
+            "audio_length": 7.84,
+            "success": true
+          },
+          {
+            "text": "今天是我最快乐的一天！",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/喜悦/text_3.wav",
+            "generation_time": 6.0596959590911865,
+            "audio_length": 6.56,
+            "success": true
+          }
+        ],
+        "平静": [
+          {
+            "text": "让我们冷静下来，好好想想该怎么办。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/平静/text_1.wav",
+            "generation_time": 4.172133445739746,
+            "audio_length": 5.12,
+            "success": true
+          },
+          {
+            "text": "一切都会好起来的，不要着急。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/平静/text_2.wav",
+            "generation_time": 1.4774487018585205,
+            "audio_length": 5.12,
+            "success": true
+          },
+          {
+            "text": "保持平和的心态，慢慢来就好。",
+            "output_path": "solution/task1/outputs/emotion_test/hutao/平静/text_3.wav",
+            "generation_time": 1.5686707496643066,
+            "audio_length": 5.36,
+            "success": true
+          }
+        ]
+      }
+    },
+    "ganyu": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ganyu/vo_dialog_LYAQ206_ganyu_01.wav",
+      "emotions": {
+        "悲伤": [
+          {
+            "text": "我真的很难过，失去了最重要的东西。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/悲伤/text_1.wav",
+            "generation_time": 7.778049945831299,
+            "audio_length": 8.96,
+            "success": true
+          },
+          {
+            "text": "为什么会这样，我的心好痛。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/悲伤/text_2.wav",
+            "generation_time": 4.012118339538574,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "眼泪止不住地流下来，我感到无比悲伤。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/悲伤/text_3.wav",
+            "generation_time": 7.991079568862915,
+            "audio_length": 7.2,
+            "success": true
+          }
+        ],
+        "愤怒": [
+          {
+            "text": "这太过分了！我绝对不能容忍！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/愤怒/text_1.wav",
+            "generation_time": 6.632992744445801,
+            "audio_length": 7.52,
+            "success": true
+          },
+          {
+            "text": "你怎么能这样做！我非常生气！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/愤怒/text_2.wav",
+            "generation_time": 6.836639881134033,
+            "audio_length": 8.0,
+            "success": true
+          },
+          {
+            "text": "够了！我受够了这一切！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/愤怒/text_3.wav",
+            "generation_time": 5.840898036956787,
+            "audio_length": 6.56,
+            "success": true
+          }
+        ],
+        "喜悦": [
+          {
+            "text": "太好了！我终于成功了！真是太开心了！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/喜悦/text_1.wav",
+            "generation_time": 4.684408664703369,
+            "audio_length": 6.0,
+            "success": true
+          },
+          {
+            "text": "哈哈，这真是个好消息！我高兴极了！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/喜悦/text_2.wav",
+            "generation_time": 8.40054440498352,
+            "audio_length": 9.44,
+            "success": true
+          },
+          {
+            "text": "今天是我最快乐的一天！",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/喜悦/text_3.wav",
+            "generation_time": 3.228652238845825,
+            "audio_length": 4.48,
+            "success": true
+          }
+        ],
+        "平静": [
+          {
+            "text": "让我们冷静下来，好好想想该怎么办。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/平静/text_1.wav",
+            "generation_time": 8.107467412948608,
+            "audio_length": 9.44,
+            "success": true
+          },
+          {
+            "text": "一切都会好起来的，不要着急。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/平静/text_2.wav",
+            "generation_time": 2.1592185497283936,
+            "audio_length": 6.4,
+            "success": true
+          },
+          {
+            "text": "保持平和的心态，慢慢来就好。",
+            "output_path": "solution/task1/outputs/emotion_test/ganyu/平静/text_3.wav",
+            "generation_time": 6.884126424789429,
+            "audio_length": 8.0,
+            "success": true
+          }
+        ]
+      }
+    },
+    "diluc": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_diluc/vo_dialog_MDAQ068_diluc_02.wav",
+      "emotions": {
+        "悲伤": [
+          {
+            "text": "我真的很难过，失去了最重要的东西。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/悲伤/text_1.wav",
+            "generation_time": 1.9332284927368164,
+            "audio_length": 5.68,
+            "success": true
+          },
+          {
+            "text": "为什么会这样，我的心好痛。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/悲伤/text_2.wav",
+            "generation_time": 1.0458238124847412,
+            "audio_length": 3.2,
+            "success": true
+          },
+          {
+            "text": "眼泪止不住地流下来，我感到无比悲伤。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/悲伤/text_3.wav",
+            "generation_time": 4.8234734535217285,
+            "audio_length": 6.8,
+            "success": true
+          }
+        ],
+        "愤怒": [
+          {
+            "text": "这太过分了！我绝对不能容忍！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/愤怒/text_1.wav",
+            "generation_time": 1.1880786418914795,
+            "audio_length": 3.84,
+            "success": true
+          },
+          {
+            "text": "你怎么能这样做！我非常生气！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/愤怒/text_2.wav",
+            "generation_time": 3.8665623664855957,
+            "audio_length": 4.4,
+            "success": true
+          },
+          {
+            "text": "够了！我受够了这一切！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/愤怒/text_3.wav",
+            "generation_time": 0.900850772857666,
+            "audio_length": 2.96,
+            "success": true
+          }
+        ],
+        "喜悦": [
+          {
+            "text": "太好了！我终于成功了！真是太开心了！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/喜悦/text_1.wav",
+            "generation_time": 4.555882453918457,
+            "audio_length": 6.0,
+            "success": true
+          },
+          {
+            "text": "哈哈，这真是个好消息！我高兴极了！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/喜悦/text_2.wav",
+            "generation_time": 2.2799854278564453,
+            "audio_length": 7.92,
+            "success": true
+          },
+          {
+            "text": "今天是我最快乐的一天！",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/喜悦/text_3.wav",
+            "generation_time": 0.9661374092102051,
+            "audio_length": 3.2,
+            "success": true
+          }
+        ],
+        "平静": [
+          {
+            "text": "让我们冷静下来，好好想想该怎么办。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/平静/text_1.wav",
+            "generation_time": 2.315298318862915,
+            "audio_length": 8.08,
+            "success": true
+          },
+          {
+            "text": "一切都会好起来的，不要着急。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/平静/text_2.wav",
+            "generation_time": 0.9377708435058594,
+            "audio_length": 3.2,
+            "success": true
+          },
+          {
+            "text": "保持平和的心态，慢慢来就好。",
+            "output_path": "solution/task1/outputs/emotion_test/diluc/平静/text_3.wav",
+            "generation_time": 1.1830685138702393,
+            "audio_length": 3.44,
+            "success": true
+          }
+        ]
+      }
+    },
+    "barbara": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_barbara/vo_dialog_QINLQ005_barbara_03.wav",
+      "emotions": {
+        "悲伤": [
+          {
+            "text": "我真的很难过，失去了最重要的东西。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/悲伤/text_1.wav",
+            "generation_time": 2.4522221088409424,
+            "audio_length": 7.6,
+            "success": true
+          },
+          {
+            "text": "为什么会这样，我的心好痛。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/悲伤/text_2.wav",
+            "generation_time": 3.345127820968628,
+            "audio_length": 3.68,
+            "success": true
+          },
+          {
+            "text": "眼泪止不住地流下来，我感到无比悲伤。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/悲伤/text_3.wav",
+            "generation_time": 1.7954871654510498,
+            "audio_length": 5.52,
+            "success": true
+          }
+        ],
+        "愤怒": [
+          {
+            "text": "这太过分了！我绝对不能容忍！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/愤怒/text_1.wav",
+            "generation_time": 1.5951745510101318,
+            "audio_length": 4.88,
+            "success": true
+          },
+          {
+            "text": "你怎么能这样做！我非常生气！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/愤怒/text_2.wav",
+            "generation_time": 1.391831874847412,
+            "audio_length": 4.24,
+            "success": true
+          },
+          {
+            "text": "够了！我受够了这一切！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/愤怒/text_3.wav",
+            "generation_time": 3.0074405670166016,
+            "audio_length": 2.88,
+            "success": true
+          }
+        ],
+        "喜悦": [
+          {
+            "text": "太好了！我终于成功了！真是太开心了！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/喜悦/text_1.wav",
+            "generation_time": 2.354078531265259,
+            "audio_length": 7.52,
+            "success": true
+          },
+          {
+            "text": "哈哈，这真是个好消息！我高兴极了！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/喜悦/text_2.wav",
+            "generation_time": 1.4644887447357178,
+            "audio_length": 4.56,
+            "success": true
+          },
+          {
+            "text": "今天是我最快乐的一天！",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/喜悦/text_3.wav",
+            "generation_time": 0.6964755058288574,
+            "audio_length": 2.0,
+            "success": true
+          }
+        ],
+        "平静": [
+          {
+            "text": "让我们冷静下来，好好想想该怎么办。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/平静/text_1.wav",
+            "generation_time": 1.7238121032714844,
+            "audio_length": 5.28,
+            "success": true
+          },
+          {
+            "text": "一切都会好起来的，不要着急。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/平静/text_2.wav",
+            "generation_time": 1.79396390914917,
+            "audio_length": 5.52,
+            "success": true
+          },
+          {
+            "text": "保持平和的心态，慢慢来就好。",
+            "output_path": "solution/task1/outputs/emotion_test/barbara/平静/text_3.wav",
+            "generation_time": 3.449652671813965,
+            "audio_length": 2.96,
+            "success": true
+          }
+        ]
+      }
+    }
+  }
+}

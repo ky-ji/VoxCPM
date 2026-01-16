@@ -1,0 +1,15 @@
+{
+  "exp_type": "module_impact",
+  "exp_name": "只LM",
+  "exp_config": {
+    "name": "只LM",
+    "enable_lm": true,
+    "enable_dit": false
+  },
+  "checkpoint": "/mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_module_impact_只LM/step_0001600",
+  "metrics": {
+    "wer": 7.549,
+    "asv": 0.826,
+    "asv_var": 0.007
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "experiment_id": "data_25pct",
+    "param_name": "data_ratio",
+    "param_value": 0.25,
+    "status": "success",
+    "wer": 7.053,
+    "sim": 0.838,
+    "sim_var": 0.005
+  },
+  {
+    "experiment_id": "data_50pct",
+    "param_name": "data_ratio",
+    "param_value": 0.5,
+    "status": "success",
+    "wer": 8.135,
+    "sim": 0.834,
+    "sim_var": 0.008
+  },
+  {
+    "experiment_id": "data_100pct",
+    "param_name": "data_ratio",
+    "param_value": 1.0,
+    "status": "success",
+    "wer": 6.863,
+    "sim": 0.83,
+    "sim_var": 0.008
+  }
+]

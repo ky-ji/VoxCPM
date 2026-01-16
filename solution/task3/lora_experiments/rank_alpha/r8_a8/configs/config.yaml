@@ -1,0 +1,42 @@
+batch_size: 8
+grad_accum_steps: 1
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+learning_rate: 0.0001
+log_interval: 50
+lora:
+  alpha: 8
+  dropout: 0.0
+  enable_dit: true
+  enable_lm: true
+  enable_proj: false
+  r: 8
+  target_modules_dit:
+  - q_proj
+  - v_proj
+  - k_proj
+  - o_proj
+  target_modules_lm:
+  - q_proj
+  - v_proj
+  - k_proj
+  - o_proj
+  target_proj_modules:
+  - enc_to_lm_proj
+  - lm_to_dit_proj
+  - res_to_dit_proj
+max_batch_tokens: 8192
+max_steps: 1600
+num_iters: 1600
+num_workers: 2
+pretrained_path: ckpts
+sample_rate: 16000
+save_interval: 200
+save_path: /mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_rank_alpha_r8_a8
+tensorboard: /mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_rank_alpha_r8_a8/logs
+train_manifest: datasets/metadatas/single_speaker_train_datas.jsonl
+val_manifest: null
+valid_interval: 200
+warmup_steps: 10
+weight_decay: 0.01

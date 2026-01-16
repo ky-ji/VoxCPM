@@ -1,0 +1,15 @@
+{
+  "exp_type": "rank_alpha",
+  "exp_name": "r32_a64",
+  "exp_config": {
+    "name": "r32_a64",
+    "r": 32,
+    "alpha": 64
+  },
+  "checkpoint": "/mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_rank_alpha_r32_a64/step_0001600",
+  "metrics": {
+    "wer": null,
+    "asv": NaN,
+    "asv_var": NaN
+  }
+}

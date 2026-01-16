@@ -1,0 +1,4210 @@
+[
+  {
+    "index": 0,
+    "text": "为将军大人实现「永恒」，这就是我的「愿望」。",
+    "speaker": "九条裟罗",
+    "speaker_id": 31,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/0_九条裟罗.wav",
+    "status": "success"
+  },
+  {
+    "index": 1,
+    "text": "和这杯酒相比，我之前自以为已经做出突破的那杯酒，简直不值一提。",
+    "speaker": "康纳",
+    "speaker_id": 181,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/1_康纳.wav",
+    "status": "success"
+  },
+  {
+    "index": 2,
+    "text": "没什么，也是为了大家嘛。",
+    "speaker": "芭芭拉",
+    "speaker_id": 403,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/2_芭芭拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 3,
+    "text": "没关系啦，我不是总来帮你们做家务的嘛。最近是因为烟花会的事在忙，之后我还会经常来的。",
+    "speaker": "宵宫",
+    "speaker_id": 155,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/3_宵宫.wav",
+    "status": "success"
+  },
+  {
+    "index": 4,
+    "text": "是有钱到了从来不用省一些「小钱」的地步吗！",
+    "speaker": "派蒙",
+    "speaker_id": 289,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/4_派蒙.wav",
+    "status": "success"
+  },
+  {
+    "index": 5,
+    "text": "怎么说呢，作为店长听到这样的消息还挺开心的。",
+    "speaker": "玛格丽特",
+    "speaker_id": 316,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/5_玛格丽特.wav",
+    "status": "success"
+  },
+  {
+    "index": 6,
+    "text": "旅行者，请尽快将它回收！",
+    "speaker": "「式大将」",
+    "speaker_id": 3,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/6_「式大将」.wav",
+    "status": "success"
+  },
+  {
+    "index": 7,
+    "text": "话说完了吗？话说完了，就给本大爷消停一会儿吧。",
+    "speaker": "荒泷一斗",
+    "speaker_id": 408,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/7_荒泷一斗.wav",
+    "status": "success"
+  },
+  {
+    "index": 8,
+    "text": "哎呀，一下子就困起来了…",
+    "speaker": "早柚",
+    "speaker_id": 222,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/8_早柚.wav",
+    "status": "success"
+  },
+  {
+    "index": 9,
+    "text": "只要内容本身有趣，这些专家们可以帮忙往里面加料。",
+    "speaker": "八重神子",
+    "speaker_id": 62,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/9_八重神子.wav",
+    "status": "success"
+  },
+  {
+    "index": 10,
+    "text": "嗯嗯，比如说药膳？",
+    "speaker": "香菱",
+    "speaker_id": 506,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/10_香菱.wav",
+    "status": "success"
+  },
+  {
+    "index": 11,
+    "text": "也不必觉得为难，今天这片树林里什么事都没有发生，不是吗？",
+    "speaker": "神里绫华",
+    "speaker_id": 350,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/11_神里绫华.wav",
+    "status": "success"
+  },
+  {
+    "index": 12,
+    "text": "原来是你们，怪不得能找到如此稀有的浮生石。",
+    "speaker": "百闻",
+    "speaker_id": 338,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/12_百闻.wav",
+    "status": "success"
+  },
+  {
+    "index": 13,
+    "text": "派蒙的想法真好啊…可我是明论派的学员，只有生论派的论文会用到这种资料吧。",
+    "speaker": "莱依拉",
+    "speaker_id": 415,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/13_莱依拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 14,
+    "text": "冒险家总是来这样的地方吗？",
+    "speaker": "埃勒曼",
+    "speaker_id": 116,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/14_埃勒曼.wav",
+    "status": "success"
+  },
+  {
+    "index": 15,
+    "text": "这期间我在附近逛了五圈，喝了七杯酒，还买了几件新衣服呢。",
+    "speaker": "迪希雅",
+    "speaker_id": 450,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/15_迪希雅.wav",
+    "status": "success"
+  },
+  {
+    "index": 16,
+    "text": "材料已经准备好了吗？",
+    "speaker": "重云",
+    "speaker_id": 455,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/16_重云.wav",
+    "status": "success"
+  },
+  {
+    "index": 17,
+    "text": "让我再想想。在我想的时候，你就利用你们那些无敌的忍者，再去办几个爱管闲事的天领奉行众吧。",
+    "speaker": "稻生",
+    "speaker_id": 353,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/17_稻生.wav",
+    "status": "success"
+  },
+  {
+    "index": 18,
+    "text": "你跟我们提过，吃喝原是人间盛事，因为吃要吃最好的灵气，喝要喝天地之精华…",
+    "speaker": "萍姥姥",
+    "speaker_id": 422,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/18_萍姥姥.wav",
+    "status": "success"
+  },
+  {
+    "index": 19,
+    "text": "我们就在这里告别吧，谢谢您带我进到城内。",
+    "speaker": "流浪者",
+    "speaker_id": 290,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/19_流浪者.wav",
+    "status": "success"
+  },
+  {
+    "index": 20,
+    "text": "但如果是一位教养良好的贵族，就能轻松通过，片叶不沾身，全程保持优雅。",
+    "speaker": "优菈",
+    "speaker_id": 49,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/20_优菈.wav",
+    "status": "success"
+  },
+  {
+    "index": 21,
+    "text": "刚才我在馆里打扫的时候，外面突然吵闹了起来。",
+    "speaker": "蓝川丞",
+    "speaker_id": 426,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/21_蓝川丞.wav",
+    "status": "success"
+  },
+  {
+    "index": 22,
+    "text": "璃月港里的凡人，时常会将「契约」抛之脑后，又极善混淆黑白…",
+    "speaker": "留云借风真君",
+    "speaker_id": 334,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/22_留云借风真君.wav",
+    "status": "success"
+  },
+  {
+    "index": 23,
+    "text": "「让」这个字，不够精准。我们之间向来是公平交易。",
+    "speaker": "凝光",
+    "speaker_id": 72,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/23_凝光.wav",
+    "status": "success"
+  },
+  {
+    "index": 24,
+    "text": "羽毛的色彩尤其丰富，让人看见了就很喜欢。",
+    "speaker": "瑶瑶",
+    "speaker_id": 328,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/24_瑶瑶.wav",
+    "status": "success"
+  },
+  {
+    "index": 25,
+    "text": "培育起来很花功夫的，希望我的培养方法不会损失了它的花期。",
+    "speaker": "唐娜",
+    "speaker_id": 107,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/25_唐娜.wav",
+    "status": "success"
+  },
+  {
+    "index": 26,
+    "text": "我从其他渠道拿到了情报，执行官「富人」插手干预了。",
+    "speaker": "夜兰",
+    "speaker_id": 127,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/26_夜兰.wav",
+    "status": "success"
+  },
+  {
+    "index": 27,
+    "text": "如今时局安稳，放霄灯这一习俗也渐渐转为了纪念仪式。对璃月人而言，灯火传承，意味着英魂不灭。",
+    "speaker": "钟离",
+    "speaker_id": 459,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/27_钟离.wav",
+    "status": "success"
+  },
+  {
+    "index": 28,
+    "text": "一切都是为了对抗「磨损」。",
+    "speaker": "雷电将军",
+    "speaker_id": 498,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/28_雷电将军.wav",
+    "status": "success"
+  },
+  {
+    "index": 29,
+    "text": "我呢，不是特别喜欢那些粗制的食物。在我看来，就算是一条普普通通的鱼也要烧得好吃才行，吃东西本应是让人身心愉快的事情，怎么能将就呢？",
+    "speaker": "枫原万叶",
+    "speaker_id": 259,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/29_枫原万叶.wav",
+    "status": "success"
+  },
+  {
+    "index": 30,
+    "text": "柯莱最近怎么样？",
+    "speaker": "赛诺",
+    "speaker_id": 440,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/30_赛诺.wav",
+    "status": "success"
+  },
+  {
+    "index": 31,
+    "text": "哦，我知道了，果然只是梦而已。毕竟它还是这个样子。",
+    "speaker": "凯西娅",
+    "speaker_id": 75,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/31_凯西娅.wav",
+    "status": "success"
+  },
+  {
+    "index": 32,
+    "text": "还记得那句话吗？「此处长眠着我等忠诚的祭司，卡萨勒。他智慧如众人中的奇迹，又堪赞美与歌颂。」",
+    "speaker": "拉赫曼",
+    "speaker_id": 207,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/32_拉赫曼.wav",
+    "status": "success"
+  },
+  {
+    "index": 33,
+    "text": "怎么样，要来试一试吗？",
+    "speaker": "西拉杰",
+    "speaker_id": 431,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/33_西拉杰.wav",
+    "status": "success"
+  },
+  {
+    "index": 34,
+    "text": "解释起来挺复杂，用装饰品的说法大家都容易理解。",
+    "speaker": "玛乔丽",
+    "speaker_id": 314,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/34_玛乔丽.wav",
+    "status": "success"
+  },
+  {
+    "index": 35,
+    "text": "休息？可是…还有不少工作等着我去完成。",
+    "speaker": "诺艾尔",
+    "speaker_id": 435,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/35_诺艾尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 36,
+    "text": "没错，在漫长的时间里，雷暴的规模和形态从来没有变化。但现在，它好像有靠近稻妻岛屿的趋势。",
+    "speaker": "托马",
+    "speaker_id": 206,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/36_托马.wav",
+    "status": "success"
+  },
+  {
+    "index": 37,
+    "text": "我们作为学生，除了听课，还需要作业练习。",
+    "speaker": "凯亚",
+    "speaker_id": 73,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/37_凯亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 38,
+    "text": "适应以后，就试着运用它们吧。",
+    "speaker": "魈",
+    "speaker_id": 511,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/38_魈.wav",
+    "status": "success"
+  },
+  {
+    "index": 39,
+    "text": "是，是你？你想干什么？我，我可警告你不要乱来啊，不，不然的话…",
+    "speaker": "博易",
+    "speaker_id": 87,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/39_博易.wav",
+    "status": "success"
+  },
+  {
+    "index": 40,
+    "text": "而如今的情况更加复杂，被虚界黑雾压制的光界和人界之物似乎停滞了下来。",
+    "speaker": "阿祇",
+    "speaker_id": 487,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/40_阿祇.wav",
+    "status": "success"
+  },
+  {
+    "index": 41,
+    "text": "有几个词，可莉不认识…",
+    "speaker": "可莉",
+    "speaker_id": 99,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/41_可莉.wav",
+    "status": "success"
+  },
+  {
+    "index": 42,
+    "text": "幸好…损伤情况不算严重。根系的养护工作，之后交给社奉行即可。",
+    "speaker": "影",
+    "speaker_id": 184,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/42_影.wav",
+    "status": "success"
+  },
+  {
+    "index": 43,
+    "text": "我想把「独眼小宝」放飞到天上，让更多的小伙伴认识它！",
+    "speaker": "托克",
+    "speaker_id": 205,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/43_托克.wav",
+    "status": "success"
+  },
+  {
+    "index": 44,
+    "text": "哎呀呀…这几天，酒馆里的人可以说是络绎不绝啊。",
+    "speaker": "卢卡",
+    "speaker_id": 90,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/44_卢卡.wav",
+    "status": "success"
+  },
+  {
+    "index": 45,
+    "text": "「这两个月，我们遇到了一个意想不到的人——愚人众的执行官『队长』。」",
+    "speaker": "米卡",
+    "speaker_id": 358,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/45_米卡.wav",
+    "status": "success"
+  },
+  {
+    "index": 46,
+    "text": "要是能给你们画一幅他的肖像画就好了，但是我的画技也远远不如他…",
+    "speaker": "砂糖",
+    "speaker_id": 346,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/46_砂糖.wav",
+    "status": "success"
+  },
+  {
+    "index": 47,
+    "text": "那么回答我的问题吧。你们为什么要偷走天空之琴？",
+    "speaker": "迪卢克",
+    "speaker_id": 447,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/47_迪卢克.wav",
+    "status": "success"
+  },
+  {
+    "index": 48,
+    "text": "对哦…是我们没有考虑周到…",
+    "speaker": "绘星",
+    "speaker_id": 365,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/48_绘星.wav",
+    "status": "success"
+  },
+  {
+    "index": 49,
+    "text": "这样可以吗，艾尔海森大人？",
+    "speaker": "麦凯什",
+    "speaker_id": 517,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/49_麦凯什.wav",
+    "status": "success"
+  },
+  {
+    "index": 50,
+    "text": "哈哈，说不上结论，很多都是推演，以及我的大胆猜测。",
+    "speaker": "蒂玛乌斯",
+    "speaker_id": 425,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/50_蒂玛乌斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 51,
+    "text": "那个多半是吓你们的吧。",
+    "speaker": "鹿野院平藏",
+    "speaker_id": 516,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/51_鹿野院平藏.wav",
+    "status": "success"
+  },
+  {
+    "index": 52,
+    "text": "来，伸手，给你糖。不管你想问什么问题，或者是有别的事情要找我，都晚点再说了。",
+    "speaker": "珐露珊",
+    "speaker_id": 321,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/52_珐露珊.wav",
+    "status": "success"
+  },
+  {
+    "index": 53,
+    "text": "虽然其中融入了些她的风格和趣味…但愿不会让你们对仙人有所误解。",
+    "speaker": "甘雨",
+    "speaker_id": 330,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/53_甘雨.wav",
+    "status": "success"
+  },
+  {
+    "index": 54,
+    "text": "不，不用。我认为你答得很好。之前请几位朋友试听过这首曲子。说实话…你的答案，居然跟她们差不多。",
+    "speaker": "辛焱",
+    "speaker_id": 444,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/54_辛焱.wav",
+    "status": "success"
+  },
+  {
+    "index": 55,
+    "text": "原来如此，你将见过的景物进行了这样的组合。",
+    "speaker": "纳西妲",
+    "speaker_id": 363,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/55_纳西妲.wav",
+    "status": "success"
+  },
+  {
+    "index": 56,
+    "text": "罢了，诸位仙家都同意的话，我也不再执着了。",
+    "speaker": "削月筑阳真君",
+    "speaker_id": 78,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/56_削月筑阳真君.wav",
+    "status": "success"
+  },
+  {
+    "index": 57,
+    "text": "毕竟它们大概只会把书本点着来取暖。",
+    "speaker": "丽莎",
+    "speaker_id": 22,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/57_丽莎.wav",
+    "status": "success"
+  },
+  {
+    "index": 58,
+    "text": "而且位置也有些偏深，嗯…我比较喜欢露天开阔的店呢。",
+    "speaker": "云堇",
+    "speaker_id": 35,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/58_云堇.wav",
+    "status": "success"
+  },
+  {
+    "index": 59,
+    "text": "这可是吟游诗人的小秘密，哼哼。",
+    "speaker": "温迪",
+    "speaker_id": 304,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/59_温迪.wav",
+    "status": "success"
+  },
+  {
+    "index": 60,
+    "text": "你可以坐来我的身旁，或者…更随意一些，只要是能让你放松下来的姿势都可以。",
+    "speaker": "坎蒂丝",
+    "speaker_id": 115,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/60_坎蒂丝.wav",
+    "status": "success"
+  },
+  {
+    "index": 61,
+    "text": "在这里种葡萄，难道是想效仿晨曦酒庄的样子，自己酿酒？",
+    "speaker": "罗莎莉亚",
+    "speaker_id": 373,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/61_罗莎莉亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 62,
+    "text": "所以如果兴叔能够同意，我便去和若心管事商量，从庄里的保障款中拿出一笔，就作为给你的日照补偿款…",
+    "speaker": "北斗",
+    "speaker_id": 84,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/62_北斗.wav",
+    "status": "success"
+  },
+  {
+    "index": 63,
+    "text": "可能是与同样覆灭了的其它古文明，同病相怜的缘故，它们才常常驻留在各类遗迹中，休眠假寐。",
+    "speaker": "戴因斯雷布",
+    "speaker_id": 202,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/63_戴因斯雷布.wav",
+    "status": "success"
+  },
+  {
+    "index": 64,
+    "text": "日落果口味的糖其实在四号盒子。这样吧，毕竟节日还是大家开心更重要，这两盒糖果你们就都拿去吧！",
+    "speaker": "毗伽尔",
+    "speaker_id": 277,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/64_毗伽尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 65,
+    "text": "海祇岛向往和平，但也要有自保的能力。既然你们还有战斗意志，就从今天开始魔鬼训练。",
+    "speaker": "珊瑚宫心海",
+    "speaker_id": 320,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/65_珊瑚宫心海.wav",
+    "status": "success"
+  },
+  {
+    "index": 66,
+    "text": "香菱选手携带的那位神秘帮工似乎去帮对手了！评委团，请问这件事是合理的吗！",
+    "speaker": "烟绯",
+    "speaker_id": 307,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/66_烟绯.wav",
+    "status": "success"
+  },
+  {
+    "index": 67,
+    "text": "你们应该听说过塔杰吧？特别是纳比尔，风纪官中应该没有不认识塔杰的人才对。",
+    "speaker": "奥泰巴",
+    "speaker_id": 141,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/67_奥泰巴.wav",
+    "status": "success"
+  },
+  {
+    "index": 68,
+    "text": "我明明也有神之眼，却没办法帮上什么忙…",
+    "speaker": "柯莱",
+    "speaker_id": 264,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/68_柯莱.wav",
+    "status": "success"
+  },
+  {
+    "index": 69,
+    "text": "我也是第一次经手「翠珏岩」，也没法分辨…不过既然客人坚持说是，我也就随他了…",
+    "speaker": "石头",
+    "speaker_id": 344,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/69_石头.wav",
+    "status": "success"
+  },
+  {
+    "index": 70,
+    "text": "呵呵，那便好。这样的话…",
+    "speaker": "柊慎介",
+    "speaker_id": 262,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/70_柊慎介.wav",
+    "status": "success"
+  },
+  {
+    "index": 71,
+    "text": "尘归尘，土归土…",
+    "speaker": "阿贝多",
+    "speaker_id": 492,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/71_阿贝多.wav",
+    "status": "success"
+  },
+  {
+    "index": 72,
+    "text": "嗯，那就都试试好了。越是现在这种场合，越要稳定精神。",
+    "speaker": "久岐忍",
+    "speaker_id": 24,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/72_久岐忍.wav",
+    "status": "success"
+  },
+  {
+    "index": 73,
+    "text": "因为在他到来之前，我曾对继承「明镜止水流」志在必得。",
+    "speaker": "安西",
+    "speaker_id": 151,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/73_安西.wav",
+    "status": "success"
+  },
+  {
+    "index": 74,
+    "text": "哎，讲真，他出手可比你阔绰不少呢。",
+    "speaker": "阿二",
+    "speaker_id": 467,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/74_阿二.wav",
+    "status": "success"
+  },
+  {
+    "index": 75,
+    "text": "你可是奥兹啊，那不如到我身边来。毕竟，「菲谢尔就是要与奥兹搭档的呢」。",
+    "speaker": "幽夜菲谢尔",
+    "speaker_id": 178,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/75_幽夜菲谢尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 76,
+    "text": "如果有一天，他们也会变成我这个样子，我倒宁可他们一直停在那里，不要再往前走了…",
+    "speaker": "土门",
+    "speaker_id": 114,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/76_土门.wav",
+    "status": "success"
+  },
+  {
+    "index": 77,
+    "text": "其中也有「这本小说真厉害！」的获奖作品，是刚刚才整理成册开始贩卖的。",
+    "speaker": "黑田",
+    "speaker_id": 522,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/77_黑田.wav",
+    "status": "success"
+  },
+  {
+    "index": 78,
+    "text": "后来我就听说，家里的仓库着火了，他和买家都不见了。",
+    "speaker": "长门幸子",
+    "speaker_id": 464,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/78_长门幸子.wav",
+    "status": "success"
+  },
+  {
+    "index": 79,
+    "text": "好——嘞！顺利通过。",
+    "speaker": "安柏",
+    "speaker_id": 149,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/79_安柏.wav",
+    "status": "success"
+  },
+  {
+    "index": 80,
+    "text": "是不是也该邀请一些经常访问离岛的商会主管呢？",
+    "speaker": "松浦",
+    "speaker_id": 255,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/80_松浦.wav",
+    "status": "success"
+  },
+  {
+    "index": 81,
+    "text": "我之前听一个来酒馆喝酒的冒险家说，他曾经深入达达乌帕谷，在深处的一个丘丘人部落的烹饪锅里发现了一种饮品。",
+    "speaker": "迪奥娜",
+    "speaker_id": 448,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/81_迪奥娜.wav",
+    "status": "success"
+  },
+  {
+    "index": 82,
+    "text": "对对对，你知道就行，别说出去啊！千万别说出去！",
+    "speaker": "卡维",
+    "speaker_id": 89,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/82_卡维.wav",
+    "status": "success"
+  },
+  {
+    "index": 83,
+    "text": "之前有一位小友自称「真剑斗虫大鬼王」，老大听说后很不服气，就向他发起了挑战。如果那位小友输了，就要让出这个称号。",
+    "speaker": "阿晃",
+    "speaker_id": 485,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/83_阿晃.wav",
+    "status": "success"
+  },
+  {
+    "index": 84,
+    "text": "哎呀哎呀，我的神之眼亮晶晶的，很漂亮吧？既然看到了这么漂亮的东西，你是不是应该付摩拉呢？",
+    "speaker": "多莉",
+    "speaker_id": 126,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/84_多莉.wav",
+    "status": "success"
+  },
+  {
+    "index": 85,
+    "text": "哎呀，菜谱写好了吗？",
+    "speaker": "木南杏奈",
+    "speaker_id": 239,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/85_木南杏奈.wav",
+    "status": "success"
+  },
+  {
+    "index": 86,
+    "text": "世上第一枚摩拉，一定蕴含着最强的力量。所以我的下一本历史著作，就是要大胆论证我十年来潜心研究的最新成果！",
+    "speaker": "翰学",
+    "speaker_id": 377,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/86_翰学.wav",
+    "status": "success"
+  },
+  {
+    "index": 87,
+    "text": "很长时间以来我都是一个人冒险，有人陪伴的感觉真是又开心又怀念呢，嘿嘿。",
+    "speaker": "班尼特",
+    "speaker_id": 323,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/87_班尼特.wav",
+    "status": "success"
+  },
+  {
+    "index": 88,
+    "text": "啊，您应该就是上面说的…会来协助我们的那位旅行者吧？",
+    "speaker": "木村",
+    "speaker_id": 241,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/88_木村.wav",
+    "status": "success"
+  },
+  {
+    "index": 89,
+    "text": "歌谣，我说给，师父听。",
+    "speaker": "雷泽",
+    "speaker_id": 497,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/89_雷泽.wav",
+    "status": "success"
+  },
+  {
+    "index": 90,
+    "text": "马上就到与珊瑚宫大人约定的日子了，我们也该出发了。",
+    "speaker": "哲平",
+    "speaker_id": 106,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/90_哲平.wav",
+    "status": "success"
+  },
+  {
+    "index": 91,
+    "text": "不停下整理的话，回头就写不成稿子了——主编，你也来看看吧！",
+    "speaker": "诗筠",
+    "speaker_id": 434,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/91_诗筠.wav",
+    "status": "success"
+  },
+  {
+    "index": 92,
+    "text": "这里就是诗中指的「墟散人离处」，据说曾经有很多宝藏。",
+    "speaker": "金忽律",
+    "speaker_id": 458,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/92_金忽律.wav",
+    "status": "success"
+  },
+  {
+    "index": 93,
+    "text": "我记得要找他的话，就到居民区海边的树下看看吧，那是平时我们和他接头的地点。",
+    "speaker": "久利须",
+    "speaker_id": 23,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/93_久利须.wav",
+    "status": "success"
+  },
+  {
+    "index": 94,
+    "text": "据我所知，现阶段稻妻的局势还没完全稳定下来。像这样的秘境应该归天领奉行处理，可天领奉行人手短缺，不足以控住全局。",
+    "speaker": "公子",
+    "speaker_id": 64,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/94_公子.wav",
+    "status": "success"
+  },
+  {
+    "index": 95,
+    "text": "哼，就算是我也知道劳逸结合的道理哦。",
+    "speaker": "刻晴",
+    "speaker_id": 77,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/95_刻晴.wav",
+    "status": "success"
+  },
+  {
+    "index": 96,
+    "text": "没想到蒙德这种地方…居然也有人…参透书中的秘密…",
+    "speaker": "深渊法师",
+    "speaker_id": 298,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/96_深渊法师.wav",
+    "status": "success"
+  },
+  {
+    "index": 97,
+    "text": "希望他一切安全…",
+    "speaker": "李当",
+    "speaker_id": 248,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/97_李当.wav",
+    "status": "success"
+  },
+  {
+    "index": 98,
+    "text": "呵呵，其实我今天来这里的一个目的，就是想跟你们解释清这件事的来龙去脉。",
+    "speaker": "神里绫人",
+    "speaker_id": 349,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/98_神里绫人.wav",
+    "status": "success"
+  },
+  {
+    "index": 99,
+    "text": "旅行者，我已经听说了，那个笨贼就由我们来看守，谢谢你们帮忙。",
+    "speaker": "嘉义",
+    "speaker_id": 111,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/99_嘉义.wav",
+    "status": "success"
+  },
+  {
+    "index": 100,
+    "text": "话说回来，这片岛屿…",
+    "speaker": "琴",
+    "speaker_id": 327,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/100_琴.wav",
+    "status": "success"
+  },
+  {
+    "index": 101,
+    "text": "要是你早点告诉我们，我们早就拆穿这个谎言了。",
+    "speaker": "小龙",
+    "speaker_id": 162,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/101_小龙.wav",
+    "status": "success"
+  },
+  {
+    "index": 102,
+    "text": "第二，现在是教令院造神计划的关键阶段，大风纪官一职出现异常，必定会招致怀疑。",
+    "speaker": "艾尔海森",
+    "speaker_id": 398,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/102_艾尔海森.wav",
+    "status": "success"
+  },
+  {
+    "index": 103,
+    "text": "就是因为当时被打败了，才会被白铁小堇瓜大人斗虫时的英姿打动吧。",
+    "speaker": "阿守",
+    "speaker_id": 477,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/103_阿守.wav",
+    "status": "success"
+  },
+  {
+    "index": 104,
+    "text": "啊…啊！我明白了！",
+    "speaker": "莫娜",
+    "speaker_id": 413,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/104_莫娜.wav",
+    "status": "success"
+  },
+  {
+    "index": 105,
+    "text": "别说了…我…",
+    "speaker": "知易",
+    "speaker_id": 342,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/105_知易.wav",
+    "status": "success"
+  },
+  {
+    "index": 106,
+    "text": "没错，我走访了各个商会，打听到了最全面的消息。期间不知道吃了多少闭门羹，多亏我技高一筹…",
+    "speaker": "商华",
+    "speaker_id": 109,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/106_商华.wav",
+    "status": "success"
+  },
+  {
+    "index": 107,
+    "text": "该走了。",
+    "speaker": "阿拉夫",
+    "speaker_id": 482,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/107_阿拉夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 108,
+    "text": "喝醉掉进海里、被人嘲笑、被前船队开除的菜鸟居然能当南十字的瞭望手？说出去谁敢信，哈哈。",
+    "speaker": "徐六石",
+    "speaker_id": 185,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/108_徐六石.wav",
+    "status": "success"
+  },
+  {
+    "index": 109,
+    "text": "但是要证明艺术拥有价值，恐怕我们必须要面对这个问题。",
+    "speaker": "妮露",
+    "speaker_id": 144,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/109_妮露.wav",
+    "status": "success"
+  },
+  {
+    "index": 110,
+    "text": "好了，我们也该重新出发了，我可不想错过新生意。",
+    "speaker": "胡桃",
+    "speaker_id": 390,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/110_胡桃.wav",
+    "status": "success"
+  },
+  {
+    "index": 111,
+    "text": "太谢谢你们了，之后也欢迎你们常来啊。",
+    "speaker": "朱老板",
+    "speaker_id": 245,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/111_朱老板.wav",
+    "status": "success"
+  },
+  {
+    "index": 112,
+    "text": "既然如此…",
+    "speaker": "戴派",
+    "speaker_id": 203,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/112_戴派.wav",
+    "status": "success"
+  },
+  {
+    "index": 113,
+    "text": "知道大家过得都很好，我也不想打扰他们的生活。",
+    "speaker": "狼哥",
+    "speaker_id": 313,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/113_狼哥.wav",
+    "status": "success"
+  },
+  {
+    "index": 114,
+    "text": "虽说比起您对骑士团的贡献，这点谢礼不值一提…但，还是希望您能收下。",
+    "speaker": "奥特",
+    "speaker_id": 142,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/114_奥特.wav",
+    "status": "success"
+  },
+  {
+    "index": 115,
+    "text": "如果能找到足够厉害的东西证明自己，家里说不定就会支持我做冒险家了…",
+    "speaker": "杰克",
+    "speaker_id": 251,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/115_杰克.wav",
+    "status": "success"
+  },
+  {
+    "index": 116,
+    "text": "雷神保佑，祝婆婆和她的孙女都能一路平安…",
+    "speaker": "稻城萤美",
+    "speaker_id": 352,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/116_稻城萤美.wav",
+    "status": "success"
+  },
+  {
+    "index": 117,
+    "text": "我叫的是卫兵，你来干什么？",
+    "speaker": "阿扎尔",
+    "speaker_id": 481,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/117_阿扎尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 118,
+    "text": "队长，你还记得我们吗？当时打仗的时候，我和将司在伤兵营，哲平带你来见我们，你还给我们找了药呢。",
+    "speaker": "德田",
+    "speaker_id": 187,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/118_德田.wav",
+    "status": "success"
+  },
+  {
+    "index": 119,
+    "text": "大贤者说「你们就好好庆祝神明的诞生吧」，这句话有什么深意吗？",
+    "speaker": "荧",
+    "speaker_id": 410,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/119_荧.wav",
+    "status": "success"
+  },
+  {
+    "index": 120,
+    "text": "…呵呵，行。看在你出手这么爽快的份儿上，倒是可以跟你们说几句。",
+    "speaker": "塔里克",
+    "speaker_id": 122,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/120_塔里克.wav",
+    "status": "success"
+  },
+  {
+    "index": 121,
+    "text": "嗯，抱歉，我隐瞒了这件事，因为很难受。",
+    "speaker": "阿娜耶",
+    "speaker_id": 476,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/121_阿娜耶.wav",
+    "status": "success"
+  },
+  {
+    "index": 122,
+    "text": "这…这不是一回事吗？",
+    "speaker": "加藤洋平",
+    "speaker_id": 82,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/122_加藤洋平.wav",
+    "status": "success"
+  },
+  {
+    "index": 123,
+    "text": "「不适」？大哥哥病了吗？那大哥哥一定要注意身体！",
+    "speaker": "小乐",
+    "speaker_id": 157,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/123_小乐.wav",
+    "status": "success"
+  },
+  {
+    "index": 124,
+    "text": "「最终，她以圣裁的雷电击穿龙鳞，在龙血凝成的暴雨中讲演。她说道…」",
+    "speaker": "旁白",
+    "speaker_id": 221,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/124_旁白.wav",
+    "status": "success"
+  },
+  {
+    "index": 125,
+    "text": "唔…这么一说，感觉好像…确实在感应到的声音里能听到乌鸦呱呱乱叫的声音…",
+    "speaker": "「大肉丸」",
+    "speaker_id": 2,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/125_「大肉丸」.wav",
+    "status": "success"
+  },
+  {
+    "index": 126,
+    "text": "我想，那个神秘人…有可能来自教令院。",
+    "speaker": "安普叔",
+    "speaker_id": 148,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/126_安普叔.wav",
+    "status": "success"
+  },
+  {
+    "index": 127,
+    "text": "我听说两位聪明勇敢、能力过人，不知道能否请两位帮忙，一起调查这起罐装知识走私案？",
+    "speaker": "纳比尔",
+    "speaker_id": 362,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/127_纳比尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 128,
+    "text": "令人舒适…",
+    "speaker": "琳琅",
+    "speaker_id": 326,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/128_琳琅.wav",
+    "status": "success"
+  },
+  {
+    "index": 129,
+    "text": "每年我都会带些花回来，心里也一直觉得欠你们一句道歉。",
+    "speaker": "明俊",
+    "speaker_id": 226,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/129_明俊.wav",
+    "status": "success"
+  },
+  {
+    "index": 130,
+    "text": "在训练我们的同时，他仍在不停地磨练自己的剑道，我们也被师父的热情感染，拼命追赶着师父的脚步。",
+    "speaker": "纯也",
+    "speaker_id": 361,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/130_纯也.wav",
+    "status": "success"
+  },
+  {
+    "index": 131,
+    "text": "哈哈哈，迪希雅，你一个佣兵总要外出工作，错失信息也很正常。我们这些常年泡在酒馆里的人，可比你想的要团结。",
+    "speaker": "札齐",
+    "speaker_id": 242,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/131_札齐.wav",
+    "status": "success"
+  },
+  {
+    "index": 132,
+    "text": "放心吧，这次故事的脉络很清晰，顺吉能帮忙写出好东西来的。",
+    "speaker": "阿茂",
+    "speaker_id": 490,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/132_阿茂.wav",
+    "status": "success"
+  },
+  {
+    "index": 133,
+    "text": "唉，不妨事，不妨事。有道是「源于生活，高于生活」，这评书里的事，自然是可以稍作修饰，适当发挥…",
+    "speaker": "田铁嘴",
+    "speaker_id": 331,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/133_田铁嘴.wav",
+    "status": "success"
+  },
+  {
+    "index": 134,
+    "text": "二位请留步。",
+    "speaker": "新之丞",
+    "speaker_id": 220,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/134_新之丞.wav",
+    "status": "success"
+  },
+  {
+    "index": 135,
+    "text": "我肩负着所有成员的厚望，发誓要在这个特别的日子里为芭芭拉大人送上祝福！",
+    "speaker": "艾伯特",
+    "speaker_id": 397,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/135_艾伯特.wav",
+    "status": "success"
+  },
+  {
+    "index": 136,
+    "text": "现在不该停留，还有人需要我们帮助。",
+    "speaker": "埃洛伊",
+    "speaker_id": 119,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/136_埃洛伊.wav",
+    "status": "success"
+  },
+  {
+    "index": 137,
+    "text": "原来他压根不想做成买卖，只是把购物当成「挑战」不肯轻易「言败」！",
+    "speaker": "商人",
+    "speaker_id": 108,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/137_商人.wav",
+    "status": "success"
+  },
+  {
+    "index": 138,
+    "text": "关于那副钗子…",
+    "speaker": "芷巧",
+    "speaker_id": 404,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/138_芷巧.wav",
+    "status": "success"
+  },
+  {
+    "index": 139,
+    "text": "噢，噢我该怎么表现自己呢…",
+    "speaker": "阿诺德",
+    "speaker_id": 491,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/139_阿诺德.wav",
+    "status": "success"
+  },
+  {
+    "index": 140,
+    "text": "…是的，凯亚队长虽然厉害，但总是把我们折腾得够呛…",
+    "speaker": "霍夫曼",
+    "speaker_id": 499,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/140_霍夫曼.wav",
+    "status": "success"
+  },
+  {
+    "index": 141,
+    "text": "见证划时代发现的感觉如何？很不错吧？",
+    "speaker": "丹吉尔",
+    "speaker_id": 19,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/141_丹吉尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 142,
+    "text": "虽然破破烂烂的，不符合贵族的品味，但只能忍耐一下了。",
+    "speaker": "舒伯特",
+    "speaker_id": 393,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/142_舒伯特.wav",
+    "status": "success"
+  },
+  {
+    "index": 143,
+    "text": "所以，无论我用哪种形象示人，都会保留这身「霁青」的色彩。",
+    "speaker": "阿圆",
+    "speaker_id": 471,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/143_阿圆.wav",
+    "status": "success"
+  },
+  {
+    "index": 144,
+    "text": "欸…我只是刚刚办完家里的一些琐事而已，多谢关心。",
+    "speaker": "布兰琪",
+    "speaker_id": 170,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/144_布兰琪.wav",
+    "status": "success"
+  },
+  {
+    "index": 145,
+    "text": "我哪来得及想这些来龙去脉啊，雪山上太冷了，我赶紧催他跟我一起翻山回营地，有什么事等回来再说！",
+    "speaker": "冒失的帕拉德",
+    "speaker_id": 71,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/145_冒失的帕拉德.wav",
+    "status": "success"
+  },
+  {
+    "index": 146,
+    "text": "妮露是我们这些常来大巴扎的人最欣赏的舞者啦，你们身为外乡人，眼光也绝对一流！",
+    "speaker": "胡尚",
+    "speaker_id": 389,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/146_胡尚.wav",
+    "status": "success"
+  },
+  {
+    "index": 147,
+    "text": "谢谢。不过你之前没有处理过这些事，不要勉强。",
+    "speaker": "提纳里",
+    "speaker_id": 211,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/147_提纳里.wav",
+    "status": "success"
+  },
+  {
+    "index": 148,
+    "text": "最近，天领奉行的一位重要人士失踪了，既不见人，也没有办法联系上。",
+    "speaker": "龙二",
+    "speaker_id": 525,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/148_龙二.wav",
+    "status": "success"
+  },
+  {
+    "index": 149,
+    "text": "「阿加霞，我们休息会儿吧…唉，真不知道这些岛上，能不能找到什么可以果腹的东西啊…」",
+    "speaker": "回声海螺",
+    "speaker_id": 112,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/149_回声海螺.wav",
+    "status": "success"
+  },
+  {
+    "index": 150,
+    "text": "哎呀，这位小朋友…这…这个尺寸的迷你面具，还真没有，不好意思。",
+    "speaker": "三田",
+    "speaker_id": 14,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/150_三田.wav",
+    "status": "success"
+  },
+  {
+    "index": 151,
+    "text": "什么？你说师父他不是中邪？",
+    "speaker": "菜菜子",
+    "speaker_id": 418,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/151_菜菜子.wav",
+    "status": "success"
+  },
+  {
+    "index": 152,
+    "text": "呵呵，「玉衡星」派人千叮咛万嘱咐…我怎么敢怠慢呢。",
+    "speaker": "白术",
+    "speaker_id": 335,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/152_白术.wav",
+    "status": "success"
+  },
+  {
+    "index": 153,
+    "text": "你们先出发吧，不必等我。",
+    "speaker": "行秋",
+    "speaker_id": 429,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/153_行秋.wav",
+    "status": "success"
+  },
+  {
+    "index": 154,
+    "text": "嘿，挺好。这玩意还挺少见的，我自己可不知道上哪采…",
+    "speaker": "阿大",
+    "speaker_id": 474,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/154_阿大.wav",
+    "status": "success"
+  },
+  {
+    "index": 155,
+    "text": "你们怎么也来了？",
+    "speaker": "申鹤",
+    "speaker_id": 332,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/155_申鹤.wav",
+    "status": "success"
+  },
+  {
+    "index": 156,
+    "text": "千真万确。",
+    "speaker": "伊利亚斯",
+    "speaker_id": 44,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/156_伊利亚斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 157,
+    "text": "不是自发，而是下意识产生这种愿望。的确很像精神控制呢。",
+    "speaker": "奥兹",
+    "speaker_id": 139,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/157_奥兹.wav",
+    "status": "success"
+  },
+  {
+    "index": 158,
+    "text": "当初除我以外的七神都被召集前往名为坎瑞亚的国度，而我却有另一项更加重要的任务。",
+    "speaker": "大慈树王",
+    "speaker_id": 130,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/158_大慈树王.wav",
+    "status": "success"
+  },
+  {
+    "index": 159,
+    "text": "是啊，今天听斯坦利先生说了他的冒险经历，太精彩了！听得我心潮澎湃。",
+    "speaker": "艾琳",
+    "speaker_id": 399,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/159_艾琳.wav",
+    "status": "success"
+  },
+  {
+    "index": 160,
+    "text": "换个说法…",
+    "speaker": "阿芬迪",
+    "speaker_id": 489,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/160_阿芬迪.wav",
+    "status": "success"
+  },
+  {
+    "index": 161,
+    "text": "虽然大家都说我德高望重，但我也想趁自己还没老糊涂，把天枢星的位置交接出去。",
+    "speaker": "天叔",
+    "speaker_id": 134,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/161_天叔.wav",
+    "status": "success"
+  },
+  {
+    "index": 162,
+    "text": "我知道前路难走，但这是我必须背负的责任。",
+    "speaker": "九条镰治",
+    "speaker_id": 32,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/162_九条镰治.wav",
+    "status": "success"
+  },
+  {
+    "index": 163,
+    "text": "嗨朋友，你的眼神告诉我，你还是很惊讶。",
+    "speaker": "松鼠",
+    "speaker_id": 257,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/163_松鼠.wav",
+    "status": "success"
+  },
+  {
+    "index": 164,
+    "text": "追杀那三个小鬼的事就交给属下吧！",
+    "speaker": "散兵",
+    "speaker_id": 215,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/164_散兵.wav",
+    "status": "success"
+  },
+  {
+    "index": 165,
+    "text": "哈哈，大概是因为想到，那个女人说不定会提出什么捉弄我的要求吧。",
+    "speaker": "五郎",
+    "speaker_id": 36,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/165_五郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 166,
+    "text": "嗯…根据我的经验，最简单的办法就是「敷衍」。",
+    "speaker": "周平",
+    "speaker_id": 102,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/166_周平.wav",
+    "status": "success"
+  },
+  {
+    "index": 167,
+    "text": "「秘密」就因为是「秘密」才有它的味道呢。",
+    "speaker": "莺儿",
+    "speaker_id": 417,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/167_莺儿.wav",
+    "status": "success"
+  },
+  {
+    "index": 168,
+    "text": "希望你从今以后无论去往何处都不要忘记，世界上有那么多爱你的人。",
+    "speaker": "艾莉丝",
+    "speaker_id": 400,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/168_艾莉丝.wav",
+    "status": "success"
+  },
+  {
+    "index": 169,
+    "text": "钟离先生，最近可好啊？嗯…还不错？看来他倒是挺适应作为「凡人」的生活嘛。可恶…竟然把我骗得团团转，只有痛痛快快地交战一场才能平息这份不甘！\\n你说…我打不过他？哈哈哈…",
+    "speaker": "达达利亚",
+    "speaker_id": 446,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/169_达达利亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 170,
+    "text": "这到底是怎么回事？喂，托马——",
+    "speaker": "古泽",
+    "speaker_id": 95,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/170_古泽.wav",
+    "status": "success"
+  },
+  {
+    "index": 171,
+    "text": "我都习惯啦，你总是要做计划之外的烟花。",
+    "speaker": "森彦",
+    "speaker_id": 270,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/171_森彦.wav",
+    "status": "success"
+  },
+  {
+    "index": 172,
+    "text": "那个啊，凝光大人您稍等，我现在就取过来。",
+    "speaker": "星稀",
+    "speaker_id": 229,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/172_星稀.wav",
+    "status": "success"
+  },
+  {
+    "index": 173,
+    "text": "#是啊，当时{M#他}{F#她}们帮了我和我家二少爷的大忙，我还一直没机会道谢呢。",
+    "speaker": "一平",
+    "speaker_id": 9,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/173_一平.wav",
+    "status": "success"
+  },
+  {
+    "index": 174,
+    "text": "但是并没有发现什么问题…可能是当时妖力不稳定，引起的特殊状况。",
+    "speaker": "狐妖",
+    "speaker_id": 309,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/174_狐妖.wav",
+    "status": "success"
+  },
+  {
+    "index": 175,
+    "text": "这不是旅行者吗，今天想来点什么？「万民堂」的口味包你满意！",
+    "speaker": "卯师傅",
+    "speaker_id": 92,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/175_卯师傅.wav",
+    "status": "success"
+  },
+  {
+    "index": 176,
+    "text": "今天不该出门的。",
+    "speaker": "七七",
+    "speaker_id": 11,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/176_七七.wav",
+    "status": "success"
+  },
+  {
+    "index": 177,
+    "text": "芊芊害怕，能不能把他带走？",
+    "speaker": "芊芊",
+    "speaker_id": 401,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/177_芊芊.wav",
+    "status": "success"
+  },
+  {
+    "index": 178,
+    "text": "味道闻起来…还不错呢，你的手艺还可以嘛，真是找对人了。",
+    "speaker": "莎拉",
+    "speaker_id": 411,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/178_莎拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 179,
+    "text": "没错，它对别人来说只是一个传说，对我而言却是真实存在过的家族往事。",
+    "speaker": "德沃沙克",
+    "speaker_id": 186,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/179_德沃沙克.wav",
+    "status": "success"
+  },
+  {
+    "index": 180,
+    "text": "小友，你如今见证了我立本大起大落，也算看了个教训。你以后要谨记于心啊。",
+    "speaker": "立本",
+    "speaker_id": 354,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/180_立本.wav",
+    "status": "success"
+  },
+  {
+    "index": 181,
+    "text": "我知道，签订契约的时候，她也把住址写上了，我给你们在地图上标明。",
+    "speaker": "克罗索",
+    "speaker_id": 61,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/181_克罗索.wav",
+    "status": "success"
+  },
+  {
+    "index": 182,
+    "text": "我想要与人相遇，对我来说，相遇就已经是无比美好的事情了。",
+    "speaker": "迪娜泽黛",
+    "speaker_id": 449,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/182_迪娜泽黛.wav",
+    "status": "success"
+  },
+  {
+    "index": 183,
+    "text": "所以，我下了决心，至少这一次，我希望我是「拉齐」，也希望爸爸能够回到之前的样子。",
+    "speaker": "拉齐",
+    "speaker_id": 208,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/183_拉齐.wav",
+    "status": "success"
+  },
+  {
+    "index": 184,
+    "text": "嘿嘿，我们店里，也存着一张呢。",
+    "speaker": "快刀陈",
+    "speaker_id": 191,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/184_快刀陈.wav",
+    "status": "success"
+  },
+  {
+    "index": 185,
+    "text": "你小子可有段时间没过来了，我听说你前段时间在离岛那边活动，之后就没影了。",
+    "speaker": "安武",
+    "speaker_id": 150,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/185_安武.wav",
+    "status": "success"
+  },
+  {
+    "index": 186,
+    "text": "所以就算现状糟糕，老夫已经遍历无数美好，也没什么不知足的了。",
+    "speaker": "古山",
+    "speaker_id": 94,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/186_古山.wav",
+    "status": "success"
+  },
+  {
+    "index": 187,
+    "text": "千岩牢固，重嶂不移。",
+    "speaker": "逢岩",
+    "speaker_id": 451,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/187_逢岩.wav",
+    "status": "success"
+  },
+  {
+    "index": 188,
+    "text": "就是啊，一个方士为什么要参加试胆大会，还说这里没有鬼，难道你是来砸场子的？",
+    "speaker": "傅三儿",
+    "speaker_id": 58,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/188_傅三儿.wav",
+    "status": "success"
+  },
+  {
+    "index": 189,
+    "text": "那我总不能强塞给他，是吧。",
+    "speaker": "贝雅特丽奇",
+    "speaker_id": 439,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/189_贝雅特丽奇.wav",
+    "status": "success"
+  },
+  {
+    "index": 190,
+    "text": "这样吧，我去找找，你们等我一下！",
+    "speaker": "言笑",
+    "speaker_id": 433,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/190_言笑.wav",
+    "status": "success"
+  },
+  {
+    "index": 191,
+    "text": "太感谢了！",
+    "speaker": "淮安",
+    "speaker_id": 296,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/191_淮安.wav",
+    "status": "success"
+  },
+  {
+    "index": 192,
+    "text": "傻子，傻子，哈哈哈哈哈…",
+    "speaker": "研究员",
+    "speaker_id": 347,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/192_研究员.wav",
+    "status": "success"
+  },
+  {
+    "index": 193,
+    "text": "两位可以当做是小小的考验，就像许多诡异的故事，也总是以看似轻松的日常作为开篇。",
+    "speaker": "巫女",
+    "speaker_id": 167,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/193_巫女.wav",
+    "status": "success"
+  },
+  {
+    "index": 194,
+    "text": "（今天那件首饰是不是买贵了？）",
+    "speaker": "杰娜姬",
+    "speaker_id": 252,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/194_杰娜姬.wav",
+    "status": "success"
+  },
+  {
+    "index": 195,
+    "text": "你、你们在念叨什么呢，这不过是本仙昨晚没睡好…仙力未能通达六脉而已！",
+    "speaker": "掇星攫辰天君",
+    "speaker_id": 210,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/195_掇星攫辰天君.wav",
+    "status": "success"
+  },
+  {
+    "index": 196,
+    "text": "听我讲一个他的故事你们就明白了，他以前经常和町街的小孩子玩猜拳和捉迷藏。",
+    "speaker": "小仓澪",
+    "speaker_id": 159,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/196_小仓澪.wav",
+    "status": "success"
+  },
+  {
+    "index": 197,
+    "text": "斯坦利不会死，因为我就是！…因为我就是…斯坦利…",
+    "speaker": "斯坦利",
+    "speaker_id": 219,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/197_斯坦利.wav",
+    "status": "success"
+  },
+  {
+    "index": 198,
+    "text": "唉，是不是因为没有收入，日子过不下去了，才想要做坏事呢？",
+    "speaker": "古谷升",
+    "speaker_id": 97,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/198_古谷升.wav",
+    "status": "success"
+  },
+  {
+    "index": 199,
+    "text": "你们是…啊，将军大人也在这里！",
+    "speaker": "藤木",
+    "speaker_id": 428,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/199_藤木.wav",
+    "status": "success"
+  },
+  {
+    "index": 200,
+    "text": "少安毋躁，考特里亚先生，一味表达源自教令院的商业诉求，对于从鸣雷之国远道而来的尊贵客人而言，可是大不敬之事啊。",
+    "speaker": "埃尔欣根",
+    "speaker_id": 117,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/200_埃尔欣根.wav",
+    "status": "success"
+  },
+  {
+    "index": 201,
+    "text": "一开始我还以为是来抓人的呢。结果对方的态度特别友好，感觉他很受尊敬。",
+    "speaker": "潮哥",
+    "speaker_id": 305,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/201_潮哥.wav",
+    "status": "success"
+  },
+  {
+    "index": 202,
+    "text": "但也没必要说得这么夸张，凭借你丰富的冒险经验，一定没问题。",
+    "speaker": "鹿野奈奈",
+    "speaker_id": 515,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/202_鹿野奈奈.wav",
+    "status": "success"
+  },
+  {
+    "index": 203,
+    "text": "哈哈哈…这么说也没错。「仙」与「鬼」原本就是一线之隔。",
+    "speaker": "雕像",
+    "speaker_id": 496,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/203_雕像.wav",
+    "status": "success"
+  },
+  {
+    "index": 204,
+    "text": "让那帮做学问的家伙也清醒一下吧。",
+    "speaker": "加萨尼",
+    "speaker_id": 80,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/204_加萨尼.wav",
+    "status": "success"
+  },
+  {
+    "index": 205,
+    "text": "啊呀，昆恩，你好呀。",
+    "speaker": "芙萝拉",
+    "speaker_id": 402,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/205_芙萝拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 206,
+    "text": "艾米尔，艾米尔！",
+    "speaker": "莫塞伊思",
+    "speaker_id": 412,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/206_莫塞伊思.wav",
+    "status": "success"
+  },
+  {
+    "index": 207,
+    "text": "只要打跑了「大貉妖」，我们就随时都可以出门玩啦！",
+    "speaker": "岩夫",
+    "speaker_id": 165,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/207_岩夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 208,
+    "text": "「女士」大人会找到你们，把你们吊起来折磨——到那时可不要连累我啊！",
+    "speaker": "「愚人众」守卫",
+    "speaker_id": 4,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/208_「愚人众」守卫.wav",
+    "status": "success"
+  },
+  {
+    "index": 209,
+    "text": "你在说什么？谁软禁你了！这是谈判！这和刚刚谈的完全不一样！",
+    "speaker": "鹰司进",
+    "speaker_id": 514,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/209_鹰司进.wav",
+    "status": "success"
+  },
+  {
+    "index": 210,
+    "text": "因为那小子什么都好，就是钓技不太行。他在码头钓鱼，偶尔也来我这里售卖。",
+    "speaker": "老孙",
+    "speaker_id": 379,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/210_老孙.wav",
+    "status": "success"
+  },
+  {
+    "index": 211,
+    "text": "愚谬！吾乃断罪之皇女，凡间情愫何至于将我之心灵污扰？",
+    "speaker": "菲谢尔",
+    "speaker_id": 421,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/211_菲谢尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 212,
+    "text": "昨晚我梦到她说想要飞到天上去看看。",
+    "speaker": "畅畅",
+    "speaker_id": 333,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/212_畅畅.wav",
+    "status": "success"
+  },
+  {
+    "index": 213,
+    "text": "是他，庆次郎！",
+    "speaker": "韦尔纳",
+    "speaker_id": 501,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/213_韦尔纳.wav",
+    "status": "success"
+  },
+  {
+    "index": 214,
+    "text": "你…你们是什么人，怎么混进来的？！",
+    "speaker": "「贪婪」的守卫",
+    "speaker_id": 8,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/214_「贪婪」的守卫.wav",
+    "status": "success"
+  },
+  {
+    "index": 215,
+    "text": "啊，托马，你来了？",
+    "speaker": "酒井",
+    "speaker_id": 452,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/215_酒井.wav",
+    "status": "success"
+  },
+  {
+    "index": 216,
+    "text": "好嘞！大姐头。",
+    "speaker": "重佐",
+    "speaker_id": 456,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/216_重佐.wav",
+    "status": "success"
+  },
+  {
+    "index": 217,
+    "text": "在驯兽这一行，我有不少心得，你们需要我指点一下吗？",
+    "speaker": "海妮耶",
+    "speaker_id": 292,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/217_海妮耶.wav",
+    "status": "success"
+  },
+  {
+    "index": 218,
+    "text": "有！全是嘴里没牙的。",
+    "speaker": "阿外",
+    "speaker_id": 473,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/218_阿外.wav",
+    "status": "success"
+  },
+  {
+    "index": 219,
+    "text": "前辈，你们回来了。",
+    "speaker": "慧心",
+    "speaker_id": 199,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/219_慧心.wav",
+    "status": "success"
+  },
+  {
+    "index": 220,
+    "text": "对！「范木堂」的路老爷子可不会听东升的安排，路爷那里准还留有收据。",
+    "speaker": "博来",
+    "speaker_id": 88,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/220_博来.wav",
+    "status": "success"
+  },
+  {
+    "index": 221,
+    "text": "……",
+    "speaker": "罗伊斯",
+    "speaker_id": 370,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/221_罗伊斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 222,
+    "text": "那家伙绝对是什么恐怖的恶灵，或者是妖力充沛的邪恶大妖怪…不管哪个都不是善茬。",
+    "speaker": "河童",
+    "speaker_id": 281,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/222_河童.wav",
+    "status": "success"
+  },
+  {
+    "index": 223,
+    "text": "明白！巡守图还在绘制，还请您等一等。",
+    "speaker": "景澄",
+    "speaker_id": 232,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/223_景澄.wav",
+    "status": "success"
+  },
+  {
+    "index": 224,
+    "text": "距离活动开始还有一会儿，你们可以随意逛逛。",
+    "speaker": "里卡尔",
+    "speaker_id": 454,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/224_里卡尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 225,
+    "text": "就是朔次郎想用来逃跑的那一艘，之前我叫义高他们运到了这里，用的是「暂放违禁品」的说法。",
+    "speaker": "今谷佳祐",
+    "speaker_id": 41,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/225_今谷佳祐.wav",
+    "status": "success"
+  },
+  {
+    "index": 226,
+    "text": "啧，行吧行吧，要不是急着出手，哼…",
+    "speaker": "清刚",
+    "speaker_id": 300,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/226_清刚.wav",
+    "status": "success"
+  },
+  {
+    "index": 227,
+    "text": "<color=#00E1FFFF>「岚生石」</color>在天衡山北部偶尔会有发现记录。",
+    "speaker": "望雅",
+    "speaker_id": 238,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/227_望雅.wav",
+    "status": "success"
+  },
+  {
+    "index": 228,
+    "text": "哈哈，那就一起走吧，路上多几个伴聊聊天。",
+    "speaker": "泰勒",
+    "speaker_id": 285,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/228_泰勒.wav",
+    "status": "success"
+  },
+  {
+    "index": 229,
+    "text": "嗨，算了算了，咱也别在这儿猜了。那边的千岩军好像要发通告了，先听听人家总务司怎么说吧。",
+    "speaker": "老高",
+    "speaker_id": 384,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/229_老高.wav",
+    "status": "success"
+  },
+  {
+    "index": 230,
+    "text": "对，好险，若不是「小王子」大人提醒，我差点就忘记了。每个要成为牌手的人都可以得到「秘典之盒」。",
+    "speaker": "恕筠",
+    "speaker_id": 192,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/230_恕筠.wav",
+    "status": "success"
+  },
+  {
+    "index": 231,
+    "text": "逃出来之后，我在海上漂了好多天，食物和水都用光了，当时还以为自己已经走到尽头，两眼一黑，晕了过去。",
+    "speaker": "竺子",
+    "speaker_id": 355,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/231_竺子.wav",
+    "status": "success"
+  },
+  {
+    "index": 232,
+    "text": "我认为只有这样的回报，才配得上您的身份！",
+    "speaker": "桂一",
+    "speaker_id": 268,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/232_桂一.wav",
+    "status": "success"
+  },
+  {
+    "index": 233,
+    "text": "唉，算了，被你听到了吧？",
+    "speaker": "周良",
+    "speaker_id": 103,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/233_周良.wav",
+    "status": "success"
+  },
+  {
+    "index": 234,
+    "text": "不过他住的地方很难找，要先沿着轻策庄后山的栈道一路爬上去…",
+    "speaker": "纪芳",
+    "speaker_id": 359,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/234_纪芳.wav",
+    "status": "success"
+  },
+  {
+    "index": 235,
+    "text": "#我听说了哦，{NICKNAME}。",
+    "speaker": "凯瑟琳",
+    "speaker_id": 74,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/235_凯瑟琳.wav",
+    "status": "success"
+  },
+  {
+    "index": 236,
+    "text": "…呜…您饶了我…饶了我吧…别、别说气概…温度…温度也感觉不到了…",
+    "speaker": "加藤信悟",
+    "speaker_id": 81,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/236_加藤信悟.wav",
+    "status": "success"
+  },
+  {
+    "index": 237,
+    "text": "要我说，她一定有什么大家都不知道的宝物。",
+    "speaker": "六指乔瑟",
+    "speaker_id": 65,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/237_六指乔瑟.wav",
+    "status": "success"
+  },
+  {
+    "index": 238,
+    "text": "我、我叫伊萨克…你们要帮我找爷爷，对不对？",
+    "speaker": "伊萨克",
+    "speaker_id": 48,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/238_伊萨克.wav",
+    "status": "success"
+  },
+  {
+    "index": 239,
+    "text": "是真的！我难得一大早出来散心，道听途说这边有新鲜的莓果…",
+    "speaker": "愚人众先遣队",
+    "speaker_id": 196,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/239_愚人众先遣队.wav",
+    "status": "success"
+  },
+  {
+    "index": 240,
+    "text": "我们就想，让芭芭拉小姐把自己的假期行程报备一下，要真的需要我们出面解围，那我们也好及时赶过去。",
+    "speaker": "维多利亚",
+    "speaker_id": 368,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/240_维多利亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 241,
+    "text": "哈哈，怎么会呢，这是在替诺艾尔庆祝嘛。",
+    "speaker": "塞琉斯",
+    "speaker_id": 124,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/241_塞琉斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 242,
+    "text": "嗯…谁？是提纳里吗…啊！",
+    "speaker": "海芭夏",
+    "speaker_id": 294,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/242_海芭夏.wav",
+    "status": "success"
+  },
+  {
+    "index": 243,
+    "text": "那可真是帮了大忙了，我这就告诉你们那些丘丘人去往的大致位置…",
+    "speaker": "玥辉",
+    "speaker_id": 317,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/243_玥辉.wav",
+    "status": "success"
+  },
+  {
+    "index": 244,
+    "text": "再见，你们也可以学学我，凡事想开一点。",
+    "speaker": "鲁哈维",
+    "speaker_id": 512,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/244_鲁哈维.wav",
+    "status": "success"
+  },
+  {
+    "index": 245,
+    "text": "啊是是是…旅行者，我们一定会好好感谢你的！",
+    "speaker": "大和田",
+    "speaker_id": 129,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/245_大和田.wav",
+    "status": "success"
+  },
+  {
+    "index": 246,
+    "text": "我是哥哥嘛，应该照顾她，但妈妈说，家里穷，要节约，不让我买零食…",
+    "speaker": "大隆",
+    "speaker_id": 133,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/246_大隆.wav",
+    "status": "success"
+  },
+  {
+    "index": 247,
+    "text": "这话怎么听着…有点怪。",
+    "speaker": "洛成",
+    "speaker_id": 288,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/247_洛成.wav",
+    "status": "success"
+  },
+  {
+    "index": 248,
+    "text": "七叶之下，唯我长存！",
+    "speaker": "七叶寂照秘密主",
+    "speaker_id": 12,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/248_七叶寂照秘密主.wav",
+    "status": "success"
+  },
+  {
+    "index": 249,
+    "text": "不不不，怎么可能呢，谢谢放过，谢谢大人有大量！",
+    "speaker": "飞飞",
+    "speaker_id": 505,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/249_飞飞.wav",
+    "status": "success"
+  },
+  {
+    "index": 250,
+    "text": "鬼族都有点害怕豆子，他尤其害怕，据说连碰一下都不行。",
+    "speaker": "珊瑚",
+    "speaker_id": 319,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/250_珊瑚.wav",
+    "status": "success"
+  },
+  {
+    "index": 251,
+    "text": "它们估计现在正在潜下深处，准备拯救那些被囚禁的同伴吧。如此一来，血枝珊瑚的来源就断绝了。",
+    "speaker": "自称「渊上」之物",
+    "speaker_id": 391,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/251_自称「渊上」之物.wav",
+    "status": "success"
+  },
+  {
+    "index": 252,
+    "text": "呃…这个…那个…",
+    "speaker": "阿洛瓦",
+    "speaker_id": 486,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/252_阿洛瓦.wav",
+    "status": "success"
+  },
+  {
+    "index": 253,
+    "text": "尊贵的公主，请允许我向那恶龙挑战。",
+    "speaker": "侍从丙",
+    "speaker_id": 52,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/253_侍从丙.wav",
+    "status": "success"
+  },
+  {
+    "index": 254,
+    "text": "老鼠，你们是从哪里爬出来的…",
+    "speaker": "债务处理人",
+    "speaker_id": 55,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/254_债务处理人.wav",
+    "status": "success"
+  },
+  {
+    "index": 255,
+    "text": "那个，欢迎队长回海祇岛！我们这边没什么事，一切安好！",
+    "speaker": "嘉久",
+    "speaker_id": 110,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/255_嘉久.wav",
+    "status": "success"
+  },
+  {
+    "index": 256,
+    "text": "看来确实有效果。可以啊哲平，等我康复了，一定跟你再好好切磋切磋。",
+    "speaker": "将司",
+    "speaker_id": 156,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/256_将司.wav",
+    "status": "success"
+  },
+  {
+    "index": 257,
+    "text": "哼，明明他自己也一直不干不净的…",
+    "speaker": "东升",
+    "speaker_id": 17,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/257_东升.wav",
+    "status": "success"
+  },
+  {
+    "index": 258,
+    "text": "草神大人居然会亲自参加这个活动…做梦也不过如此吧。",
+    "speaker": "皮特",
+    "speaker_id": 339,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/258_皮特.wav",
+    "status": "success"
+  },
+  {
+    "index": 259,
+    "text": "啊，对了！看到这些碎片才想起来，我也有些东西要送给你们。",
+    "speaker": "昆钧",
+    "speaker_id": 224,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/259_昆钧.wav",
+    "status": "success"
+  },
+  {
+    "index": 260,
+    "text": "保证是小时候的味道，他一定会很喜欢的。",
+    "speaker": "小五",
+    "speaker_id": 158,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/260_小五.wav",
+    "status": "success"
+  },
+  {
+    "index": 261,
+    "text": "这帮贼人确是不晓仙威，但你们，也同样无礼至极。",
+    "speaker": "理水叠山真君",
+    "speaker_id": 324,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/261_理水叠山真君.wav",
+    "status": "success"
+  },
+  {
+    "index": 262,
+    "text": "醉到尽兴当然是件好事——醉倒在酒馆里就是件麻烦事了。",
+    "speaker": "查尔斯",
+    "speaker_id": 263,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/262_查尔斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 263,
+    "text": "居然是你们…呃咳！原来是两位夺冠的大热门啊。",
+    "speaker": "考特里亚",
+    "speaker_id": 385,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/263_考特里亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 264,
+    "text": "呃，是这样吗？原来我又喝多了啊…真是…",
+    "speaker": "杜拉夫",
+    "speaker_id": 250,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/264_杜拉夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 265,
+    "text": "关键是我们的货该怎么办？你保得住吗？更不要说可能还有天价的罚金！你扛得了吗？",
+    "speaker": "轰大叔",
+    "speaker_id": 443,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/265_轰大叔.wav",
+    "status": "success"
+  },
+  {
+    "index": 266,
+    "text": "唉，虎落平阳被犬欺。这日子是过不下去了啊。",
+    "speaker": "常九爷",
+    "speaker_id": 174,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/266_常九爷.wav",
+    "status": "success"
+  },
+  {
+    "index": 267,
+    "text": "哼，别、别真的以为这就抓到我的把柄了，我不过是谋求点小利而已…",
+    "speaker": "庆次郎",
+    "speaker_id": 179,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/267_庆次郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 268,
+    "text": "别东张西望的！",
+    "speaker": "内村",
+    "speaker_id": 70,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/268_内村.wav",
+    "status": "success"
+  },
+  {
+    "index": 269,
+    "text": "谢谢，借您吉言。",
+    "speaker": "柊千里",
+    "speaker_id": 261,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/269_柊千里.wav",
+    "status": "success"
+  },
+  {
+    "index": 270,
+    "text": "就是这里了，此处散落了一些残骸，如果组合起来，特别像和「盐之魔神」有关的东西。",
+    "speaker": "宛烟",
+    "speaker_id": 153,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/270_宛烟.wav",
+    "status": "success"
+  },
+  {
+    "index": 271,
+    "text": "这次，已经和璃月总务司报备过了。你们想看的话，我这里有官方的许可文书。",
+    "speaker": "克列门特",
+    "speaker_id": 60,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/271_克列门特.wav",
+    "status": "success"
+  },
+  {
+    "index": 272,
+    "text": "不，怎会如此…我不承认这是宿命！",
+    "speaker": "阿鸠",
+    "speaker_id": 495,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/272_阿鸠.wav",
+    "status": "success"
+  },
+  {
+    "index": 273,
+    "text": "反正没有你，别人早晚也会利用那位纯洁的人偶吧。否则，人类又为什么要跟非我族类的东西做朋友呢？",
+    "speaker": "埃舍尔",
+    "speaker_id": 120,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/273_埃舍尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 274,
+    "text": "…我来还原一下吧。",
+    "speaker": "式大将",
+    "speaker_id": 182,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/274_式大将.wav",
+    "status": "success"
+  },
+  {
+    "index": 275,
+    "text": "原、原来是这样？！",
+    "speaker": "珠函",
+    "speaker_id": 322,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/275_珠函.wav",
+    "status": "success"
+  },
+  {
+    "index": 276,
+    "text": "公主正为了使命发愁，作为她最忠诚的侍从，我该主动为她分忧。",
+    "speaker": "忠诚的侍从",
+    "speaker_id": 190,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/276_忠诚的侍从.wav",
+    "status": "success"
+  },
+  {
+    "index": 277,
+    "text": "我们现在就要去做该做的事情了。",
+    "speaker": "神奇的霍普金斯",
+    "speaker_id": 348,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/277_神奇的霍普金斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 278,
+    "text": "是，这样啊，原来芭芭拉小姐真是在工作…真是抱歉，我就先不打搅你们了。",
+    "speaker": "舒茨",
+    "speaker_id": 394,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/278_舒茨.wav",
+    "status": "success"
+  },
+  {
+    "index": 279,
+    "text": "我只能爬进一个山洞，安顿下来慢慢养伤，在腿脚恢复点之后，靠打猎的本能才活了下来。",
+    "speaker": "乔瑟夫",
+    "speaker_id": 29,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/279_乔瑟夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 280,
+    "text": "我认识路。",
+    "speaker": "独眼小僧",
+    "speaker_id": 312,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/280_独眼小僧.wav",
+    "status": "success"
+  },
+  {
+    "index": 281,
+    "text": "说实话，我也没想到那位独来独往的赛诺，居然会有同伴。所以看着定位器逐渐远离，我才笃定是赛诺无功而返。",
+    "speaker": "巴哈利",
+    "speaker_id": 168,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/281_巴哈利.wav",
+    "status": "success"
+  },
+  {
+    "index": 282,
+    "text": "那人来自百目家族，却连自家的其他匠人都杀。近百年前，就是他主导了一切攻击。",
+    "speaker": "天目十五",
+    "speaker_id": 136,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/282_天目十五.wav",
+    "status": "success"
+  },
+  {
+    "index": 283,
+    "text": "惹恼了茂才公，就等于惹恼了「愚人众」，这道理总该明白吧。",
+    "speaker": "昌虎",
+    "speaker_id": 225,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/283_昌虎.wav",
+    "status": "success"
+  },
+  {
+    "index": 284,
+    "text": "还没等我们说什么，他就直接冲进去了，我们拦都没来得及拦。",
+    "speaker": "艾伦",
+    "speaker_id": 396,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/284_艾伦.wav",
+    "status": "success"
+  },
+  {
+    "index": 285,
+    "text": "看样子你们是第一次来璃月见识海灯节吧？",
+    "speaker": "江舟",
+    "speaker_id": 278,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/285_江舟.wav",
+    "status": "success"
+  },
+  {
+    "index": 286,
+    "text": "凯亚少…凯亚队长，你好啊。",
+    "speaker": "爱德琳",
+    "speaker_id": 308,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/286_爱德琳.wav",
+    "status": "success"
+  },
+  {
+    "index": 287,
+    "text": "我早就觉得你一个天领奉行的商人，来海祇岛做生意不正常。这一次你总没话说了吧？",
+    "speaker": "松田",
+    "speaker_id": 256,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/287_松田.wav",
+    "status": "success"
+  },
+  {
+    "index": 288,
+    "text": "好啦好啦，你说得对，但这也不代表我的小说不能继续写吧。",
+    "speaker": "泽田",
+    "speaker_id": 286,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/288_泽田.wav",
+    "status": "success"
+  },
+  {
+    "index": 289,
+    "text": "时候不早了，我先将抓住的盗宝团押送回去。千岩牢固，重嶂不移！我们来日再见。",
+    "speaker": "沙寅",
+    "speaker_id": 280,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/289_沙寅.wav",
+    "status": "success"
+  },
+  {
+    "index": 290,
+    "text": "神子啊…老身有个问题想问你，这些年你过得好吗？",
+    "speaker": "有乐斋",
+    "speaker_id": 235,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/290_有乐斋.wav",
+    "status": "success"
+  },
+  {
+    "index": 291,
+    "text": "是啊，我刚在山上祈祷，你们就搭救了我兄弟。",
+    "speaker": "李丁",
+    "speaker_id": 247,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/291_李丁.wav",
+    "status": "success"
+  },
+  {
+    "index": 292,
+    "text": "在他们看来，是大慈树王创建了须弥，留下了虚空，小吉祥草王只不过是碰巧继承了这些罢了。",
+    "speaker": "阿斯法德",
+    "speaker_id": 483,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/292_阿斯法德.wav",
+    "status": "success"
+  },
+  {
+    "index": 293,
+    "text": "何况凭我的能力，迟早会找到更好的「视角」。倒不如说…你是暂时领先。",
+    "speaker": "「博士」",
+    "speaker_id": 1,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/293_「博士」.wav",
+    "status": "success"
+  },
+  {
+    "index": 294,
+    "text": "但愿好心的你们能动动手指将我救上去，作为报答，我非常愿意将打开大门的方法教给各位。",
+    "speaker": "莱昂",
+    "speaker_id": 416,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/294_莱昂.wav",
+    "status": "success"
+  },
+  {
+    "index": 295,
+    "text": "这倒是真的。幕府军的人说我对眼狩令不满，一直在消极怠工，还说我对不起雷电将军，就把我的神之眼收走了。",
+    "speaker": "黑泽京之介",
+    "speaker_id": 521,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/295_黑泽京之介.wav",
+    "status": "success"
+  },
+  {
+    "index": 296,
+    "text": "其他守卫都被打倒了吗？",
+    "speaker": "「胆小」的守卫",
+    "speaker_id": 6,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/296_「胆小」的守卫.wav",
+    "status": "success"
+  },
+  {
+    "index": 297,
+    "text": "但只要我放弃未来，在此刻汇聚我的一切，我仍然能够重铸身躯。",
+    "speaker": "笼钓瓶一心",
+    "speaker_id": 357,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/297_笼钓瓶一心.wav",
+    "status": "success"
+  },
+  {
+    "index": 298,
+    "text": "一定要注意身体健康哦。",
+    "speaker": "银杏",
+    "speaker_id": 462,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/298_银杏.wav",
+    "status": "success"
+  },
+  {
+    "index": 299,
+    "text": "当然，而且这对他来说，轻而易举。",
+    "speaker": "女士",
+    "speaker_id": 143,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/299_女士.wav",
+    "status": "success"
+  },
+  {
+    "index": 300,
+    "text": "神里小姐，造成这样严重的事故是我们的责任，我现在就去重新组织投票，一定会把这件事说明清楚。",
+    "speaker": "小野寺",
+    "speaker_id": 161,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/300_小野寺.wav",
+    "status": "success"
+  },
+  {
+    "index": 301,
+    "text": "知易…已经在牢里了吧？",
+    "speaker": "明博",
+    "speaker_id": 227,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/301_明博.wav",
+    "status": "success"
+  },
+  {
+    "index": 302,
+    "text": "意思是，故事里的其他人都不在了？",
+    "speaker": "亚卡巴",
+    "speaker_id": 37,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/302_亚卡巴.wav",
+    "status": "success"
+  },
+  {
+    "index": 303,
+    "text": "在那之前…我们先去见天叔吧。",
+    "speaker": "乾玮",
+    "speaker_id": 33,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/303_乾玮.wav",
+    "status": "success"
+  },
+  {
+    "index": 304,
+    "text": "这里的咖啡，你还熟悉吗？",
+    "speaker": "加福尔",
+    "speaker_id": 79,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/304_加福尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 305,
+    "text": "恕我直言，您对我们妄加揣测，将会酿成不必要的麻烦。",
+    "speaker": "愚人众士官",
+    "speaker_id": 197,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/305_愚人众士官.wav",
+    "status": "success"
+  },
+  {
+    "index": 306,
+    "text": "以后找到了矿石，都可以来找我。",
+    "speaker": "瓦格纳",
+    "speaker_id": 329,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/306_瓦格纳.wav",
+    "status": "success"
+  },
+  {
+    "index": 307,
+    "text": "哈哈，跟璃月好好道个别吧，船还停在孤云阁附近，既然通知到了你们，我就先回去了。",
+    "speaker": "海龙",
+    "speaker_id": 295,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/307_海龙.wav",
+    "status": "success"
+  },
+  {
+    "index": 308,
+    "text": "将、将军大人？！",
+    "speaker": "北村",
+    "speaker_id": 85,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/308_北村.wav",
+    "status": "success"
+  },
+  {
+    "index": 309,
+    "text": "《真实探灵笔记》火爆之后，市面上也出现了一些跟风之作。可惜大多质量不佳，没有激起什么浪花。",
+    "speaker": "中野志乃",
+    "speaker_id": 18,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/309_中野志乃.wav",
+    "status": "success"
+  },
+  {
+    "index": 310,
+    "text": "#{NICKNAME}，你现在有空吗？我想…和你单独到海滩上聊聊。",
+    "speaker": "羽生田千鹤",
+    "speaker_id": 376,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/310_羽生田千鹤.wav",
+    "status": "success"
+  },
+  {
+    "index": 311,
+    "text": "我正式启用了第三代地脉提取机，以地脉作为我们今后的能量来源。",
+    "speaker": "阿巴图伊",
+    "speaker_id": 479,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/311_阿巴图伊.wav",
+    "status": "success"
+  },
+  {
+    "index": 312,
+    "text": "既然你这么说，那就严格按照程序来办吧。不遵守规则，即便你是璃月七星，北国银行也有理由不配合。",
+    "speaker": "叶卡捷琳娜",
+    "speaker_id": 100,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/312_叶卡捷琳娜.wav",
+    "status": "success"
+  },
+  {
+    "index": 313,
+    "text": "别这么看我嘛。她只是被说教，我可是被劈头盖脸狠骂了一顿。",
+    "speaker": "阿夫辛",
+    "speaker_id": 475,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/313_阿夫辛.wav",
+    "status": "success"
+  },
+  {
+    "index": 314,
+    "text": "嗯，这样吧，能不能帮我占卜一下，我手上的「工程」什么时候才能完成，我好想快点结束它…",
+    "speaker": "塞塔蕾",
+    "speaker_id": 123,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/314_塞塔蕾.wav",
+    "status": "success"
+  },
+  {
+    "index": 315,
+    "text": "好吧，等我回去了之后，也会让其他弟兄们加强警惕的。",
+    "speaker": "星火",
+    "speaker_id": 228,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/315_星火.wav",
+    "status": "success"
+  },
+  {
+    "index": 316,
+    "text": "噢！已经按照书记官您的吩咐修理了！目前有一台能正常投入使用，其他的还在修。",
+    "speaker": "莫尔吉",
+    "speaker_id": 414,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/316_莫尔吉.wav",
+    "status": "success"
+  },
+  {
+    "index": 317,
+    "text": "准备了很久了吧。那就自信一点，别畏手畏脚的。",
+    "speaker": "谢赫祖拜尔",
+    "speaker_id": 437,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/317_谢赫祖拜尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 318,
+    "text": "我们的烦恼来自这尊「试作兰那罗」…首先，能够让我们听一听二位的宝贵意见吗？",
+    "speaker": "马姆杜",
+    "speaker_id": 507,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/318_马姆杜.wav",
+    "status": "success"
+  },
+  {
+    "index": 319,
+    "text": "难道真有失窃案没有上报？不应该啊…我想想，要不你们直接去找轰大叔问问吧？",
+    "speaker": "柴田",
+    "speaker_id": 266,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/319_柴田.wav",
+    "status": "success"
+  },
+  {
+    "index": 320,
+    "text": "阿茂先生，能不能别打击我的梦想，我现在真的很痛苦啊！",
+    "speaker": "顺吉",
+    "speaker_id": 503,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/320_顺吉.wav",
+    "status": "success"
+  },
+  {
+    "index": 321,
+    "text": "有的有的，他们好像在抓什么人！",
+    "speaker": "彩香",
+    "speaker_id": 183,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/321_彩香.wav",
+    "status": "success"
+  },
+  {
+    "index": 322,
+    "text": "对。原本我们有十个人，丢了阿龙、岑大、岑二、小茂，都是跟着我做活儿的矿工。",
+    "speaker": "老戴",
+    "speaker_id": 381,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/322_老戴.wav",
+    "status": "success"
+  },
+  {
+    "index": 323,
+    "text": "我又没做什么坏事，为什么要逃跑啊喂！",
+    "speaker": "劳伦斯",
+    "speaker_id": 83,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/323_劳伦斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 324,
+    "text": "哼哼，我已经拿到了必胜的材料，你们不可能赢的。",
+    "speaker": "布洛克",
+    "speaker_id": 171,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/324_布洛克.wav",
+    "status": "success"
+  },
+  {
+    "index": 325,
+    "text": "那个小姑娘努力的样子，我至今都忘不掉。阿娜耶在她的身边，应该也能变得更好。",
+    "speaker": "舍利夫",
+    "speaker_id": 392,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/325_舍利夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 326,
+    "text": "以过去的胜利做担保，我承诺必将今日的成功也献给公主！",
+    "speaker": "侍从甲",
+    "speaker_id": 53,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/326_侍从甲.wav",
+    "status": "success"
+  },
+  {
+    "index": 327,
+    "text": "诸位，欢迎大家参加「光华容彩祭」！",
+    "speaker": "平山",
+    "speaker_id": 175,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/327_平山.wav",
+    "status": "success"
+  },
+  {
+    "index": 328,
+    "text": "太好了…有少爷在，我就放心了。",
+    "speaker": "阿旭",
+    "speaker_id": 484,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/328_阿旭.wav",
+    "status": "success"
+  },
+  {
+    "index": 329,
+    "text": "他有时会吩咐我，把一些无关紧要的案件交给侦探社去做，我猜是想让他们多点收入。",
+    "speaker": "上杉",
+    "speaker_id": 15,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/329_上杉.wav",
+    "status": "success"
+  },
+  {
+    "index": 330,
+    "text": "对啊，宵宫姐姐还给我们准备了武器！要教我们怎么炸妖怪呢！",
+    "speaker": "松坂",
+    "speaker_id": 254,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/330_松坂.wav",
+    "status": "success"
+  },
+  {
+    "index": 331,
+    "text": "太好了！果真没白来，虽然听起来好像是个半吊子，嗯…也无所谓吧。",
+    "speaker": "辛程",
+    "speaker_id": 445,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/331_辛程.wav",
+    "status": "success"
+  },
+  {
+    "index": 332,
+    "text": "我们囤了好多好多「发光髓」，眼见它的价格不停地上涨，我们想这次能赚大钱了。",
+    "speaker": "老克",
+    "speaker_id": 378,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/332_老克.wav",
+    "status": "success"
+  },
+  {
+    "index": 333,
+    "text": "你们让我刮目相看了。",
+    "speaker": "内嘉",
+    "speaker_id": 69,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/333_内嘉.wav",
+    "status": "success"
+  },
+  {
+    "index": 334,
+    "text": "这本轻小说，我买了三套。一套用来阅读，一套用来收藏，还有一套用来向朋友宣传。",
+    "speaker": "大助",
+    "speaker_id": 128,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/334_大助.wav",
+    "status": "success"
+  },
+  {
+    "index": 335,
+    "text": "我能叫你旅行者吗？",
+    "speaker": "夏妮",
+    "speaker_id": 125,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/335_夏妮.wav",
+    "status": "success"
+  },
+  {
+    "index": 336,
+    "text": "可以说是方便至极，我们不用下苦工去钻研，就能快速进行各种实验。",
+    "speaker": "钱德拉",
+    "speaker_id": 460,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/336_钱德拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 337,
+    "text": "没想到却看见他正在把一箱又一箱的塑像往外搬！我当时就想上去问这是怎么一回事，然后就…",
+    "speaker": "顺平",
+    "speaker_id": 504,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/337_顺平.wav",
+    "status": "success"
+  },
+  {
+    "index": 338,
+    "text": "唉，早知如此，何必当初…",
+    "speaker": "伊庭",
+    "speaker_id": 45,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/338_伊庭.wav",
+    "status": "success"
+  },
+  {
+    "index": 339,
+    "text": "听我说，「风之花」的定义确实还有争议，但蒙德人普遍认为，「风之花」不是蒲公英就是风车菊。",
+    "speaker": "昆恩",
+    "speaker_id": 223,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/339_昆恩.wav",
+    "status": "success"
+  },
+  {
+    "index": 340,
+    "text": "啊，抱歉，将军大人，我并不是对「永恒」有什么意见！",
+    "speaker": "智树",
+    "speaker_id": 233,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/340_智树.wav",
+    "status": "success"
+  },
+  {
+    "index": 341,
+    "text": "找到归寂之庭是他最大的心愿，在这里与他团圆，他大概…也就不会怪我了。",
+    "speaker": "塔杰·拉德卡尼",
+    "speaker_id": 121,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/341_塔杰·拉德卡尼.wav",
+    "status": "success"
+  },
+  {
+    "index": 342,
+    "text": "云堇，云堇——",
+    "speaker": "韵宁",
+    "speaker_id": 502,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/342_韵宁.wav",
+    "status": "success"
+  },
+  {
+    "index": 343,
+    "text": "啊…不不、只是忽然在这里遇到你有些惊讶，因为我听说前一阵子贤者们在找你，也不知道是有什么事…",
+    "speaker": "维拉夫",
+    "speaker_id": 369,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/343_维拉夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 344,
+    "text": "你们有什么头绪吗。",
+    "speaker": "贝琳达",
+    "speaker_id": 438,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/344_贝琳达.wav",
+    "status": "success"
+  },
+  {
+    "index": 345,
+    "text": "青鬼已经不存在了！但是赤鬼是要活下去的！",
+    "speaker": "卓也",
+    "speaker_id": 86,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/345_卓也.wav",
+    "status": "success"
+  },
+  {
+    "index": 346,
+    "text": "至于他为什么要花钱购买粮食救灾，又为什么不愿留下姓名供人感激…这些我就不清楚了。",
+    "speaker": "葵",
+    "speaker_id": 424,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/346_葵.wav",
+    "status": "success"
+  },
+  {
+    "index": 347,
+    "text": "嘿嘿，小姐，这次你终于没地方跑了吧。",
+    "speaker": "刀疤刘",
+    "speaker_id": 76,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/347_刀疤刘.wav",
+    "status": "success"
+  },
+  {
+    "index": 348,
+    "text": "呵呵，这是我从书上看来的山景。别国有许多高耸入云的名山，如有机会，真想外出看看。",
+    "speaker": "枫原景春",
+    "speaker_id": 260,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/348_枫原景春.wav",
+    "status": "success"
+  },
+  {
+    "index": 349,
+    "text": "最近踏鞴砂的事情迟迟没有进展，我就想着先回来看看…谁知道一来就看到这些小广告！",
+    "speaker": "阿幸",
+    "speaker_id": 480,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/349_阿幸.wav",
+    "status": "success"
+  },
+  {
+    "index": 350,
+    "text": "把院子收拾一下…",
+    "speaker": "古田",
+    "speaker_id": 96,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/350_古田.wav",
+    "status": "success"
+  },
+  {
+    "index": 351,
+    "text": "我会释放天目优也，让他恢复意识，然后能否请你们说服他，和你打一场。",
+    "speaker": "「一心传」名刀",
+    "speaker_id": 0,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/351_「一心传」名刀.wav",
+    "status": "success"
+  },
+  {
+    "index": 352,
+    "text": "现在大家都很慌乱，还有很多人说…说…小吉祥草王怕是会报复我们…",
+    "speaker": "乌代",
+    "speaker_id": 26,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/352_乌代.wav",
+    "status": "success"
+  },
+  {
+    "index": 353,
+    "text": "咳咳。这位朋友，能请您和我们…合个影吗？",
+    "speaker": "浩司",
+    "speaker_id": 291,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/353_浩司.wav",
+    "status": "success"
+  },
+  {
+    "index": 354,
+    "text": "你不知道吗？ 每年的第一个月圆之夜，就是璃月的「海灯节」哦。",
+    "speaker": "菲尔戈黛特",
+    "speaker_id": 420,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/354_菲尔戈黛特.wav",
+    "status": "success"
+  },
+  {
+    "index": 355,
+    "text": "不过都是口头约定，暂时还没签契约…买家感觉很精明，一直没有决定下来。",
+    "speaker": "长顺",
+    "speaker_id": 465,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/355_长顺.wav",
+    "status": "success"
+  },
+  {
+    "index": 356,
+    "text": "咳，康纳，你才应该细细品味一下这杯…新奇的酒。",
+    "speaker": "埃泽",
+    "speaker_id": 118,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/356_埃泽.wav",
+    "status": "success"
+  },
+  {
+    "index": 357,
+    "text": "欸…这个…那个…忍姐…",
+    "speaker": "元太",
+    "speaker_id": 59,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/357_元太.wav",
+    "status": "success"
+  },
+  {
+    "index": 358,
+    "text": "哦对了，曾经有一个总务司的人欺上瞒下，被明博狠狠地训斥了一番。据说他生气的时候非常可怕，不过我没见到。",
+    "speaker": "文渊",
+    "speaker_id": 216,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/358_文渊.wav",
+    "status": "success"
+  },
+  {
+    "index": 359,
+    "text": "材料的话，还没送过来呢，具体原因，好像过来说了一下，但我没听清…",
+    "speaker": "长野原龙之介",
+    "speaker_id": 463,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/359_长野原龙之介.wav",
+    "status": "success"
+  },
+  {
+    "index": 360,
+    "text": "喂！站住，我看到你了！别想跑！",
+    "speaker": "教令院卫兵",
+    "speaker_id": 214,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/360_教令院卫兵.wav",
+    "status": "success"
+  },
+  {
+    "index": 361,
+    "text": "#您就是大名鼎鼎的{NICKNAME}！还有最好的伙伴——派蒙阁下！",
+    "speaker": "暮夜剧团团长",
+    "speaker_id": 234,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/361_暮夜剧团团长.wav",
+    "status": "success"
+  },
+  {
+    "index": 362,
+    "text": "是啊，我对她关爱有加，换了你，你也会这样的。",
+    "speaker": "「散兵」",
+    "speaker_id": 5,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/362_「散兵」.wav",
+    "status": "success"
+  },
+  {
+    "index": 363,
+    "text": "如果二位要找他们，可以去「三碗不过港」看看。",
+    "speaker": "摆渡人",
+    "speaker_id": 213,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/363_摆渡人.wav",
+    "status": "success"
+  },
+  {
+    "index": 364,
+    "text": "你们要的东西，我这边也打好了。",
+    "speaker": "老章",
+    "speaker_id": 382,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/364_老章.wav",
+    "status": "success"
+  },
+  {
+    "index": 365,
+    "text": "老爷！老爷饶命啊！咱只是个小角色…",
+    "speaker": "七尾",
+    "speaker_id": 13,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/365_七尾.wav",
+    "status": "success"
+  },
+  {
+    "index": 366,
+    "text": "您还是跟我来一趟吧，我们去找阿仁当面聊清楚。",
+    "speaker": "兴叔",
+    "speaker_id": 68,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/366_兴叔.wav",
+    "status": "success"
+  },
+  {
+    "index": 367,
+    "text": "没错！希娜小姐就是《闲事月刊》问答栏目的负责人，也是我们一直敬仰和崇拜的人。",
+    "speaker": "信博",
+    "speaker_id": 54,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/367_信博.wav",
+    "status": "success"
+  },
+  {
+    "index": 368,
+    "text": "你好，朋友！抱歉，我手上的商品已经断货了，请下次再来吧。",
+    "speaker": "伊凡诺维奇",
+    "speaker_id": 43,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/368_伊凡诺维奇.wav",
+    "status": "success"
+  },
+  {
+    "index": 369,
+    "text": "十五万，还有人跟吗？",
+    "speaker": "盈丰",
+    "speaker_id": 340,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/369_盈丰.wav",
+    "status": "success"
+  },
+  {
+    "index": 370,
+    "text": "<color=#00E1FFFF>「猎鹿人」餐馆</color>也会有食材和料理出售，有空就去转转吧。",
+    "speaker": "琳",
+    "speaker_id": 325,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/370_琳.wav",
+    "status": "success"
+  },
+  {
+    "index": 371,
+    "text": "我是个璃月的商人，本来是打算过来蒙德做点生意的…",
+    "speaker": "采珊",
+    "speaker_id": 453,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/371_采珊.wav",
+    "status": "success"
+  },
+  {
+    "index": 372,
+    "text": "每当他们的身影出现在我的脑海，我就绝对无法原谅天领奉行，无法原谅眼狩令！",
+    "speaker": "高善",
+    "speaker_id": 508,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/372_高善.wav",
+    "status": "success"
+  },
+  {
+    "index": 373,
+    "text": "没关系，总会有遗憾的，你就安心上路吧。",
+    "speaker": "老孟",
+    "speaker_id": 380,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/373_老孟.wav",
+    "status": "success"
+  },
+  {
+    "index": 374,
+    "text": "我、我也觉得奇怪啊！又关飞云商会什么事儿了，我们偷的明明是官家的…",
+    "speaker": "兴修",
+    "speaker_id": 67,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/374_兴修.wav",
+    "status": "success"
+  },
+  {
+    "index": 375,
+    "text": "但我知道，你一定走过了极其艰难的路，一定有许多次想要落泪，对吧？",
+    "speaker": "真",
+    "speaker_id": 341,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/375_真.wav",
+    "status": "success"
+  },
+  {
+    "index": 376,
+    "text": "真是谢谢你们！差点就要有大麻烦了，你们可比那些西风骑士靠谱多了。",
+    "speaker": "薇尔",
+    "speaker_id": 427,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/376_薇尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 377,
+    "text": "我也记不得了，对不起…",
+    "speaker": "楠楠",
+    "speaker_id": 271,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/377_楠楠.wav",
+    "status": "success"
+  },
+  {
+    "index": 378,
+    "text": "后来，不知道是赌气还是什么其他原因，他就去了天领奉行，很少回来了。",
+    "speaker": "今谷三郎",
+    "speaker_id": 40,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/378_今谷三郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 379,
+    "text": "那、那当然了…我还想继续在璃月做生意呢。",
+    "speaker": "石壮",
+    "speaker_id": 343,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/379_石壮.wav",
+    "status": "success"
+  },
+  {
+    "index": 380,
+    "text": "比赛在即，看到你和小姐两人都神色自若，我就放心了。",
+    "speaker": "宏达",
+    "speaker_id": 152,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/380_宏达.wav",
+    "status": "success"
+  },
+  {
+    "index": 381,
+    "text": "口气不小，居然还要我们猜？",
+    "speaker": "吴老二",
+    "speaker_id": 101,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/381_吴老二.wav",
+    "status": "success"
+  },
+  {
+    "index": 382,
+    "text": "蒙德城能出啥事？",
+    "speaker": "布鲁斯",
+    "speaker_id": 172,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/382_布鲁斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 383,
+    "text": "…朋友会帮你。真好。不像我的朋友…把我丢在这里。呜呜…",
+    "speaker": "阿飞",
+    "speaker_id": 494,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/383_阿飞.wav",
+    "status": "success"
+  },
+  {
+    "index": 384,
+    "text": "而且像什么歌舞乐器，还是我们大巴扎的人最擅长！教令院的人不喜欢就不喜欢了，过个节没这些怎么行呢。",
+    "speaker": "法哈德",
+    "speaker_id": 283,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/384_法哈德.wav",
+    "status": "success"
+  },
+  {
+    "index": 385,
+    "text": "将军大人正在静养，不见任何人。",
+    "speaker": "毅",
+    "speaker_id": 276,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/385_毅.wav",
+    "status": "success"
+  },
+  {
+    "index": 386,
+    "text": "后来我们听说，古华派有一位神之眼拥有者加入，武学上一下子就有了进展。",
+    "speaker": "柴毅",
+    "speaker_id": 265,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/386_柴毅.wav",
+    "status": "success"
+  },
+  {
+    "index": 387,
+    "text": "咦，客人的意思是要放弃奖品吗？",
+    "speaker": "村田",
+    "speaker_id": 249,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/387_村田.wav",
+    "status": "success"
+  },
+  {
+    "index": 388,
+    "text": "你若真有什么本事，不妨让善龙见识见识。",
+    "speaker": "恶龙",
+    "speaker_id": 193,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/388_恶龙.wav",
+    "status": "success"
+  },
+  {
+    "index": 389,
+    "text": "没有，你误会了。我只是想和你强调这些工作究竟有多么重要而已！",
+    "speaker": "百识",
+    "speaker_id": 337,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/389_百识.wav",
+    "status": "success"
+  },
+  {
+    "index": 390,
+    "text": "居然这个时候引用《骑士团指导手册》的内容…",
+    "speaker": "斯万",
+    "speaker_id": 218,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/390_斯万.wav",
+    "status": "success"
+  },
+  {
+    "index": 391,
+    "text": "嚯…居然是那么不好对付的人吗？",
+    "speaker": "符景",
+    "speaker_id": 356,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/391_符景.wav",
+    "status": "success"
+  },
+  {
+    "index": 392,
+    "text": "你应该听说过吧？那些盗宝团…做事的手段，哈哈哈…",
+    "speaker": "乌维",
+    "speaker_id": 27,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/392_乌维.wav",
+    "status": "success"
+  },
+  {
+    "index": 393,
+    "text": "#咦？{NICKNAME}和派蒙？",
+    "speaker": "泽维尔",
+    "speaker_id": 287,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/393_泽维尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 394,
+    "text": "不光是这个，在黑暗之中，普通的敌人都变得难以对付。所以鳐鱼三番队的损伤惨重。",
+    "speaker": "露子",
+    "speaker_id": 500,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/394_露子.wav",
+    "status": "success"
+  },
+  {
+    "index": 395,
+    "text": "哈哈哈，别小看妮露哦，别人的事她总是记得特别清楚，哪怕是很小很细碎的事。",
+    "speaker": "朱特",
+    "speaker_id": 244,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/395_朱特.wav",
+    "status": "success"
+  },
+  {
+    "index": 396,
+    "text": "唉，希望商道的修复可以快一些完成吧。",
+    "speaker": "宁禄",
+    "speaker_id": 146,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/396_宁禄.wav",
+    "status": "success"
+  },
+  {
+    "index": 397,
+    "text": "谢谢你！清澈的水令植物生长，它们变得茁壮，克服困难攀上高山…泉水，就在那些被植被庇护的山上。",
+    "speaker": "火炽之心",
+    "speaker_id": 306,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/397_火炽之心.wav",
+    "status": "success"
+  },
+  {
+    "index": 398,
+    "text": "所以想问问经常需要作战的天领奉行，有没有兴趣和我们建立长期供应关系。",
+    "speaker": "纪香",
+    "speaker_id": 360,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/398_纪香.wav",
+    "status": "success"
+  },
+  {
+    "index": 399,
+    "text": "嘶，要不要说呢…",
+    "speaker": "玛文",
+    "speaker_id": 315,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/399_玛文.wav",
+    "status": "success"
+  },
+  {
+    "index": 400,
+    "text": "唉，好不容易回来了，真的不想再逃出去，而且只靠一艘小船就闯入外海的雷暴…凶多吉少。",
+    "speaker": "朔次郎",
+    "speaker_id": 237,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/400_朔次郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 401,
+    "text": "离去吧！恶龙！王国不会让你一分一毫！",
+    "speaker": "国王",
+    "speaker_id": 113,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/401_国王.wav",
+    "status": "success"
+  },
+  {
+    "index": 402,
+    "text": "我希望我的梦能简单明快一点，比如一夜暴富，声名鹊起什么的…",
+    "speaker": "波林",
+    "speaker_id": 284,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/402_波林.wav",
+    "status": "success"
+  },
+  {
+    "index": 403,
+    "text": "那剑术，真叫个行云流水，酣畅淋漓！土门的弟子其实实力不弱，但根本不是对手啊。",
+    "speaker": "健司",
+    "speaker_id": 57,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/403_健司.wav",
+    "status": "success"
+  },
+  {
+    "index": 404,
+    "text": "下次有机会的话，来码头来找我算命吧，给你优惠哦。",
+    "speaker": "绮命",
+    "speaker_id": 366,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/404_绮命.wav",
+    "status": "success"
+  },
+  {
+    "index": 405,
+    "text": "哦，我想起来了，意味着「虚幻」与「谎言」。",
+    "speaker": "齐米亚",
+    "speaker_id": 524,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/405_齐米亚.wav",
+    "status": "success"
+  },
+  {
+    "index": 406,
+    "text": "这么说来，确实好像有一股香味，我想想…",
+    "speaker": "岚姐",
+    "speaker_id": 164,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/406_岚姐.wav",
+    "status": "success"
+  },
+  {
+    "index": 407,
+    "text": "可以了，埃舍尔。",
+    "speaker": "丹羽",
+    "speaker_id": 20,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/407_丹羽.wav",
+    "status": "success"
+  },
+  {
+    "index": 408,
+    "text": "多亏你们两位，这次活动筹集的资金远超预期！可以说是大成功！",
+    "speaker": "伯恩哈德",
+    "speaker_id": 51,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/408_伯恩哈德.wav",
+    "status": "success"
+  },
+  {
+    "index": 409,
+    "text": "这是最明智的，对大家都好。",
+    "speaker": "兰道尔",
+    "speaker_id": 66,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/409_兰道尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 410,
+    "text": "哈哈哈，最开始的时候是挺复杂，但只要做得多了就会很顺手了。",
+    "speaker": "景明",
+    "speaker_id": 231,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/410_景明.wav",
+    "status": "success"
+  },
+  {
+    "index": 411,
+    "text": "但这都是在教令院讨论通过之后才执行的，换言之，拆除命令提前下达，确属操之过急。",
+    "speaker": "萨福万",
+    "speaker_id": 423,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/411_萨福万.wav",
+    "status": "success"
+  },
+  {
+    "index": 412,
+    "text": "我一直对你的事迹充满了好奇，心中有很多疑问！",
+    "speaker": "罗巧",
+    "speaker_id": 371,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/412_罗巧.wav",
+    "status": "success"
+  },
+  {
+    "index": 413,
+    "text": "好了，这是你们点的「烤吃虎鱼」，吃吃看味道怎么样？",
+    "speaker": "宜年",
+    "speaker_id": 154,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/413_宜年.wav",
+    "status": "success"
+  },
+  {
+    "index": 414,
+    "text": "摆明了是要狠狠地宰我们一刀啊，真是让人头疼。",
+    "speaker": "清惠",
+    "speaker_id": 301,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/414_清惠.wav",
+    "status": "success"
+  },
+  {
+    "index": 415,
+    "text": "开赛时间是两天后，赛场在离岛。刚才没来得及告诉你们，其实今天小姐就是前往离岛，和柊千里小姐核对比赛的各项事宜去了。",
+    "speaker": "斑目百兵卫",
+    "speaker_id": 217,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/415_斑目百兵卫.wav",
+    "status": "success"
+  },
+  {
+    "index": 416,
+    "text": "哈哈哈，你也感受到我身上独特的气场了吧，不过，不要太着迷哦。",
+    "speaker": "晋优",
+    "speaker_id": 230,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/416_晋优.wav",
+    "status": "success"
+  },
+  {
+    "index": 417,
+    "text": "那是当然了，师父可是武学大师，每天都很繁忙的，想要他亲自指点，怎么都要表达一些诚意吧？",
+    "speaker": "良子",
+    "speaker_id": 395,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/417_良子.wav",
+    "status": "success"
+  },
+  {
+    "index": 418,
+    "text": "可是，我的孩子，你要怎么样才能把孩子还给我？",
+    "speaker": "小川",
+    "speaker_id": 160,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/418_小川.wav",
+    "status": "success"
+  },
+  {
+    "index": 419,
+    "text": "这不是我们被抢走的机械零件吗？你们真的帮我们找回来了！",
+    "speaker": "麦希尔",
+    "speaker_id": 518,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/419_麦希尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 420,
+    "text": "五郎大将的朋友若是想跟她掰掰手腕，至少要先学会像她一样隐藏自己的内心才行。",
+    "speaker": "美和",
+    "speaker_id": 374,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/420_美和.wav",
+    "status": "success"
+  },
+  {
+    "index": 421,
+    "text": "我有这样的习惯吗？说实话…我已经不记得了。",
+    "speaker": "手岛",
+    "speaker_id": 204,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/421_手岛.wav",
+    "status": "success"
+  },
+  {
+    "index": 422,
+    "text": "难道…神明是要我明天再来求一次？要是明天不中…后天再来？",
+    "speaker": "拓真",
+    "speaker_id": 209,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/422_拓真.wav",
+    "status": "success"
+  },
+  {
+    "index": 423,
+    "text": "芭芭拉小姐。",
+    "speaker": "赫尔曼",
+    "speaker_id": 441,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/423_赫尔曼.wav",
+    "status": "success"
+  },
+  {
+    "index": 424,
+    "text": "这几天老爷的脾气特别怪，一点小事就会发很大的火，还疑神疑鬼的，我总是被骂…",
+    "speaker": "秀夫",
+    "speaker_id": 351,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/424_秀夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 425,
+    "text": "哎呀，是我眼拙了，不好意思。",
+    "speaker": "罗纳克",
+    "speaker_id": 372,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/425_罗纳克.wav",
+    "status": "success"
+  },
+  {
+    "index": 426,
+    "text": "两位，没想到这么早就要和你们对决了。",
+    "speaker": "左右加",
+    "speaker_id": 166,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/426_左右加.wav",
+    "status": "success"
+  },
+  {
+    "index": 427,
+    "text": "#跟我一起上！胆敢挑衅愚人众，让{PLAYERAVATAR#SEXPRO[INFO_MALE_PRONOUN_HE|INFO_FEMALE_PRONOUN_SHE]}们有去无回！",
+    "speaker": "谢尔盖",
+    "speaker_id": 436,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/427_谢尔盖.wav",
+    "status": "success"
+  },
+  {
+    "index": 428,
+    "text": "探寻秘密的人，我想知道：谁是那个<color=#00E1FFFF>怠惰</color>之人？",
+    "speaker": "提问者",
+    "speaker_id": 212,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/428_提问者.wav",
+    "status": "success"
+  },
+  {
+    "index": 429,
+    "text": "哎？这活也不算难，有失我候补冒险家的身份…算了，那我就只收<color=#00E1FFFF>一万五千摩拉</color>吧，怎么样？",
+    "speaker": "阿三",
+    "speaker_id": 466,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/429_阿三.wav",
+    "status": "success"
+  },
+  {
+    "index": 430,
+    "text": "那就好。哈哈…那就好…",
+    "speaker": "杰萨尔",
+    "speaker_id": 253,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/430_杰萨尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 431,
+    "text": "无礼！我可是赤王大人最忠实的信徒，你想否定我耳畔的神明之音么？",
+    "speaker": "娜比雅",
+    "speaker_id": 145,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/431_娜比雅.wav",
+    "status": "success"
+  },
+  {
+    "index": 432,
+    "text": "是从海外偷渡又流亡来此的特殊客人，我看出来了，一看装扮就知道。",
+    "speaker": "梢",
+    "speaker_id": 269,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/432_梢.wav",
+    "status": "success"
+  },
+  {
+    "index": 433,
+    "text": "我发现我和纳赛尔挺聊得来的，都是很直爽的性格。",
+    "speaker": "黛比",
+    "speaker_id": 523,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/433_黛比.wav",
+    "status": "success"
+  },
+  {
+    "index": 434,
+    "text": "「独眼小宝」是…",
+    "speaker": "阿山婆",
+    "speaker_id": 478,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/434_阿山婆.wav",
+    "status": "success"
+  },
+  {
+    "index": 435,
+    "text": "一斗哥哥，最后还是被抓起来了吗？",
+    "speaker": "大辅",
+    "speaker_id": 132,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/435_大辅.wav",
+    "status": "success"
+  },
+  {
+    "index": 436,
+    "text": "哦，你们才刚来到须弥，还不太了解这里的情况。",
+    "speaker": "阿米尔",
+    "speaker_id": 488,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/436_阿米尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 437,
+    "text": "说起来，旅行者，你知道刻晴大人什么时候回来吗？",
+    "speaker": "朋义",
+    "speaker_id": 236,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/437_朋义.wav",
+    "status": "success"
+  },
+  {
+    "index": 438,
+    "text": "冥顽不灵，多此一举…",
+    "speaker": "九条孝行",
+    "speaker_id": 30,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/438_九条孝行.wav",
+    "status": "success"
+  },
+  {
+    "index": 439,
+    "text": "新之丞！你就真的答应了吗！",
+    "speaker": "健三郎",
+    "speaker_id": 56,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/439_健三郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 440,
+    "text": "哈哈哈，不会这么天真吧，这里可是我的城堡！",
+    "speaker": "野方",
+    "speaker_id": 457,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/440_野方.wav",
+    "status": "success"
+  },
+  {
+    "index": 441,
+    "text": "#果然是{PLAYERAVATAR#SEXPRO[INFO_MALE_PRONOUN_HE|INFO_FEMALE_PRONOUN_SHE]}！",
+    "speaker": "参赛者",
+    "speaker_id": 93,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/441_参赛者.wav",
+    "status": "success"
+  },
+  {
+    "index": 442,
+    "text": "哎，别提什么制作费。要是三姐看到我收了你们家的钱，肯定骂我不懂事了。",
+    "speaker": "耕一",
+    "speaker_id": 386,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/442_耕一.wav",
+    "status": "success"
+  },
+  {
+    "index": 443,
+    "text": "只要看了烟花，就能想起那段日子。哪怕是上了年纪，也不会觉得自己的过去有什么遗憾。",
+    "speaker": "今谷香里",
+    "speaker_id": 42,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/443_今谷香里.wav",
+    "status": "success"
+  },
+  {
+    "index": 444,
+    "text": "这个…",
+    "speaker": "一正",
+    "speaker_id": 10,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/444_一正.wav",
+    "status": "success"
+  },
+  {
+    "index": 445,
+    "text": "实不相瞒，我看轻小说，图的就是一个「爽」字。",
+    "speaker": "哲夫",
+    "speaker_id": 105,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/445_哲夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 446,
+    "text": "好啊，绀田村的大家都希望你能多来看看呢。",
+    "speaker": "聪",
+    "speaker_id": 387,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/446_聪.wav",
+    "status": "success"
+  },
+  {
+    "index": 447,
+    "text": "大姐头，您得给我做主啊！",
+    "speaker": "阿吉",
+    "speaker_id": 470,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/447_阿吉.wav",
+    "status": "success"
+  },
+  {
+    "index": 448,
+    "text": "你趁火打劫！欺人太甚！你…你…！",
+    "speaker": "茂才公",
+    "speaker_id": 407,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/448_茂才公.wav",
+    "status": "success"
+  },
+  {
+    "index": 449,
+    "text": "你个死脑筋。每年的祭典那么多，光是蜡烛就要消耗多少？把一半换成瑕疵品，谁也看不出来，却是天价利润…",
+    "speaker": "悠策",
+    "speaker_id": 194,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/449_悠策.wav",
+    "status": "success"
+  },
+  {
+    "index": 450,
+    "text": "哈哈，不用不用，你们还要去其他地方冒险吧。",
+    "speaker": "鬼婆婆",
+    "speaker_id": 510,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/450_鬼婆婆.wav",
+    "status": "success"
+  },
+  {
+    "index": 451,
+    "text": "不是雪原，是雪山。非常高，而且很冷…我一睡着，就梦见自己站在山脚下。",
+    "speaker": "高老六",
+    "speaker_id": 509,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/451_高老六.wav",
+    "status": "success"
+  },
+  {
+    "index": 452,
+    "text": "…很有道理，感觉工作起来都会更有力量！",
+    "speaker": "阿塔",
+    "speaker_id": 472,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/452_阿塔.wav",
+    "status": "success"
+  },
+  {
+    "index": 453,
+    "text": "这不是鳐鱼三番队的著名怪人矢部吗？",
+    "speaker": "上野",
+    "speaker_id": 16,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/453_上野.wav",
+    "status": "success"
+  },
+  {
+    "index": 454,
+    "text": "我们赢了？",
+    "speaker": "库洛什",
+    "speaker_id": 180,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/454_库洛什.wav",
+    "status": "success"
+  },
+  {
+    "index": 455,
+    "text": "要不然去喝点酒吧…",
+    "speaker": "可疑的路人",
+    "speaker_id": 98,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/455_可疑的路人.wav",
+    "status": "success"
+  },
+  {
+    "index": 456,
+    "text": "一定是风神…",
+    "speaker": "苏西",
+    "speaker_id": 405,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/456_苏西.wav",
+    "status": "success"
+  },
+  {
+    "index": 457,
+    "text": "啊，这个我知道！大概是两三个月以前！",
+    "speaker": "独孤朔",
+    "speaker_id": 311,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/457_独孤朔.wav",
+    "status": "success"
+  },
+  {
+    "index": 458,
+    "text": "#大{M#哥哥}{F#姐姐}！快帮帮我！",
+    "speaker": "鲸井小弟",
+    "speaker_id": 513,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/458_鲸井小弟.wav",
+    "status": "success"
+  },
+  {
+    "index": 459,
+    "text": "还是不要去找麻烦了吧，太危险了。",
+    "speaker": "正人",
+    "speaker_id": 274,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/459_正人.wav",
+    "status": "success"
+  },
+  {
+    "index": 460,
+    "text": "我没有…我…",
+    "speaker": "成濑",
+    "speaker_id": 201,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/460_成濑.wav",
+    "status": "success"
+  },
+  {
+    "index": 461,
+    "text": "好冷啊…里面冷死了…",
+    "speaker": "奥拉夫",
+    "speaker_id": 140,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/461_奥拉夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 462,
+    "text": "实在抱歉，草神大人，可能接下来说的话有点冒犯。",
+    "speaker": "纳赛尔",
+    "speaker_id": 364,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/462_纳赛尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 463,
+    "text": "哎呀，真是麻烦你们了。鸣神保佑，祝你们万事平安。",
+    "speaker": "麻美",
+    "speaker_id": 520,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/463_麻美.wav",
+    "status": "success"
+  },
+  {
+    "index": 464,
+    "text": "是啊是啊，我家的小加法里也可喜欢他的故事了。就连我们想要推出兰那罗木刻，也正是因为发现了小孩子之间的兰那罗风潮。",
+    "speaker": "法伊兹",
+    "speaker_id": 282,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/464_法伊兹.wav",
+    "status": "success"
+  },
+  {
+    "index": 465,
+    "text": "算是和我老爹吧，他其实是个泥瓦匠，我在跟他学手艺的时候，对玩泥巴产生了兴趣。",
+    "speaker": "阿金",
+    "speaker_id": 493,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/465_阿金.wav",
+    "status": "success"
+  },
+  {
+    "index": 466,
+    "text": "恶龙！为了王国的和平，我要向你发起挑战！看剑！",
+    "speaker": "公主",
+    "speaker_id": 63,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/466_公主.wav",
+    "status": "success"
+  },
+  {
+    "index": 467,
+    "text": "（虽然弄不明白，但我也不敢问…）",
+    "speaker": "狗三儿",
+    "speaker_id": 310,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/467_狗三儿.wav",
+    "status": "success"
+  },
+  {
+    "index": 468,
+    "text": "结果最后也完全没减下来嘛，蹲了那么久的大牢，出来还是要做这些社区劳动，整天不是扫落叶，就是擦地砖，我这娇嫩的手啊，唉…",
+    "speaker": "悦",
+    "speaker_id": 195,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/468_悦.wav",
+    "status": "success"
+  },
+  {
+    "index": 469,
+    "text": "说…说得对啊！",
+    "speaker": "海宁",
+    "speaker_id": 293,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/469_海宁.wav",
+    "status": "success"
+  },
+  {
+    "index": 470,
+    "text": "只是后来听说了很多你的负面传言，家里也收到了威胁信。站在爸妈的角度，他们也许…只是希望你合群一些而已。",
+    "speaker": "伊洁贝儿",
+    "speaker_id": 47,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/470_伊洁贝儿.wav",
+    "status": "success"
+  },
+  {
+    "index": 471,
+    "text": "我姿势不够标准、力气不够大、握弓的手不够稳、没有考虑外界环境的影响…好在除了这些之外，我也没什么太大问题。",
+    "speaker": "正二",
+    "speaker_id": 273,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/471_正二.wav",
+    "status": "success"
+  },
+  {
+    "index": 472,
+    "text": "两位，看你们心事重重的样子，要过来抽一支签吗？",
+    "speaker": "麻纪",
+    "speaker_id": 519,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/472_麻纪.wav",
+    "status": "success"
+  },
+  {
+    "index": 473,
+    "text": "…受教了。",
+    "speaker": "天目优也",
+    "speaker_id": 135,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/473_天目优也.wav",
+    "status": "success"
+  },
+  {
+    "index": 474,
+    "text": "欢迎两位入场，希望你们玩得开心。‘",
+    "speaker": "老贾",
+    "speaker_id": 383,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/474_老贾.wav",
+    "status": "success"
+  },
+  {
+    "index": 475,
+    "text": "哎哟，庄子里难得这么热闹咯，旅行者，你快去坐下，快多吃点。",
+    "speaker": "若心",
+    "speaker_id": 406,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/475_若心.wav",
+    "status": "success"
+  },
+  {
+    "index": 476,
+    "text": "「真剑斗虫大鬼王」，没想到你在如此之短的时间内就找来了可靠的将士，稳住了阵脚。",
+    "speaker": "「花角玉将」",
+    "speaker_id": 7,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/476_「花角玉将」.wav",
+    "status": "success"
+  },
+  {
+    "index": 477,
+    "text": "「公子」大人，原来您真的在这儿。",
+    "speaker": "菲利克斯",
+    "speaker_id": 419,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/477_菲利克斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 478,
+    "text": "回来之后听说您在黑岩厂，我衣服都没来得及换，就马不停蹄地赶来支援了。",
+    "speaker": "武沛",
+    "speaker_id": 275,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/478_武沛.wav",
+    "status": "success"
+  },
+  {
+    "index": 479,
+    "text": "在下斗胆，请您亲自掠阵护送伤员回城！",
+    "speaker": "渡部",
+    "speaker_id": 303,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/479_渡部.wav",
+    "status": "success"
+  },
+  {
+    "index": 480,
+    "text": "不过，雪人离开雪山就会融化了吧。没有办法一起带走，好可惜…",
+    "speaker": "乔尔",
+    "speaker_id": 28,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/480_乔尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 481,
+    "text": "喂，刚才…执行官大人说要实战训练？",
+    "speaker": "愚人众新兵",
+    "speaker_id": 198,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/481_愚人众新兵.wav",
+    "status": "success"
+  },
+  {
+    "index": 482,
+    "text": "所以您看，我怎么能收您的钱呢？",
+    "speaker": "清水",
+    "speaker_id": 302,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/482_清水.wav",
+    "status": "success"
+  },
+  {
+    "index": 483,
+    "text": "介绍一下，我叫幸德，剑鱼二番队的代理队长。这位是嘉久，也是队伍中的老兵了。",
+    "speaker": "幸德",
+    "speaker_id": 177,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/483_幸德.wav",
+    "status": "success"
+  },
+  {
+    "index": 484,
+    "text": "只要我一声令下，外面埋伏的兄弟们就会来和你们打招呼了。",
+    "speaker": "伊扎德",
+    "speaker_id": 46,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/484_伊扎德.wav",
+    "status": "success"
+  },
+  {
+    "index": 485,
+    "text": "等材料到齐…",
+    "speaker": "格奥尔格",
+    "speaker_id": 267,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/485_格奥尔格.wav",
+    "status": "success"
+  },
+  {
+    "index": 486,
+    "text": "再加上近来世界树枯萎得越来越严重，贤者们几乎试遍了所有办法，都没用。他们常说，如果大慈树王还在的话…",
+    "speaker": "朱达尔",
+    "speaker_id": 246,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/486_朱达尔.wav",
+    "status": "success"
+  },
+  {
+    "index": 487,
+    "text": "二位旅客，欢迎你们来到须弥城，愿草神大人的智慧能常伴你们身边。",
+    "speaker": "帕纳",
+    "speaker_id": 173,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/487_帕纳.wav",
+    "status": "success"
+  },
+  {
+    "index": 488,
+    "text": "但是，但是…大辅他…",
+    "speaker": "美铃",
+    "speaker_id": 375,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/488_美铃.wav",
+    "status": "success"
+  },
+  {
+    "index": 489,
+    "text": "我是大赤沙海区的治安负责人，叫我卢森巴博就好。",
+    "speaker": "卢森巴博",
+    "speaker_id": 91,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/489_卢森巴博.wav",
+    "status": "success"
+  },
+  {
+    "index": 490,
+    "text": "没想到他走的时候没有带着犬少将，而是选择独自出海。",
+    "speaker": "和昭",
+    "speaker_id": 104,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/490_和昭.wav",
+    "status": "success"
+  },
+  {
+    "index": 491,
+    "text": "正有此意。",
+    "speaker": "忠明",
+    "speaker_id": 188,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/491_忠明.wav",
+    "status": "success"
+  },
+  {
+    "index": 492,
+    "text": "诶呀，客人慢来！我们「内行鱼铺」啊，要什么有什么。",
+    "speaker": "阿内",
+    "speaker_id": 469,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/492_阿内.wav",
+    "status": "success"
+  },
+  {
+    "index": 493,
+    "text": "#我们赛场上再见吧，{PLAYERAVATAR#SEXPRO[INFO_MALE_PRONOUN_BOYE|INFO_FEMALE_PRONOUN_GIRLE]}！",
+    "speaker": "云叔",
+    "speaker_id": 34,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/493_云叔.wav",
+    "status": "success"
+  },
+  {
+    "index": 494,
+    "text": "美好的假日…",
+    "speaker": "安德烈",
+    "speaker_id": 147,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/494_安德烈.wav",
+    "status": "success"
+  },
+  {
+    "index": 495,
+    "text": "还有，永远不能忘记的承诺啊。",
+    "speaker": "聪子",
+    "speaker_id": 388,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/495_聪子.wav",
+    "status": "success"
+  },
+  {
+    "index": 496,
+    "text": "这也太惨了…不过从这几天的情况来看，想要提升射箭的「技巧」，单纯的重复训练是不够的。",
+    "speaker": "久彦",
+    "speaker_id": 25,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/496_久彦.wav",
+    "status": "success"
+  },
+  {
+    "index": 497,
+    "text": "这几天都没看到他，应该是不在村里吧…喂！你看见过没？",
+    "speaker": "沙坎",
+    "speaker_id": 279,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/497_沙坎.wav",
+    "status": "success"
+  },
+  {
+    "index": 498,
+    "text": "你还是这么讨人厌啊，教团之敌，戴因斯雷布！",
+    "speaker": "深渊使徒",
+    "speaker_id": 297,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/498_深渊使徒.wav",
+    "status": "success"
+  },
+  {
+    "index": 499,
+    "text": "至于你们…既然跟这件事没什么关系，为什么要引火烧身？",
+    "speaker": "朱巴",
+    "speaker_id": 243,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/499_朱巴.wav",
+    "status": "success"
+  },
+  {
+    "index": 500,
+    "text": "我们可以不收印刷费，不过剩下的书会作为拼版那本书的「赠品」，不知你们意下如何？",
+    "speaker": "荒谷",
+    "speaker_id": 409,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/500_荒谷.wav",
+    "status": "success"
+  },
+  {
+    "index": 501,
+    "text": "赤王永生不朽，恣意妄为之人必将付出代价。",
+    "speaker": "丽玛",
+    "speaker_id": 21,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/501_丽玛.wav",
+    "status": "success"
+  },
+  {
+    "index": 502,
+    "text": "来，咱们干一杯。你先来，请！",
+    "speaker": "尤苏波夫",
+    "speaker_id": 163,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/502_尤苏波夫.wav",
+    "status": "success"
+  },
+  {
+    "index": 503,
+    "text": "不过，你是出来拉客的吗？这种方式是不是太粗暴了。",
+    "speaker": "木木",
+    "speaker_id": 240,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/503_木木.wav",
+    "status": "success"
+  },
+  {
+    "index": 504,
+    "text": "嗯，可想不到，原来甘雨小姐一个人的日常工作，就远远超过我们三人可以处理的范畴了…",
+    "speaker": "百晓",
+    "speaker_id": 336,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/504_百晓.wav",
+    "status": "success"
+  },
+  {
+    "index": 505,
+    "text": "别的我也不知道了。不过，有珊瑚宫大人在，海祇岛就不会有事，我们都深信这一点。",
+    "speaker": "传次郎",
+    "speaker_id": 50,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/505_传次郎.wav",
+    "status": "success"
+  },
+  {
+    "index": 506,
+    "text": "奖品，没兴趣…",
+    "speaker": "戎世",
+    "speaker_id": 200,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/506_戎世.wav",
+    "status": "success"
+  },
+  {
+    "index": 507,
+    "text": "毕竟我们也没受过专业训练…",
+    "speaker": "裕子",
+    "speaker_id": 430,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/507_裕子.wav",
+    "status": "success"
+  },
+  {
+    "index": 508,
+    "text": "感谢两位的理解，等调查结果出来，我们一定会尽快公告的。",
+    "speaker": "枫",
+    "speaker_id": 258,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/508_枫.wav",
+    "status": "success"
+  },
+  {
+    "index": 509,
+    "text": "你们不用管我…呜呜，我也得…继续工作了…",
+    "speaker": "巴顿",
+    "speaker_id": 169,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/509_巴顿.wav",
+    "status": "success"
+  },
+  {
+    "index": 510,
+    "text": "夜生活…",
+    "speaker": "观海",
+    "speaker_id": 432,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/510_观海.wav",
+    "status": "success"
+  },
+  {
+    "index": 511,
+    "text": "你…不是狼。这是狼之间的事情。",
+    "speaker": "玻瑞亚斯",
+    "speaker_id": 318,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/511_玻瑞亚斯.wav",
+    "status": "success"
+  },
+  {
+    "index": 512,
+    "text": "咦？应该已经提前告知过了啊。",
+    "speaker": "大武",
+    "speaker_id": 131,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/512_大武.wav",
+    "status": "success"
+  },
+  {
+    "index": 513,
+    "text": "卓也，根据调查，现在我正式以抢劫罪与掳掠罪的罪名逮捕你，请你不要反抗。",
+    "speaker": "石崎",
+    "speaker_id": 345,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/513_石崎.wav",
+    "status": "success"
+  },
+  {
+    "index": 514,
+    "text": "你们好。",
+    "speaker": "今泉",
+    "speaker_id": 39,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/514_今泉.wav",
+    "status": "success"
+  },
+  {
+    "index": 515,
+    "text": "不过我这两天刚好在忙别的事情…过段时间可以吗？过几天我一定去听听看。",
+    "speaker": "平野",
+    "speaker_id": 176,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/515_平野.wav",
+    "status": "success"
+  },
+  {
+    "index": 516,
+    "text": "毕竟我是在璃月港长大的人嘛，从小就喜欢看来来往往的船舶。后来到须弥求学，可惜没什么天赋落榜了。",
+    "speaker": "绮珊",
+    "speaker_id": 367,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/516_绮珊.wav",
+    "status": "success"
+  },
+  {
+    "index": 517,
+    "text": "谢谢你们，我感觉好多啦。",
+    "speaker": "亚拉",
+    "speaker_id": 38,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/517_亚拉.wav",
+    "status": "success"
+  },
+  {
+    "index": 518,
+    "text": "便容老朽问一句：这海波何时起？",
+    "speaker": "铁算盘",
+    "speaker_id": 461,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/518_铁算盘.wav",
+    "status": "success"
+  },
+  {
+    "index": 519,
+    "text": "可不是嘛，谁遇到怪事都会大吃一惊。",
+    "speaker": "奇妙的船",
+    "speaker_id": 138,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/519_奇妙的船.wav",
+    "status": "success"
+  },
+  {
+    "index": 520,
+    "text": "不知道跟北斗大人找的有没有关系，他们现在应该还在那边。",
+    "speaker": "阿仁",
+    "speaker_id": 468,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/520_阿仁.wav",
+    "status": "success"
+  },
+  {
+    "index": 521,
+    "text": "将军大人的考量…",
+    "speaker": "天野",
+    "speaker_id": 137,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/521_天野.wav",
+    "status": "success"
+  },
+  {
+    "index": 522,
+    "text": "可以，当然可以。",
+    "speaker": "路爷",
+    "speaker_id": 442,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/522_路爷.wav",
+    "status": "success"
+  },
+  {
+    "index": 523,
+    "text": "哦？那可真是风神保佑。",
+    "speaker": "歌特琳德",
+    "speaker_id": 272,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/523_歌特琳德.wav",
+    "status": "success"
+  },
+  {
+    "index": 524,
+    "text": "无论稻妻面对什么样的威胁，我们都有理由永远相信将军大人！",
+    "speaker": "深见",
+    "speaker_id": 299,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/524_深见.wav",
+    "status": "success"
+  },
+  {
+    "index": 525,
+    "text": "不是珊瑚宫大人的错！是我们…太过自私了。",
+    "speaker": "忠胜",
+    "speaker_id": 189,
+    "output": "/home/kyji/storage_net/courses/speech/lab3/solution/task4/outputs/multispeaker_add_eval/525_忠胜.wav",
+    "status": "success"
+  }
+]

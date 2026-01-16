@@ -1,0 +1,42 @@
+[
+  {
+    "index": 0,
+    "speaker": "派蒙",
+    "speaker_id": 289,
+    "text": "旅行者，我们快去探索新的区域吧！",
+    "output": "outputs/multispeaker_concat_test/0_派蒙.wav",
+    "status": "success"
+  },
+  {
+    "index": 1,
+    "speaker": "钟离",
+    "speaker_id": 459,
+    "text": "我对此颇有研究，且听我慢慢道来。",
+    "output": "outputs/multispeaker_concat_test/1_钟离.wav",
+    "status": "success"
+  },
+  {
+    "index": 2,
+    "speaker": "可莉",
+    "speaker_id": 99,
+    "text": "嘿嘿，炸鱼好好玩！",
+    "output": "outputs/multispeaker_concat_test/2_可莉.wav",
+    "status": "success"
+  },
+  {
+    "index": 3,
+    "speaker": "雷电将军",
+    "speaker_id": 498,
+    "text": "永恒，是我毕生追求的目标。",
+    "output": "outputs/multispeaker_concat_test/3_雷电将军.wav",
+    "status": "success"
+  },
+  {
+    "index": 4,
+    "speaker": "温迪",
+    "speaker_id": 304,
+    "text": "风神巴巴托斯，在此为您服务！",
+    "output": "outputs/multispeaker_concat_test/4_温迪.wav",
+    "status": "success"
+  }
+]

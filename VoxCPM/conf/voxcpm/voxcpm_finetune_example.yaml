@@ -1,0 +1,23 @@
+pretrained_path: ckpts
+train_manifest: datasets/metadatas/single_speaker_train_datas.jsonl
+val_manifest: null
+sample_rate: 16000
+batch_size: 8
+grad_accum_steps: 1  # 梯度累积步数，>1 时可在不增大显存的情况下提升等效 batch size
+num_workers: 2
+num_iters: 1000
+log_interval: 1
+valid_interval: 100
+save_interval: 100
+learning_rate: 0.00001
+weight_decay: 0.01
+warmup_steps: 10
+max_steps: 1000
+max_batch_tokens: 0  # 0 表示不启用长度过滤；>0 时按 batch 总 token 上限过滤超长样本
+save_path: checkpoints/voxcpm_finetune_sft
+tensorboard: logs/voxcpm_finetune_sft
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+
+

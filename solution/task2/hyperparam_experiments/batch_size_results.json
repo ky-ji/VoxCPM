@@ -1,0 +1,29 @@
+[
+  {
+    "experiment_id": "bs_4",
+    "param_name": "batch_size",
+    "param_value": 4,
+    "status": "success",
+    "wer": 9.164,
+    "sim": 0.836,
+    "sim_var": 0.006
+  },
+  {
+    "experiment_id": "bs_8",
+    "param_name": "batch_size",
+    "param_value": 8,
+    "status": "success",
+    "wer": 8.485,
+    "sim": 0.845,
+    "sim_var": 0.007
+  },
+  {
+    "experiment_id": "bs_16",
+    "param_name": "batch_size",
+    "param_value": 16,
+    "status": "success",
+    "wer": 6.41,
+    "sim": 0.385,
+    "sim_var": 0.029
+  }
+]

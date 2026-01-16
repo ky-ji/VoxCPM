@@ -1,0 +1,224 @@
+{
+  "parameter_configs": {
+    "cfg_value": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "inference_timesteps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "results": {
+    "cfg_value_test": [
+      {
+        "cfg_value": 1.0,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_1.0/text_1.wav",
+            "generation_time": 5.235166072845459,
+            "audio_length": 4.8,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_1.0/text_2.wav",
+            "generation_time": 1.7440369129180908,
+            "audio_length": 5.92,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 1.5,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_1.5/text_1.wav",
+            "generation_time": 5.444708824157715,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_1.5/text_2.wav",
+            "generation_time": 0.747628927230835,
+            "audio_length": 2.16,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_2.0/text_1.wav",
+            "generation_time": 5.305469512939453,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_2.0/text_2.wav",
+            "generation_time": 1.3491225242614746,
+            "audio_length": 4.4,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.5,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_2.5/text_1.wav",
+            "generation_time": 1.173196792602539,
+            "audio_length": 3.6,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_2.5/text_2.wav",
+            "generation_time": 1.3073217868804932,
+            "audio_length": 3.92,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 3.0,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_3.0/text_1.wav",
+            "generation_time": 5.227742910385132,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/cfg_test/cfg_3.0/text_2.wav",
+            "generation_time": 1.8087294101715088,
+            "audio_length": 6.16,
+            "success": true
+          }
+        ]
+      }
+    ],
+    "timesteps_test": [
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 5,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_5/text_1.wav",
+            "generation_time": 4.573162078857422,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_5/text_2.wav",
+            "generation_time": 1.282921552658081,
+            "audio_length": 4.96,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 10,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_10/text_1.wav",
+            "generation_time": 5.130143642425537,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_10/text_2.wav",
+            "generation_time": 1.9733328819274902,
+            "audio_length": 6.8,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 15,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_15/text_1.wav",
+            "generation_time": 3.606851816177368,
+            "audio_length": 4.72,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_15/text_2.wav",
+            "generation_time": 6.11404275894165,
+            "audio_length": 8.32,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 20,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_20/text_1.wav",
+            "generation_time": 6.786917209625244,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_20/text_2.wav",
+            "generation_time": 5.823240041732788,
+            "audio_length": 6.24,
+            "success": true
+          }
+        ]
+      },
+      {
+        "cfg_value": 2.0,
+        "inference_timesteps": 25,
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_25/text_1.wav",
+            "generation_time": 7.731206655502319,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/parameter_test/timesteps_test/timesteps_25/text_2.wav",
+            "generation_time": 1.9080843925476074,
+            "audio_length": 4.4,
+            "success": true
+          }
+        ]
+      }
+    ]
+  }
+}

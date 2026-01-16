@@ -1,0 +1,7 @@
+funasr
+zhconv
+modelscope
+librosa
+jiwer==2.5.0
+zhon
+fire

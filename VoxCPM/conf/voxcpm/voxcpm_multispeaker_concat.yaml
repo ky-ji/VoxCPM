@@ -1,0 +1,47 @@
+# 多说话人 VoxCPM 训练配置
+# 使用原神角色数据训练多说话人语音合成模型
+# 配置优化：4卡 A40 48GB 训练
+
+# 模型路径
+pretrained_path: ckpts
+
+# 数据路径
+train_manifest: datasets/metadatas/all_train_datas.jsonl
+val_manifest: datasets/metadatas/all_test_datas.jsonl
+
+# 训练参数
+sample_rate: 16000
+batch_size: 4              # 每卡batch size，4卡总batch=16，加上梯度累积=32
+grad_accum_steps: 2         # 梯度累积步数，有效batch size = 4卡 × 4 × 2 = 32
+num_workers: 16              # 数据加载线程数
+
+# 训练步数（数据集69,375样本，有效batch_size=32，每个epoch约2,168步）
+# 建议至少8-10个epoch才能充分训练多说话人模型
+num_iters: 6500            # 约9个epoch（9 × 2,168 ≈ 19,512步，取整20,000）
+log_interval: 50             # 每50步记录一次日志
+valid_interval: 500          # 每500步验证一次
+save_interval: 100          # 每100步保存一次checkpoint（减少保存频率）
+
+# 优化器参数
+learning_rate: 1.0e-4       # 学习率（多卡训练时可能需要适当调整）
+weight_decay: 0.01
+warmup_steps: 500          # 预热步数（增加到1000，适应更长训练）
+max_steps: 6500            # 最大训练步数（与num_iters一致）
+
+# 保存路径
+save_path: checkpoints/voxcpm_multispeaker_concat
+tensorboard: logs/voxcpm_multispeaker_concat
+
+# 损失权重
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+
+# 多说话人配置
+num_speakers: 600          # 说话人数量（需要大于实际说话人数527）
+speaker_embed_dim: 256     # 说话人嵌入维度
+injection_mode: concat        # 注入方式: "add" 或 "concat"
+
+# 可选：过滤超长样本（避免OOM）
+max_batch_tokens: 0        # 0表示不启用，>0时按batch总token上限过滤超长样本
+

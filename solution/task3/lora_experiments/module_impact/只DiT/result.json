@@ -1,0 +1,15 @@
+{
+  "exp_type": "module_impact",
+  "exp_name": "只DiT",
+  "exp_config": {
+    "name": "只DiT",
+    "enable_lm": false,
+    "enable_dit": true
+  },
+  "checkpoint": "/mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_module_impact_只DiT/step_0001600",
+  "metrics": {
+    "wer": 7.925,
+    "asv": 0.602,
+    "asv_var": 0.021
+  }
+}

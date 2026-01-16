@@ -1,0 +1,15 @@
+{
+  "exp_type": "rank_alpha",
+  "exp_name": "r8_a8",
+  "exp_config": {
+    "name": "r8_a8",
+    "r": 8,
+    "alpha": 8
+  },
+  "checkpoint": "/mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_rank_alpha_r8_a8/step_0001600",
+  "metrics": {
+    "wer": 6.677,
+    "asv": 0.806,
+    "asv_var": 0.009
+  }
+}

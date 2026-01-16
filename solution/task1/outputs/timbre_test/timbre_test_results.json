@@ -1,0 +1,462 @@
+{
+  "config": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 10
+  },
+  "results": {
+    "男低音": {
+      "zhongli": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_zhongli/vo_dialog_LYAQ206_zhongli_02.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/zhongli/test_1.wav",
+            "generation_time": 5.7903876304626465,
+            "audio_length": 4.64,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/zhongli/test_2.wav",
+            "generation_time": 1.1620090007781982,
+            "audio_length": 3.68,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/zhongli/test_3.wav",
+            "generation_time": 3.8664722442626953,
+            "audio_length": 12.96,
+            "success": true
+          }
+        ]
+      },
+      "diluc": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_diluc/vo_dialog_MDAQ068_diluc_02.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/diluc/test_1.wav",
+            "generation_time": 2.894768238067627,
+            "audio_length": 2.4,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/diluc/test_2.wav",
+            "generation_time": 1.0817952156066895,
+            "audio_length": 3.44,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/diluc/test_3.wav",
+            "generation_time": 3.2977399826049805,
+            "audio_length": 10.96,
+            "success": true
+          }
+        ]
+      },
+      "alhaitham": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_alhaitham/vo_dialog_AHLQ003_alhaitham_06.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/alhaitham/test_1.wav",
+            "generation_time": 2.75935959815979,
+            "audio_length": 2.48,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/alhaitham/test_2.wav",
+            "generation_time": 4.615644931793213,
+            "audio_length": 5.68,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/男低音/alhaitham/test_3.wav",
+            "generation_time": 3.6343913078308105,
+            "audio_length": 12.08,
+            "success": true
+          }
+        ]
+      }
+    },
+    "女高音": {
+      "ganyu": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ganyu/vo_dialog_LYAQ206_ganyu_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ganyu/test_1.wav",
+            "generation_time": 1.4860751628875732,
+            "audio_length": 4.24,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ganyu/test_2.wav",
+            "generation_time": 1.5824458599090576,
+            "audio_length": 5.04,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ganyu/test_3.wav",
+            "generation_time": 6.2870354652404785,
+            "audio_length": 5.84,
+            "success": true
+          }
+        ]
+      },
+      "keqing": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_keqing/vo_dialog_EQHDJ201_keqing_03.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/keqing/test_1.wav",
+            "generation_time": 1.2764246463775635,
+            "audio_length": 3.92,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/keqing/test_2.wav",
+            "generation_time": 2.00954008102417,
+            "audio_length": 6.56,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/keqing/test_3.wav",
+            "generation_time": 3.276923179626465,
+            "audio_length": 10.8,
+            "success": true
+          }
+        ]
+      },
+      "ningguang": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ningguang/vo_dialog_LYAQ202_ningguang_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ningguang/test_1.wav",
+            "generation_time": 6.342279434204102,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ningguang/test_2.wav",
+            "generation_time": 5.008201360702515,
+            "audio_length": 7.68,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/女高音/ningguang/test_3.wav",
+            "generation_time": 2.958447217941284,
+            "audio_length": 9.6,
+            "success": true
+          }
+        ]
+      }
+    },
+    "童声": {
+      "qiqi": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_qiqi/vo_dialog_SHLQ003_qiqi_07.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/qiqi/test_1.wav",
+            "generation_time": 5.993946552276611,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/qiqi/test_2.wav",
+            "generation_time": 5.151145696640015,
+            "audio_length": 6.8,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/qiqi/test_3.wav",
+            "generation_time": 13.693000793457031,
+            "audio_length": 15.2,
+            "success": true
+          }
+        ]
+      },
+      "klee": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_klee/vo_dialog_KLLQ003_klee_03.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/klee/test_1.wav",
+            "generation_time": 1.7860753536224365,
+            "audio_length": 4.32,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/klee/test_2.wav",
+            "generation_time": 4.370018005371094,
+            "audio_length": 5.12,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/klee/test_3.wav",
+            "generation_time": 1.9133763313293457,
+            "audio_length": 6.24,
+            "success": true
+          }
+        ]
+      },
+      "nahida": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_nahida/vo_dialog_NHDLQ001_nahida_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/nahida/test_1.wav",
+            "generation_time": 5.984391212463379,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/nahida/test_2.wav",
+            "generation_time": 4.399554491043091,
+            "audio_length": 4.88,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/童声/nahida/test_3.wav",
+            "generation_time": 4.062058925628662,
+            "audio_length": 13.36,
+            "success": true
+          }
+        ]
+      }
+    },
+    "少女音": {
+      "barbara": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_barbara/vo_dialog_QINLQ005_barbara_03.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/barbara/test_1.wav",
+            "generation_time": 5.098355531692505,
+            "audio_length": 3.2,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/barbara/test_2.wav",
+            "generation_time": 1.435896635055542,
+            "audio_length": 3.92,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/barbara/test_3.wav",
+            "generation_time": 3.8559515476226807,
+            "audio_length": 12.8,
+            "success": true
+          }
+        ]
+      },
+      "noelle": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_noelle/vo_dialog_JNJEQ003_noelle_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/noelle/test_1.wav",
+            "generation_time": 5.332696914672852,
+            "audio_length": 5.2,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/noelle/test_2.wav",
+            "generation_time": 1.4958696365356445,
+            "audio_length": 4.16,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/noelle/test_3.wav",
+            "generation_time": 3.1726016998291016,
+            "audio_length": 10.56,
+            "success": true
+          }
+        ]
+      },
+      "ayaka": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ayaka/vo_dialog_RCJEQ005_ayaka_03.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/ayaka/test_1.wav",
+            "generation_time": 5.537538528442383,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/ayaka/test_2.wav",
+            "generation_time": 0.46326327323913574,
+            "audio_length": 0.32,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/少女音/ayaka/test_3.wav",
+            "generation_time": 2.917543888092041,
+            "audio_length": 9.36,
+            "success": true
+          }
+        ]
+      }
+    },
+    "成熟女声": {
+      "lisa": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_lisa/vo_dialog_LXEQ002_lisa_02.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/lisa/test_1.wav",
+            "generation_time": 6.185710668563843,
+            "audio_length": 4.4,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/lisa/test_2.wav",
+            "generation_time": 2.492326498031616,
+            "audio_length": 7.28,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/lisa/test_3.wav",
+            "generation_time": 1.8789851665496826,
+            "audio_length": 6.16,
+            "success": true
+          }
+        ]
+      },
+      "beidou": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_beidou/vo_dialog_WYLQ001_beidou_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/beidou/test_1.wav",
+            "generation_time": 3.6872501373291016,
+            "audio_length": 4.24,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/beidou/test_2.wav",
+            "generation_time": 1.3281335830688477,
+            "audio_length": 4.08,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/beidou/test_3.wav",
+            "generation_time": 3.468454122543335,
+            "audio_length": 11.6,
+            "success": true
+          }
+        ]
+      },
+      "yaeMiko": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_yaeMiko/vo_dialog_YMLQ002_yaeMiko_01.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/yaeMiko/test_1.wav",
+            "generation_time": 6.949823617935181,
+            "audio_length": 6.08,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/yaeMiko/test_2.wav",
+            "generation_time": 2.2791104316711426,
+            "audio_length": 7.6,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/成熟女声/yaeMiko/test_3.wav",
+            "generation_time": 12.943435430526733,
+            "audio_length": 14.16,
+            "success": true
+          }
+        ]
+      }
+    },
+    "特殊音色": {
+      "paimon": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_paimon/vo_dialog_JNJEQ001_paimon_04.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/paimon/test_1.wav",
+            "generation_time": 5.0224199295043945,
+            "audio_length": 3.04,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/paimon/test_2.wav",
+            "generation_time": 1.4020411968231201,
+            "audio_length": 3.92,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/paimon/test_3.wav",
+            "generation_time": 1.6542015075683594,
+            "audio_length": 5.36,
+            "success": true
+          }
+        ]
+      },
+      "venti": {
+        "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_venti/vo_dialog_talk_EQHDJ201_venti_02.wav",
+        "tests": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/venti/test_1.wav",
+            "generation_time": 2.11423659324646,
+            "audio_length": 4.32,
+            "success": true
+          },
+          {
+            "text": "今天天气真不错，我们一起去散步吧。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/venti/test_2.wav",
+            "generation_time": 2.9912168979644775,
+            "audio_length": 0.32,
+            "success": true
+          },
+          {
+            "text": "在这个充满挑战的世界里，我们需要勇气和智慧来面对每一个困难。",
+            "output_path": "solution/task1/outputs/timbre_test/特殊音色/venti/test_3.wav",
+            "generation_time": 1.6264989376068115,
+            "audio_length": 5.28,
+            "success": true
+          }
+        ]
+      }
+    }
+  }
+}

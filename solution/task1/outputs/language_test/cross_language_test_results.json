@@ -1,0 +1,161 @@
+{
+  "config": {
+    "cfg_value": 2.0,
+    "inference_timesteps": 10
+  },
+  "results": {
+    "ganyu": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_ganyu/vo_dialog_LYAQ206_ganyu_01.wav",
+      "scenarios": {
+        "中文参考_英文合成": [
+          {
+            "text": "Hello, nice to meet you.",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_英文合成/text_1.wav",
+            "generation_time": 7.690122604370117,
+            "audio_length": 4.16,
+            "success": true
+          },
+          {
+            "text": "How are you doing today?",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_英文合成/text_2.wav",
+            "generation_time": 2.8369431495666504,
+            "audio_length": 2.0,
+            "success": true
+          },
+          {
+            "text": "This is a beautiful day.",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_英文合成/text_3.wav",
+            "generation_time": 3.2171452045440674,
+            "audio_length": 3.68,
+            "success": true
+          }
+        ],
+        "中文参考_中文合成": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_中文合成/text_1.wav",
+            "generation_time": 1.5384340286254883,
+            "audio_length": 4.4,
+            "success": true
+          },
+          {
+            "text": "今天过得怎么样？",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_中文合成/text_2.wav",
+            "generation_time": 2.77512264251709,
+            "audio_length": 3.36,
+            "success": true
+          },
+          {
+            "text": "这是美好的一天。",
+            "output_path": "solution/task1/outputs/language_test/ganyu/中文参考_中文合成/text_3.wav",
+            "generation_time": 4.49504828453064,
+            "audio_length": 5.12,
+            "success": true
+          }
+        ]
+      }
+    },
+    "diluc": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_diluc/vo_dialog_MDAQ068_diluc_02.wav",
+      "scenarios": {
+        "中文参考_英文合成": [
+          {
+            "text": "Hello, nice to meet you.",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_英文合成/text_1.wav",
+            "generation_time": 0.9290955066680908,
+            "audio_length": 2.16,
+            "success": true
+          },
+          {
+            "text": "How are you doing today?",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_英文合成/text_2.wav",
+            "generation_time": 0.38183045387268066,
+            "audio_length": 0.56,
+            "success": true
+          },
+          {
+            "text": "This is a beautiful day.",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_英文合成/text_3.wav",
+            "generation_time": 3.2996726036071777,
+            "audio_length": 3.68,
+            "success": true
+          }
+        ],
+        "中文参考_中文合成": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_中文合成/text_1.wav",
+            "generation_time": 1.0389885902404785,
+            "audio_length": 3.44,
+            "success": true
+          },
+          {
+            "text": "今天过得怎么样？",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_中文合成/text_2.wav",
+            "generation_time": 3.652092456817627,
+            "audio_length": 2.48,
+            "success": true
+          },
+          {
+            "text": "这是美好的一天。",
+            "output_path": "solution/task1/outputs/language_test/diluc/中文参考_中文合成/text_3.wav",
+            "generation_time": 0.8901100158691406,
+            "audio_length": 2.88,
+            "success": true
+          }
+        ]
+      }
+    },
+    "barbara": {
+      "prompt_wav": "VoxCPM/datasets/VO_freetalk/VO_barbara/vo_dialog_QINLQ005_barbara_03.wav",
+      "scenarios": {
+        "中文参考_英文合成": [
+          {
+            "text": "Hello, nice to meet you.",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_英文合成/text_1.wav",
+            "generation_time": 3.6075732707977295,
+            "audio_length": 3.12,
+            "success": true
+          },
+          {
+            "text": "How are you doing today?",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_英文合成/text_2.wav",
+            "generation_time": 3.2739145755767822,
+            "audio_length": 3.68,
+            "success": true
+          },
+          {
+            "text": "This is a beautiful day.",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_英文合成/text_3.wav",
+            "generation_time": 0.7702121734619141,
+            "audio_length": 2.32,
+            "success": true
+          }
+        ],
+        "中文参考_中文合成": [
+          {
+            "text": "你好，很高兴认识你。",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_中文合成/text_1.wav",
+            "generation_time": 1.5389339923858643,
+            "audio_length": 4.88,
+            "success": true
+          },
+          {
+            "text": "今天过得怎么样？",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_中文合成/text_2.wav",
+            "generation_time": 0.6581473350524902,
+            "audio_length": 1.92,
+            "success": true
+          },
+          {
+            "text": "这是美好的一天。",
+            "output_path": "solution/task1/outputs/language_test/barbara/中文参考_中文合成/text_3.wav",
+            "generation_time": 2.3937458992004395,
+            "audio_length": 3.04,
+            "success": true
+          }
+        ]
+      }
+    }
+  }
+}

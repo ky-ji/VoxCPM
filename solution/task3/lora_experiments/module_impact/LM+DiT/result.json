@@ -1,0 +1,15 @@
+{
+  "exp_type": "module_impact",
+  "exp_name": "LM+DiT",
+  "exp_config": {
+    "name": "LM+DiT",
+    "enable_lm": true,
+    "enable_dit": true
+  },
+  "checkpoint": "/mnt/storage/users/kyji_data/courses/speech/lab3/VoxCPM/checkpoints/lora_exp_module_impact_LM+DiT/step_0001600",
+  "metrics": {
+    "wer": 6.891,
+    "asv": 0.811,
+    "asv_var": 0.006
+  }
+}

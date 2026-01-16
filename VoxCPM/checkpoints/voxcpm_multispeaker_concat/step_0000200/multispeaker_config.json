@@ -1,0 +1,6 @@
+{
+  "num_speakers": 600,
+  "speaker_embed_dim": 256,
+  "speaker_proj_dim": null,
+  "injection_mode": "concat"
+}

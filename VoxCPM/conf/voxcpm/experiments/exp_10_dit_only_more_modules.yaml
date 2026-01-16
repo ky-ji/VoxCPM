@@ -1,0 +1,33 @@
+# 实验 10: 仅 DiT LoRA, 更多目标模块 (包含 MLP)
+# 预期: work，测试更多模块是否有更好的效果
+pretrained_path: /user/zhouyixuan/ckpt/VoxCPM-0.5B-20250912-decay/
+train_manifest: /user/liuxin/workspace/data/mianduan/1104-miantuan-data/metadata.jsonl
+val_manifest: null
+sample_rate: 16000
+batch_size: 16
+grad_accum_steps: 1
+num_workers: 2
+num_iters: 2000
+log_interval: 10
+valid_interval: 500
+save_interval: 500
+learning_rate: 0.0002
+weight_decay: 0.01
+warmup_steps: 200
+max_steps: 2000
+max_batch_tokens: 8192
+save_path: /user/liuxin/checkpoints/voxcpm_exp/exp_10_dit_only_more_modules
+tensorboard: /user/liuxin/checkpoints/logs/exp_10
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+lora:
+  enable_lm: false
+  enable_dit: true
+  enable_proj: false
+  r: 32
+  alpha: 16  # scaling = 0.5
+  dropout: 0.0
+  target_modules_lm: []
+  target_modules_dit: ["q_proj", "v_proj", "k_proj", "o_proj", "gate_proj", "down_proj", "up_proj"]  # 包含 MLP
+
